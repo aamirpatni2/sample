@@ -174,6 +174,10 @@ const REF_WORDS: [RegExp, string, string][] = [
   [/معارف السنن/g, 'Ma‘arif as-Sunan', 'معارف السنن'],
   [/کتاب الصلوٰۃ/g, 'Book of Prayer', 'كتاب الصلاة'],
   [/حضور ﷺ کا حلیہ مبارک — ڈاکٹر محمد اعظم رضا تبسم/g, 'The blessed appearance of the Prophet ﷺ, Dr Muhammad Azam Raza Tabassum', 'حلية النبي ﷺ، د. محمد أعظم رضا تبسم'],
+  [/احیاء العلوم/g, 'Ihya’ ‘Ulum ad-Din', 'إحياء علوم الدين'],
+  [/قرآن پاک، سورۃ النساء، آیت 43/g, 'The Qur’an, Surah an-Nisa, verse 43', 'القرآن الكريم، سورة النساء، الآية 43'],
+  [/غسل کی سنتیں/g, 'Sunnahs of ghusl', 'سنن الغسل'],
+  [/تیمم کی سنتیں/g, 'Sunnahs of tayammum', 'سنن التيمم'],
   [/صفحہ (\d+)/g, 'p. $1', 'ص $1'],
 ];
 export function refIn(ur: string, lang: Lang): string {

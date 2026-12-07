@@ -2,13 +2,15 @@
 import { l, type L } from '../i18n';
 import { STOPS as FIRST, type Stop } from './stops';
 import { BATCH1 } from './batch1';
+import { BATCH2 } from './batch2';
 
-const ALL: Record<string, Stop> = Object.fromEntries([...FIRST, ...BATCH1].map((s) => [s.id, s]));
+const ALL: Record<string, Stop> = Object.fromEntries([...FIRST, ...BATCH1, ...BATCH2].map((s) => [s.id, s]));
 
 export type Section = { id: string; icon: string; title: L; stops: string[] };
 
 export const SECTIONS: Section[] = [
   { id: 'morning', icon: '🌅', title: l('صبح', 'Morning', 'الصباح'), stops: ['wake', 'miswak', 'washroom', 'wudu'] },
+  { id: 'purity', icon: '💧', title: l('پاکی', 'Purity', 'الطهارة'), stops: ['ghusl', 'tayammum'] },
   { id: 'ready', icon: '👕', title: l('تیاری', 'Getting ready', 'الاستعداد'), stops: ['clothes', 'hair', 'shoes'] },
   { id: 'food', icon: '🍽️', title: l('کھانا پینا', 'Food and drink', 'الطعام والشراب'), stops: ['eat', 'water'] },
   { id: 'people', icon: '🤝', title: l('لوگوں کے ساتھ', 'With people', 'مع الناس'), stops: ['people', 'home', 'guests', 'sneeze', 'yawn'] },
