@@ -1,15 +1,19 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { STOPS } from './data/stops';
-import { load, save, today, streak, type Progress } from './progress';
+import { sunnahOfDay } from './data/diary';
+import { load, save, today, streak, totalStars, unlockedBadges, confirmedOn, weekSummary, type Progress, type Reminder } from './progress';
 import { StopScreen } from './components/StopScreen';
 import { Stars } from './components/Stars';
 import { ParentGate } from './components/ParentGate';
 import { LangPicker, LangModal } from './components/LangPicker';
+import { Diary, BadgePopup } from './components/Diary';
+import { Certificate } from './components/Certificate';
 import { sfx } from './sound';
 import { useLang, refIn } from './i18n';
+import { applyReminders, askBrowserPermission, dueBanner, remindersAreNative } from './reminders';
 
 const LOGO = 'brand/logo.svg';
-type Screen = { k: 'home' } | { k: 'stop'; id: string } | { k: 'tracker' } | { k: 'parent' };
+type Screen = { k: 'home' } | { k: 'stop'; id: string } | { k: 'diary' } | { k: 'parent' } | { k: 'cert' };
 
 export default function App() {
   const { t, tr, lang } = useLang();
@@ -19,9 +23,33 @@ export default function App() {
   const [started, setStarted] = useState(false);
   const [armReset, setArmReset] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
+  const [newBadges, setNewBadges] = useState<string[]>([]);
+  const [remBlocked, setRemBlocked] = useState(false);
 
   const update = (fn: (p: Progress) => Progress) => setP((old) => { const n = fn(old); save(n); return n; });
   const go = (s: Screen) => { sfx.tap(); setScreen(s); window.scrollTo(0, 0); };
+
+  // Celebrate badges that were just earned.
+  useEffect(() => {
+    const fresh = unlockedBadges(p).filter((id) => !p.badgesSeen.includes(id));
+    if (fresh.length) {
+      setNewBadges(fresh);
+      update((o) => ({ ...o, badgesSeen: [...new Set([...o.badgesSeen, ...fresh])] }));
+    }
+  }, [p.diary]);
+
+  // (Re)schedule reminders when settings or language change.
+  useEffect(() => {
+    applyReminders(p.settings, {
+      morning: { title: t('notifyTitle'), body: t('bannerMorning') },
+      night: { title: t('notifyTitle'), body: t('bannerNight') },
+    });
+  }, [p.settings.morning.on, p.settings.morning.time, p.settings.night.on, p.settings.night.time, lang]);
+
+  const setReminder = async (k: 'morning' | 'night', r: Reminder) => {
+    if (r.on && !p.settings[k].on) setRemBlocked(!(await askBrowserPermission()));
+    update((o) => ({ ...o, settings: { ...o.settings, [k]: r } }));
+  };
 
   if (!started) {
     return (
@@ -48,13 +76,17 @@ export default function App() {
     );
   }
 
-  const totalStars = Object.values(p.stars).reduce((a, b) => a + b, 0);
-  const done = p.habits[today()] || [];
+  const gameStars = Object.values(p.stars).reduce((a, b) => a + b, 0);
+  const sotd = sunnahOfDay(today());
+  const banner = dueBanner(p.settings);
+  const isFriday = new Date().getDay() === 5;
+  const week = weekSummary(p);
+  const doneToday = confirmedOn(p, today());
 
   return (
     <div className="home">
       <header className="bar home-bar">
-        <span className="pill">⭐ {totalStars + Object.values(p.habits).flat().length}</span>
+        <span className="pill">⭐ {totalStars(p)}</span>
         <div className="brand">
           <img src={LOGO} alt="" />
           <span><b>{t('brandName')}</b><small>{t('tagline')}</small></span>
@@ -67,7 +99,20 @@ export default function App() {
 
       {screen.k === 'home' && (
         <main className="map">
+          {banner && (
+            <button className="banner pop" onClick={() => go({ k: 'diary' })}>
+              <span>{t(banner === 'morning' ? 'bannerMorning' : 'bannerNight')}</span>
+              <b>{t('openDiary')} ←</b>
+            </button>
+          )}
+          {isFriday && week.total > 0 && (
+            <button className="banner cert pop" onClick={() => go({ k: 'cert' })}>{t('certReady')}</button>
+          )}
           <p className="map-hello">{t('hello')}</p>
+          <button className="sotd-home" onClick={() => go({ k: 'diary' })}>
+            <small>{t('sotdHome')}</small>
+            <span>{sotd.icon} <b>{tr(sotd.label)}</b> {doneToday.includes(sotd.id) ? '⭐⭐' : ''}</span>
+          </button>
           <div className="path">
             {STOPS.map((s, i) => (
               <button
@@ -84,55 +129,57 @@ export default function App() {
                   <b>{tr(s.title)}</b>
                   <Stars n={p.stars[s.id] || 0} />
                 </span>
-                {done.includes(s.id) && <span className="node-badge" title={t('doneToday')}>✅</span>}
               </button>
             ))}
           </div>
-          <button className="btn big tracker-btn" onClick={() => go({ k: 'tracker' })}>{t('myToday')}</button>
+          <button className="btn big tracker-btn" onClick={() => go({ k: 'diary' })}>{t('diaryBtn')}</button>
+          <p className="streak">{t('streak', { n: streak(p) })}</p>
         </main>
       )}
 
-      {screen.k === 'tracker' && (
-        <main className="tracker">
-          <h2>{t('todayI')}</h2>
-          <p className="streak">{t('streak', { n: streak(p) })}</p>
-          <ul>
-            {STOPS.map((s) => {
-              const on = done.includes(s.id);
-              return (
-                <li key={s.id}>
-                  <button
-                    className={`habit ${on ? 'on' : ''}`}
-                    onClick={() => setGate(() => () => {
-                      sfx.good();
-                      update((o) => {
-                        const d = new Set(o.habits[today()] || []);
-                        on ? d.delete(s.id) : d.add(s.id);
-                        return { ...o, habits: { ...o.habits, [today()]: [...d] } };
-                      });
-                    })}
-                  >
-                    <span className="habit-emoji">{s.emoji}</span>
-                    <span>{tr(s.habit)}</span>
-                    <span className="habit-check">{on ? '⭐' : '○'}</span>
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-          <p className="hint">{t('parentStars')}</p>
-          <button className="btn" onClick={() => go({ k: 'home' })}>{t('map')}</button>
-        </main>
+      {screen.k === 'diary' && (
+        <>
+          <Diary p={p} update={update} onCertificate={() => go({ k: 'cert' })} />
+          <div className="center-row"><button className="btn" onClick={() => go({ k: 'home' })}>{t('map')}</button></div>
+        </>
       )}
+
+      {screen.k === 'cert' && <Certificate p={p} onBack={() => go({ k: 'home' })} />}
 
       {screen.k === 'parent' && (
         <main className="parent">
           <h2>{t('parents')}</h2>
           <div className="parent-box">
             <p>{t('pStreak')} <b>{streak(p)}</b></p>
-            <p>{t('pStars')} <b>{totalStars}</b> / {STOPS.length * 3}</p>
-            <p>{t('pToday')} <b>{done.length}</b> / {STOPS.length}</p>
+            <p>{t('pStars')} <b>{gameStars}</b> / {STOPS.length * 3}</p>
+            <p>{t('pToday')} <b>{doneToday.length}</b></p>
           </div>
+
+          <h3>{t('settingsTitle')}</h3>
+          <div className="parent-box settings">
+            <label className="field">
+              <span>{t('childName')}</span>
+              <input
+                type="text" maxLength={30} value={p.settings.childName}
+                onChange={(e) => { const v = e.target.value; update((o) => ({ ...o, settings: { ...o.settings, childName: v } })); }}
+              />
+            </label>
+            <p className="field-title">{t('remindersTitle')}</p>
+            {(['morning', 'night'] as const).map((k) => (
+              <div key={k} className="rem-row">
+                <label className="switch">
+                  <input type="checkbox" checked={p.settings[k].on} onChange={(e) => setReminder(k, { ...p.settings[k], on: e.target.checked })} />
+                  <span>{t(k === 'morning' ? 'morningRem' : 'nightRem')}</span>
+                </label>
+                <input type="time" value={p.settings[k].time} onChange={(e) => setReminder(k, { ...p.settings[k], time: e.target.value })} />
+              </div>
+            ))}
+            <p className="hint">{remindersAreNative() ? t('remNative') : t('remWeb')}</p>
+            {remBlocked && <p className="hint err">{t('remBlocked')}</p>}
+          </div>
+
+          <button className="btn big" onClick={() => go({ k: 'cert' })}>{t('certBtn')}</button>
+
           <h3>{t('refs')}</h3>
           {STOPS.map((s) => (
             <details key={s.id} className="refs">
@@ -147,7 +194,7 @@ export default function App() {
           </div>
           <button className="btn danger" onClick={() => {
             if (!armReset) { setArmReset(true); setTimeout(() => setArmReset(false), 4000); return; }
-            setArmReset(false); update(() => ({ stars: {}, habits: {} }));
+            setArmReset(false); update((o) => ({ ...o, stars: {}, diary: {}, badgesSeen: [] }));
           }}>{armReset ? t('resetSure') : t('reset')}</button>
           <button className="btn" onClick={() => go({ k: 'home' })}>{t('map')}</button>
         </main>
@@ -155,6 +202,7 @@ export default function App() {
 
       {gate && <ParentGate onPass={() => { const f = gate; setGate(null); f(); }} onCancel={() => setGate(null)} />}
       {langOpen && <LangModal onClose={() => setLangOpen(false)} />}
+      {newBadges.length > 0 && <BadgePopup ids={newBadges} onClose={() => { sfx.tap(); setNewBadges([]); }} />}
     </div>
   );
 }
