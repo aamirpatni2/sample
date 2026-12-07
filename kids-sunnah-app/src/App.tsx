@@ -8,6 +8,7 @@ import { ParentGate } from './components/ParentGate';
 import { LangPicker, LangModal } from './components/LangPicker';
 import { Diary, BadgePopup } from './components/Diary';
 import { Certificate } from './components/Certificate';
+import { Sanad } from './components/Sanad';
 import { sfx } from './sound';
 import { useLang, refIn } from './i18n';
 import { loadFamily, saveFamily, emptyProgress, FREE_STOPS, TEST_MODE, type Family, type Child } from './family';
@@ -15,7 +16,7 @@ import { ChildPicker, ChildForm, Scoreboard, Paywall, canAddChild } from './comp
 import { applyReminders, askBrowserPermission, dueBanner, remindersAreNative } from './reminders';
 
 const LOGO = 'brand/logo.svg';
-type Screen = { k: 'home' } | { k: 'stop'; id: string } | { k: 'diary' } | { k: 'parent' } | { k: 'cert' } | { k: 'score' };
+type Screen = { k: 'home' } | { k: 'stop'; id: string } | { k: 'diary' } | { k: 'parent' } | { k: 'cert' } | { k: 'score' } | { k: 'sanad' };
 
 export default function App() {
   const { t, tr, lang } = useLang();
@@ -197,7 +198,7 @@ export default function App() {
 
       {screen.k === 'diary' && (
         <>
-          <Diary p={p} update={update} onCertificate={() => go({ k: 'cert' })} />
+          <Diary p={p} update={update} onCertificate={() => go({ k: 'cert' })} onSanad={() => go({ k: 'sanad' })} />
           <div className="center-row"><button className="btn" onClick={() => go({ k: 'home' })}>{t('map')}</button></div>
         </>
       )}
@@ -208,6 +209,8 @@ export default function App() {
           <div className="center-row"><button className="btn" onClick={() => go({ k: 'home' })}>{t('map')}</button></div>
         </>
       )}
+
+      {screen.k === 'sanad' && <Sanad name={child.name} onBack={() => go({ k: 'diary' })} />}
 
       {screen.k === 'cert' && <Certificate p={p} onBack={() => go({ k: 'home' })} />}
 

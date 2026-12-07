@@ -5,7 +5,7 @@ import { useLang, refIn, type Lang } from '../i18n';
 import { ParentGate } from './ParentGate';
 import { sfx } from '../sound';
 
-type Tab = 'today' | 'calendar' | 'badges';
+type Tab = 'today' | 'week' | 'calendar' | 'badges';
 const locale = (lang: Lang) => (lang === 'ar' ? 'ar-u-nu-latn' : lang === 'ur' ? 'ur-PK-u-nu-latn' : 'en-GB');
 
 // Sticker for a day by how many sunnahs a parent confirmed.
@@ -16,10 +16,11 @@ export function sticker(n: number) {
   return '🌱';
 }
 
-export function Diary({ p, update, onCertificate }: {
+export function Diary({ p, update, onCertificate, onSanad }: {
   p: Progress;
   update: (fn: (p: Progress) => Progress) => void;
   onCertificate: () => void;
+  onSanad: () => void;
 }) {
   const { t } = useLang();
   const [tab, setTab] = useState<Tab>('today');
@@ -27,15 +28,16 @@ export function Diary({ p, update, onCertificate }: {
     <main className="diary">
       <h2>📒 {t('diaryTitle')}</h2>
       <div className="tabs" role="tablist">
-        {(['today', 'calendar', 'badges'] as Tab[]).map((k) => (
+        {(['today', 'week', 'calendar', 'badges'] as Tab[]).map((k) => (
           <button key={k} role="tab" aria-selected={tab === k} className={tab === k ? 'on' : ''} onClick={() => { sfx.tap(); setTab(k); }}>
-            {t(k === 'today' ? 'tabToday' : k === 'calendar' ? 'tabCalendar' : 'tabBadges')}
+            {t(k === 'today' ? 'tabToday' : k === 'week' ? 'tabWeek' : k === 'calendar' ? 'tabCalendar' : 'tabBadges')}
           </button>
         ))}
       </div>
       {tab === 'today' && <Today p={p} update={update} />}
+      {tab === 'week' && <WeekGrid p={p} />}
       {tab === 'calendar' && <Calendar p={p} />}
-      {tab === 'badges' && <Badges p={p} />}
+      {tab === 'badges' && <Badges p={p} onSanad={onSanad} />}
       <button className="btn cert-btn" onClick={onCertificate}>{t('certBtn')}</button>
     </main>
   );
@@ -87,6 +89,7 @@ function Today({ p, update }: { p: Progress; update: (fn: (p: Progress) => Progr
           </div>
         : <p className="hint">{t('markHint')}</p>}
 
+      <p className="day-score">{t('dayScore')} <b dir="ltr">{(confirmed || log.marked).length} / {DIARY.length}</b></p>
       {GROUPS.map((g) => (
         <div key={g.id} className="d-group">
           <h3>{g.icon} {tr(g.title)}</h3>
@@ -102,6 +105,7 @@ function Today({ p, update }: { p: Progress; update: (fn: (p: Progress) => Progr
                   onClick={() => toggle(d.id)}
                   title={refIn(d.ref, lang)}
                 >
+                  <span className="d-num">{DIARY.indexOf(d) + 1}</span>
                   <span className="d-icon">{d.icon}</span>
                   <span className="d-label">{tr(d.label)}</span>
                   <span className="d-check">{isConfirmed ? (d.id === sotd.id ? '⭐⭐' : '⭐') : isMarked ? '✋' : '○'}</span>
@@ -207,19 +211,29 @@ function Calendar({ p }: { p: Progress }) {
   );
 }
 
-function Badges({ p }: { p: Progress }) {
+function Badges({ p, onSanad }: { p: Progress; onSanad: () => void }) {
   const { t, tr } = useLang();
   const s = stats(p);
   const got = BADGES.filter((b) => b.value(s) >= b.goal).length;
   return (
     <section className="badges">
       <p className="badges-count">{t('badgesCount', { n: got, t: BADGES.length })}</p>
-      <div className="badge-grid">
-        {BADGES.map((b) => {
+      <div className="book-badges-head">
+        <img src="art/3d/p119-056.webp" alt="" />
+        <b>{t('bookBadges')}</b>
+        <small>{t('bookBadgesSub')}</small>
+      </div>
+      {BADGES.find((b) => b.gold && b.value(s) >= b.goal) && (
+        <button className="btn big go sanad-btn" onClick={onSanad}>{t('sanadBtn')}</button>
+      )}
+      {[true, false].map((book) => (
+      <div key={String(book)} className="badge-grid">
+        {BADGES.filter((b) => !!b.book === book).map((b) => {
           const v = Math.min(b.value(s), b.goal);
           const on = v >= b.goal;
           return (
-            <div key={b.id} className={`badge ${on ? 'on' : ''}`}>
+            <div key={b.id} className={`badge ${on ? 'on' : ''} ${b.book ? 'book' : ''} ${b.gold ? 'gold' : ''}`}>
+              {b.book && <span className="badge-no">{t('badgeNo', { n: BADGES.indexOf(b) + 1 })}</span>}
               <span className="badge-icon">{b.icon}</span>
               <b>{tr(b.name)}</b>
               <small>{tr(b.how)}</small>
@@ -228,6 +242,48 @@ function Badges({ p }: { p: Progress }) {
             </div>
           );
         })}
+      </div>
+      ))}
+    </section>
+  );
+}
+
+// The book's weekly checklist: 23 rows × Monday–Sunday of this week.
+function WeekGrid({ p }: { p: Progress }) {
+  const { t, tr, lang } = useLang();
+  const now = new Date();
+  const monday = new Date(now.getFullYear(), now.getMonth(), now.getDate() - ((now.getDay() + 6) % 7));
+  const days = Array.from({ length: 7 }, (_, i) => new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() + i));
+  const keys = days.map((d) => d.toLocaleDateString('en-CA'));
+  const sets = keys.map((k) => new Set(confirmedOn(p, k)));
+  const todayK = today();
+  return (
+    <section className="week-grid">
+      <p className="hint">{t('weekHint')}</p>
+      <div className="wg scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th className="wg-item">{t('weekSunnah')}</th>
+              {days.map((d, i) => <th key={i} className={keys[i] === todayK ? 'is-today' : ''}>{d.toLocaleDateString(locale(lang), { weekday: 'short' })}</th>)}
+            </tr>
+          </thead>
+          <tbody>
+            {DIARY.map((d, r) => (
+              <tr key={d.id} className={r === 12 ? 'part2' : ''}>
+                <td className="wg-n">{r + 1}</td>
+                <td className="wg-item">{d.icon} {tr(d.label).split(':')[0]}</td>
+                {sets.map((s, i) => <td key={i} className={`wg-c ${keys[i] === todayK ? 'is-today' : ''}`}>{s.has(d.id) ? '✅' : ''}</td>)}
+              </tr>
+            ))}
+            <tr className="wg-total">
+              <td></td>
+              <td className="wg-item">{t('weekScore')}</td>
+              {sets.map((s, i) => <td key={i} dir="ltr">{s.size ? `${s.size}/23` : ''}</td>)}
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
   );

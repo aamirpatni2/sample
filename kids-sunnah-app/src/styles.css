@@ -345,3 +345,32 @@ html[dir=rtl] .cal-head .icon-btn { transform: scaleX(-1); }
 .kid-row { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; align-items: center; gap: 8px; }
 .btn.google { background: #fff; border: 2px solid #ddd; width: 100%; font-family: system-ui; }
 .paywall ul { text-align: start; padding-inline-start: 18px; line-height: 2.1; }
+
+/* ---------- book checklist & badges ---------- */
+.tabs { grid-template-columns: repeat(4, 1fr); }
+.tabs button { font-size: .85rem; }
+.d-num { min-width: 26px; height: 26px; border-radius: 50%; background: #155e75; color: #fff; font: 700 .8rem system-ui; display: grid; place-items: center; flex-shrink: 0; }
+.day-score { text-align: center; background: #155e75; color: #fff; border-radius: 14px; padding: 4px 10px; }
+.day-score b { font-family: system-ui; font-size: 1.2rem; color: var(--gold); }
+.week-grid .wg { overflow-x: auto; background: #fff; border-radius: 16px; box-shadow: 0 3px 10px #0001; }
+.week-grid table { border-collapse: collapse; width: 100%; font-size: .78rem; }
+.week-grid th { background: #9a5a1f; color: #fff; padding: 4px 2px; font-weight: 400; white-space: nowrap; }
+.week-grid td { border-bottom: 1px solid #eee; padding: 2px 3px; text-align: center; }
+.week-grid .wg-item { text-align: start; min-width: 120px; line-height: 1.8; }
+.week-grid .wg-n { color: #fff; background: #155e75; font-family: system-ui; font-weight: 700; }
+.week-grid .wg-c { min-width: 30px; }
+.week-grid .is-today { background: #fff7d6; }
+.week-grid th.is-today { background: #d4a72c; }
+.week-grid tr.part2 td { border-top: 3px solid #155e75; }
+.week-grid .wg-total td { background: #fdf3e3; font-family: system-ui; font-weight: 700; }
+.book-badges-head { position: relative; border-radius: 18px; overflow: hidden; text-align: center; color: #fff; }
+.book-badges-head img { width: 100%; height: 110px; object-fit: cover; filter: brightness(.6); }
+.book-badges-head b, .book-badges-head small { position: absolute; inset-inline: 0; text-shadow: 0 2px 4px #000a; }
+.book-badges-head b { top: 22px; font-size: 1.15rem; }
+.book-badges-head small { top: 62px; font-size: .75rem; }
+.badge.book { border: 3px dashed #c8894a; }
+.badge-no { background: #155e75; color: #fff; border-radius: 99px; padding: 0 10px; font-size: .7rem; }
+.badge.gold.on { background: linear-gradient(160deg, #fff4c2, #f3c443); }
+.badge.gold .badge-no { background: #9a5a1f; }
+.badge-grid + .badge-grid { margin-top: 14px; }
+.sanad-btn { align-self: center; }
