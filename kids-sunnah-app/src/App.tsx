@@ -10,7 +10,7 @@ import { Diary, BadgePopup } from './components/Diary';
 import { Certificate } from './components/Certificate';
 import { sfx } from './sound';
 import { useLang, refIn } from './i18n';
-import { loadFamily, saveFamily, emptyProgress, FREE_STOPS, type Family, type Child } from './family';
+import { loadFamily, saveFamily, emptyProgress, FREE_STOPS, TEST_MODE, type Family, type Child } from './family';
 import { ChildPicker, ChildForm, Scoreboard, Paywall, canAddChild } from './components/FamilyScreens';
 import { applyReminders, askBrowserPermission, dueBanner, remindersAreNative } from './reminders';
 
@@ -238,7 +238,9 @@ export default function App() {
             <p className="hint">{t('loginSoon')}</p>
             <p><b>{fam.unlocked ? t('fullOn') : t('freeOn')}</b></p>
             {!fam.unlocked && <button className="btn big go" onClick={() => setPaywall(true)}>⭐ {t('paywallTitle')}</button>}
-            <button className="btn ghost" onClick={() => setF((f) => ({ ...f, unlocked: !f.unlocked }))}>{t('demoUnlock')}</button>
+            {TEST_MODE
+              ? <p className="hint">{t('testMode')}</p>
+              : <button className="btn ghost" onClick={() => setF((f) => ({ ...f, unlocked: !f.unlocked }))}>{t('demoUnlock')}</button>}
           </div>
 
           <h3>{t('settingsTitle')}</h3>

@@ -177,6 +177,7 @@ const UI = {
   buy: l('خریدیں', 'Buy', 'شراء'),
   buySoon: l('خریداری Google Play / App Store کے ذریعے ہوگی (جلد)', 'Purchase will be through Google Play / App Store (coming soon)', 'سيتم الشراء عبر Google Play / App Store (قريبًا)'),
   demoUnlock: l('🧪 ڈیمو: مکمل ورژن کھولیں / بند کریں', '🧪 Demo: unlock / lock the full version', '🧪 تجربة: فتح / قفل النسخة الكاملة'),
+  testMode: l('🧪 ٹیسٹنگ: ابھی تمام فیچرز سب کے لیے کھلے ہیں۔ لانچ پر مفت/پیڈ لاک لگے گا۔', '🧪 Testing: all features are open for everyone for now. The free/paid lock comes at launch.', '🧪 تجربة: كل الميزات مفتوحة للجميع الآن، والقفل المجاني/المدفوع عند الإطلاق.'),
   fullOn: l('✅ مکمل ورژن کھلا ہے', '✅ Full version unlocked', '✅ النسخة الكاملة مفتوحة'),
   freeOn: l('مفت ورژن', 'Free version', 'النسخة المجانية'),
   loginTitle: l('👤 اکاؤنٹ', '👤 Account', '👤 الحساب'),

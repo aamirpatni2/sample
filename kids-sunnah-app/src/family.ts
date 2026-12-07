@@ -14,6 +14,10 @@ export type Family = {
 };
 
 const KEY = 'ekdin.family.v1';
+
+// TESTING PERIOD: every feature is unlocked for everyone so the client can check the whole app.
+// Before launch set this to false; the free/paid lock then works from the store purchase.
+export const TEST_MODE = true;
 export const AVATARS = ['🧒', '👦', '👧', '🧕', '👶', '🦁', '🐱', '🐼', '🦋', '🌙', '⭐', '🌸'];
 export const FREE_STOPS = ['wake', 'miswak', 'wudu', 'eat', 'sleep'];
 export const FREE_CHILDREN = 1;
@@ -23,7 +27,7 @@ export const emptyProgress = (): Progress => ({ stars: {}, diary: {}, badgesSeen
 export function loadFamily(): Family {
   try {
     const raw = localStorage.getItem(KEY);
-    if (raw) return { goal: 300, unlocked: false, ...JSON.parse(raw) };
+    if (raw) { const f = { goal: 300, unlocked: false, ...JSON.parse(raw) }; if (TEST_MODE) f.unlocked = true; return f; }
   } catch { /* ignore */ }
   // Migrate the single-child progress of earlier versions into a first child.
   const old = loadSingle();
@@ -32,10 +36,10 @@ export function loadFamily(): Family {
     const id = newId();
     return {
       children: [{ id, name: old.settings.childName || '', age: 7, gender: 'boy', avatar: '🧒' }],
-      active: id, data: { [id]: old }, unlocked: false, goal: 300,
+      active: id, data: { [id]: old }, unlocked: TEST_MODE, goal: 300,
     };
   }
-  return { children: [], active: null, data: {}, unlocked: false, goal: 300 };
+  return { children: [], active: null, data: {}, unlocked: TEST_MODE, goal: 300 };
 }
 
 export function saveFamily(f: Family) {
