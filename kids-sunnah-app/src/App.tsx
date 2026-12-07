@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { STOPS } from './data/stops';
+import { STOPS, SECTIONS } from './data';
 import { sunnahOfDay } from './data/diary';
 import { load, save, today, streak, totalStars, unlockedBadges, confirmedOn, weekSummary, type Progress, type Reminder } from './progress';
 import { StopScreen } from './components/StopScreen';
@@ -113,25 +113,34 @@ export default function App() {
             <small>{t('sotdHome')}</small>
             <span>{sotd.icon} <b>{tr(sotd.label)}</b> {doneToday.includes(sotd.id) ? '⭐⭐' : ''}</span>
           </button>
-          <div className="path">
-            {STOPS.map((s, i) => (
-              <button
-                key={s.id}
-                className={`node ${i % 2 ? 'left' : 'right'} ${p.stars[s.id] ? 'cleared' : ''}`}
-                style={{ background: `linear-gradient(150deg, ${s.sky[0]}, ${s.sky[1]})` }}
-                onClick={() => go({ k: 'stop', id: s.id })}
-              >
-                <span className="node-art">
-                  {s.mapArt ? <img src={`art/3d/${s.mapArt}.webp`} alt="" /> : <span className="node-emoji">{s.emoji}</span>}
-                </span>
-                <span className="node-info">
-                  <small>{i + 1} · {tr(s.time)}</small>
-                  <b>{tr(s.title)}</b>
-                  <Stars n={p.stars[s.id] || 0} />
-                </span>
-              </button>
-            ))}
-          </div>
+          {SECTIONS.map((sec) => (
+            <section key={sec.id} className="map-section">
+              <h2 className="section-title"><span>{sec.icon}</span> {tr(sec.title)}</h2>
+              <div className="path">
+                {sec.stops.map((id) => {
+                  const s = STOPS.find((x) => x.id === id)!;
+                  const i = STOPS.indexOf(s);
+                  return (
+                    <button
+                      key={s.id}
+                      className={`node ${i % 2 ? 'left' : 'right'} ${p.stars[s.id] ? 'cleared' : ''}`}
+                      style={{ background: `linear-gradient(150deg, ${s.sky[0]}, ${s.sky[1]})` }}
+                      onClick={() => go({ k: 'stop', id: s.id })}
+                    >
+                      <span className="node-art">
+                        {s.mapArt ? <img src={`art/3d/${s.mapArt}.webp`} alt="" /> : <span className="node-emoji">{s.emoji}</span>}
+                      </span>
+                      <span className="node-info">
+                        <small>{i + 1} · {tr(s.time)}</small>
+                        <b>{tr(s.title)}</b>
+                        <Stars n={p.stars[s.id] || 0} />
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            </section>
+          ))}
           <button className="btn big tracker-btn" onClick={() => go({ k: 'diary' })}>{t('diaryBtn')}</button>
           <p className="streak">{t('streak', { n: streak(p) })}</p>
         </main>

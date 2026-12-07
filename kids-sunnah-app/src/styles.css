@@ -298,3 +298,6 @@ html[dir=rtl] .cal-head .icon-btn { transform: scaleX(-1); }
 .badge-pop > .btn { position: sticky; bottom: 0; }
 .cal-head .icon-btn { font-family: system-ui, sans-serif; line-height: 1; }
 .cal-wd { font-size: .62rem; overflow: hidden; white-space: nowrap; text-overflow: clip; }
+.map-section { margin-top: 6px; }
+.section-title { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 1.15rem; color: var(--green-d); margin: 10px 0 0; }
+.section-title span { font-size: 1.5rem; }

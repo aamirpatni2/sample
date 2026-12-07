@@ -1,6 +1,6 @@
 // All progress lives on the device (localStorage): no accounts, no tracking. Fits the
 // Google Play Families / Apple Kids rules.
-import { DIARY, BADGES, sunnahOfDay, type BadgeStats } from './data/diary';
+import { BADGES, FULL_DAY, sunnahOfDay, type BadgeStats } from './data/diary';
 
 const KEY = 'ekdin.v1';
 
@@ -78,7 +78,7 @@ export function stats(p: Progress): BadgeStats {
   const sets = days.map((k) => new Set(confirmedOn(p, k)));
   return {
     confirmedDays: days.length,
-    fullDays: sets.filter((s) => DIARY.every((d) => s.has(d.id))).length,
+    fullDays: sets.filter((s) => s.size >= FULL_DAY).length,
     total: sets.reduce((a, s) => a + s.size, 0),
     sotdDone: days.filter((k) => confirmedOn(p, k).includes(sunnahOfDay(k).id)).length,
     daysWith: (ids) => sets.filter((s) => ids.every((i) => s.has(i))).length,

@@ -107,7 +107,7 @@ const UI = {
   nothingMarked: l('ابھی کوئی سنت نہیں چُنی گئی۔', 'Nothing ticked yet.', 'لم تُختر أي سنة بعد.'),
   praiseTip: l('💚 تصدیق کے بعد بچے کو شاباش ضرور دیں!', '💚 After confirming, don’t forget to praise your child!', '💚 لا تنسَ أن تمدح طفلك بعد التأكيد!'),
   dayDone: l('ماشاء اللہ! آج {n} سنتوں پر عمل 🎉', 'MashaAllah! {n} sunnahs today 🎉', 'ما شاء الله! {n} سنن اليوم 🎉'),
-  legend: l('🌟 پورا دن · ⭐ آدھے سے زیادہ · 🌱 شروعات', '🌟 Full day · ⭐ Over half · 🌱 Started', '🌟 يوم كامل · ⭐ أكثر من النصف · 🌱 بداية'),
+  legend: l('🌟 20+ سنتیں · ⭐ 10+ سنتیں · 🌱 شروعات', '🌟 20+ sunnahs · ⭐ 10+ sunnahs · 🌱 Started', '🌟 20+ سنة · ⭐ 10+ سنن · 🌱 بداية'),
   thisMonth: l('اس مہینے: {n} دن، {s} سنتیں', 'This month: {n} days, {s} sunnahs', 'هذا الشهر: {n} أيام، {s} سنة'),
   badgesTitle: l('میرے بیجز', 'My badges', 'أوسمتي'),
   badgesCount: l('{n} / {t} بیج ملے', '{n} / {t} badges earned', 'حصلتَ على {n} / {t} أوسمة'),
@@ -164,6 +164,17 @@ const REF_WORDS: [RegExp, string, string][] = [
   [/کتاب «ایک دن حضور ﷺ کے ساتھ»/g, 'Book “Ek Din Huzoor ﷺ ke Saath”', 'كتاب «يوم مع النبي ﷺ»'],
   [/مسواک کی سنتیں/g, 'Sunnahs of the miswak', 'سنن السواك'],
   [/سوتے وقت کی سنتیں/g, 'Sunnahs of sleeping', 'سنن النوم'],
+  [/جوتا پہننے کی سنتیں/g, 'Sunnahs of wearing shoes', 'سنن لبس الحذاء'],
+  [/شمائل ترمذی/g, 'Shama’il at-Tirmidhi', 'الشمائل للترمذي'],
+  [/طبرانی/g, 'At-Tabarani', 'الطبراني'],
+  [/مشکوٰۃ/g, 'Mishkat', 'مشكاة المصابيح'],
+  [/امام نوویؒ/g, 'Imam an-Nawawi', 'الإمام النووي'],
+  [/عمل الیوم واللیلۃ، ابن السنی/g, '‘Amal al-Yawm wa al-Laylah, Ibn as-Sunni', 'عمل اليوم والليلة لابن السني'],
+  [/ملخصاً شمائل رسول اللہ ﷺ/g, 'summarised from Shama’il Rasulillah ﷺ', 'ملخّصًا من شمائل رسول الله ﷺ'],
+  [/معارف السنن/g, 'Ma‘arif as-Sunan', 'معارف السنن'],
+  [/کتاب الصلوٰۃ/g, 'Book of Prayer', 'كتاب الصلاة'],
+  [/حضور ﷺ کا حلیہ مبارک — ڈاکٹر محمد اعظم رضا تبسم/g, 'The blessed appearance of the Prophet ﷺ, Dr Muhammad Azam Raza Tabassum', 'حلية النبي ﷺ، د. محمد أعظم رضا تبسم'],
+  [/صفحہ (\d+)/g, 'p. $1', 'ص $1'],
 ];
 export function refIn(ur: string, lang: Lang): string {
   if (lang === 'ur') return ur;

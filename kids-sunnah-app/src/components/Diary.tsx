@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { DIARY, GROUPS, BADGES, sunnahOfDay } from '../data/diary';
+import { DIARY, GROUPS, BADGES, FULL_DAY, GOOD_DAY, sunnahOfDay } from '../data/diary';
 import { today, addDays, confirmedOn, dayStars, stats, type Progress } from '../progress';
 import { useLang, refIn, type Lang } from '../i18n';
 import { ParentGate } from './ParentGate';
@@ -11,8 +11,8 @@ const locale = (lang: Lang) => (lang === 'ar' ? 'ar-u-nu-latn' : lang === 'ur' ?
 // Sticker for a day by how many sunnahs a parent confirmed.
 export function sticker(n: number) {
   if (!n) return '';
-  if (n >= DIARY.length) return '🌟';
-  if (n >= DIARY.length / 2) return '⭐';
+  if (n >= FULL_DAY) return '🌟';
+  if (n >= GOOD_DAY) return '⭐';
   return '🌱';
 }
 
@@ -88,10 +88,10 @@ function Today({ p, update }: { p: Progress; update: (fn: (p: Progress) => Progr
         : <p className="hint">{t('markHint')}</p>}
 
       {GROUPS.map((g) => (
-        <div key={g.stop} className="d-group">
+        <div key={g.id} className="d-group">
           <h3>{g.icon} {tr(g.title)}</h3>
           <div className="d-items">
-            {DIARY.filter((d) => d.stop === g.stop).map((d) => {
+            {DIARY.filter((d) => g.stops.includes(d.stop)).map((d) => {
               const isConfirmed = confirmed?.includes(d.id);
               const isMarked = log.marked.includes(d.id);
               return (

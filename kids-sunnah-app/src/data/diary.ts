@@ -13,11 +13,17 @@ export const DIARY: DiaryItem[] = [
   // 🪥 miswak
   { id: 'm_wudu', stop: 'miswak', icon: '🪥', label: l('وضو میں مسواک کی', 'Used the miswak in wudu', 'استعملتُ السواك في الوضوء'), ref: 'صحیح مسلم، جلد 1، حدیث 595' },
   { id: 'm_home', stop: 'miswak', icon: '🏠', label: l('گھر آ کر سب سے پہلے مسواک کی', 'Used the miswak first thing when I came home', 'استعملتُ السواك أول ما دخلتُ البيت'), ref: 'کتاب «ایک دن حضور ﷺ کے ساتھ»، مسواک کی سنتیں' },
+  // 🚪 washroom
+  { id: 'b_dua', stop: 'washroom', icon: '🚪', label: l('بیت الخلاء کی دعا پڑھی، بایاں پاؤں پہلے رکھا', 'Said the washroom dua and stepped in with my left foot', 'قرأتُ دعاء الخلاء ودخلتُ باليسرى'), ref: 'صحیح بخاری، جلد 1، حدیث 142' },
   // 💧 wudu
   { id: 'u_bismillah', stop: 'wudu', icon: '🤲', label: l('نیت کر کے بسم اللہ سے وضو شروع کیا', 'Started wudu with intention and Bismillah', 'بدأتُ الوضوء بالنية والبسملة'), ref: 'سنن نسائی، جلد 1، حدیث 76' },
   { id: 'u_right', stop: 'wudu', icon: '👉', label: l('وضو دائیں طرف سے شروع کیا', 'Began wudu with the right side', 'بدأتُ الوضوء باليمين'), ref: 'صحیح بخاری، جلد 1، حدیث 167' },
   { id: 'u_water', stop: 'wudu', icon: '🚰', label: l('وضو میں پانی بچایا، نل بند رکھا', 'Saved water in wudu and kept the tap off', 'وفّرتُ الماء في الوضوء وأغلقتُ الصنبور'), ref: 'صحیح بخاری، جلد 1، حدیث 201' },
   { id: 'u_dua', stop: 'wudu', icon: '☝️', label: l('وضو کے بعد کلمہ شہادت پڑھا', 'Said the Shahadah after wudu', 'قلتُ الشهادتين بعد الوضوء'), ref: 'سنن ابوداؤد، جلد 1، حدیث 169' },
+  // 👕 getting ready
+  { id: 'c_right', stop: 'clothes', icon: '👕', label: l('کپڑے دائیں طرف سے پہنے', 'Got dressed starting with the right side', 'لبستُ ثيابي باليمين'), ref: 'صحیح بخاری، جلد 1، حدیث 168' },
+  { id: 'hr_comb', stop: 'hair', icon: '💇', label: l('کنگھا دائیں طرف سے کیا', 'Combed my hair starting from the right', 'سرّحتُ شعري بدءًا باليمين'), ref: 'صحیح بخاری، جلد 7، حدیث 5926' },
+  { id: 'sh_right', stop: 'shoes', icon: '👟', label: l('دایاں جوتا پہلے پہنا', 'Put my right shoe on first', 'لبستُ الحذاء الأيمن أولًا'), ref: 'صحیح بخاری، جلد 7، حدیث 5854' },
   // 🍽️ eating
   { id: 'e_wash', stop: 'eat', icon: '🧼', label: l('کھانے سے پہلے اور بعد ہاتھ دھوئے', 'Washed my hands before and after eating', 'غسلتُ يديّ قبل الطعام وبعده'), ref: 'جامع ترمذی، جلد 1، حدیث 1906' },
   { id: 'e_bismillah', stop: 'eat', icon: '🤲', label: l('بسم اللہ پڑھ کر کھانا شروع کیا', 'Said Bismillah before eating', 'سمّيتُ الله قبل الطعام'), ref: 'صحیح بخاری، جلد 7، حدیث 5376' },
@@ -25,6 +31,14 @@ export const DIARY: DiaryItem[] = [
   { id: 'e_sit', stop: 'eat', icon: '🍽️', label: l('دسترخوان پر بیٹھ کر کھایا', 'Ate sitting at the dastarkhwan', 'أكلتُ جالسًا على السُّفرة'), ref: 'صحیح بخاری، جلد 7، حدیث 5386' },
   { id: 'e_nofault', stop: 'eat', icon: '🙂', label: l('کھانے میں عیب نہیں نکالا', 'Didn’t complain about the food', 'لم أَعِب الطعام'), ref: 'صحیح بخاری، جلد 7، حدیث 5409' },
   { id: 'e_dua', stop: 'eat', icon: '🤲', label: l('کھانے کے بعد دعا پڑھی', 'Said the dua after eating', 'قرأتُ الدعاء بعد الطعام'), ref: 'سنن ابوداؤد، جلد 3، حدیث 450' },
+  // 🥛 water
+  { id: 'd_sunnah', stop: 'water', icon: '🥛', label: l('بیٹھ کر، دائیں ہاتھ سے، تین سانس میں پانی پیا', 'Drank water sitting, with my right hand, in three breaths', 'شربتُ جالسًا بيميني على ثلاثة أنفاس'), ref: 'صحیح مسلم، جلد 3، حدیث 5233، 5242' },
+  // 🤝 people
+  { id: 'p_salam', stop: 'people', icon: '👋', label: l('سلام میں پہل کی', 'Said salam first', 'بدأتُ بالسلام'), ref: 'صحیح بخاری، جلد 7، حدیث 6236' },
+  { id: 'p_smile', stop: 'people', icon: '😊', label: l('مسکرا کر لوگوں سے ملا', 'Met people with a smile', 'لقيتُ الناس مبتسمًا'), ref: 'صحیح مسلم، جلد 3، حدیث 6633' },
+  { id: 'h_salam', stop: 'home', icon: '🏡', label: l('گھر میں سلام کر کے داخل ہوا', 'Said salam when I came home', 'سلّمتُ عند دخول البيت'), ref: 'سنن ابوداؤد، جلد 3، حدیث 1657' },
+  { id: 'sn_hamd', stop: 'sneeze', icon: '🤧', label: l('چھینک پر الحمد للہ کہا (یا جواب دیا)', 'Said Alhamdulillah when I sneezed (or replied)', 'قلتُ الحمد لله عند العطاس (أو شمّتُ)'), ref: 'سنن ابوداؤد، جلد 3، حدیث 1596' },
+  { id: 'y_cover', stop: 'yawn', icon: '🥱', label: l('جمائی آئی تو منہ ڈھانپا', 'Covered my mouth when I yawned', 'غطّيتُ فمي عند التثاؤب'), ref: 'سنن ابوداؤد، جلد 3، حدیث 1592' },
   // 🌙 sleeping
   { id: 's_wudu', stop: 'sleep', icon: '💧', label: l('باوضو ہو کر سویا', 'Slept with wudu', 'نمتُ على وضوء'), ref: 'صحیح بخاری، جلد 7، حدیث 6311' },
   { id: 's_dust', stop: 'sleep', icon: '🛏️', label: l('سونے سے پہلے بستر جھاڑا', 'Dusted my bed before sleeping', 'نفضتُ فراشي قبل النوم'), ref: 'صحیح بخاری، جلد 7، حدیث 6320' },
@@ -36,13 +50,17 @@ export const DIARY: DiaryItem[] = [
   { id: 's_forgive', stop: 'sleep', icon: '💚', label: l('سونے سے پہلے سب کو معاف کیا', 'Forgave everyone before sleeping', 'سامحتُ الجميع قبل النوم'), ref: 'کتاب «ایک دن حضور ﷺ کے ساتھ»، سوتے وقت کی سنتیں' },
 ];
 
-export const GROUPS: { stop: string; icon: string; title: L }[] = [
-  { stop: 'wake', icon: '🌅', title: l('صبح اُٹھ کر', 'Waking up', 'عند الاستيقاظ') },
-  { stop: 'miswak', icon: '🪥', title: l('مسواک', 'Miswak', 'السواك') },
-  { stop: 'wudu', icon: '💧', title: l('وضو', 'Wudu', 'الوضوء') },
-  { stop: 'eat', icon: '🍽️', title: l('کھانا', 'Eating', 'الطعام') },
-  { stop: 'sleep', icon: '🌙', title: l('سوتے وقت', 'Bedtime', 'عند النوم') },
+export const GROUPS: { id: string; icon: string; title: L; stops: string[] }[] = [
+  { id: 'morning', icon: '🌅', title: l('صبح', 'Morning', 'الصباح'), stops: ['wake', 'miswak', 'washroom', 'wudu'] },
+  { id: 'ready', icon: '👕', title: l('تیاری', 'Getting ready', 'الاستعداد'), stops: ['clothes', 'hair', 'shoes'] },
+  { id: 'food', icon: '🍽️', title: l('کھانا پینا', 'Food and drink', 'الطعام والشراب'), stops: ['eat', 'water'] },
+  { id: 'people', icon: '🤝', title: l('لوگوں کے ساتھ', 'With people', 'مع الناس'), stops: ['people', 'home', 'guests', 'sneeze', 'yawn'] },
+  { id: 'night', icon: '🌙', title: l('رات', 'Night', 'الليل'), stops: ['sleep'] },
 ];
+
+// A day's sticker: fixed targets, so a "full" day stays reachable as the diary grows.
+export const FULL_DAY = 20;
+export const GOOD_DAY = 10;
 
 // Same sunnah for everyone on the same date, changes every day.
 export function sunnahOfDay(date: string): DiaryItem {
@@ -55,7 +73,7 @@ export function sunnahOfDay(date: string): DiaryItem {
 // Badges reward CONSISTENCY: the number of parent-confirmed days for a sunnah (or group).
 export type BadgeStats = {
   confirmedDays: number;              // days with at least one confirmed sunnah
-  fullDays: number;                   // days with every sunnah of the diary confirmed
+  fullDays: number;                   // days with FULL_DAY or more confirmed sunnahs
   total: number;                      // all confirmed sunnahs ever
   sotdDone: number;                   // days the "sunnah of the day" was confirmed
   daysWith: (ids: string[]) => number; // days on which ALL of these ids were confirmed
@@ -77,7 +95,7 @@ export const BADGES: Badge[] = [
   { id: 'kursi', icon: '🛡️', name: l('آیت الکرسی کا ساتھی', 'Ayat al-Kursi Friend', 'رفيق آية الكرسي'), how: l('7 دن آیت الکرسی', 'Ayat al-Kursi on 7 days', 'آية الكرسي 7 أيام'), goal: 7, value: (s) => s.daysWith(['s_kursi']) },
   { id: 'challenge', icon: '🎯', name: l('چیلنج چیمپئن', 'Challenge Champion', 'بطل التحدي'), how: l('7 بار سنتِ دن مکمل', 'Sunnah of the day done 7 times', 'سنة اليوم 7 مرات'), goal: 7, value: (s) => s.sotdDone },
   { id: 'week', icon: '📅', name: l('پورا ہفتہ', 'Whole Week', 'أسبوع كامل'), how: l('7 دن ڈائری مکمل', 'Diary filled on 7 days', 'المذكرة 7 أيام'), goal: 7, value: (s) => s.confirmedDays },
-  { id: 'full', icon: '🌟', name: l('سنتوں بھرا دن', 'A Day Full of Sunnah', 'يوم مليء بالسنن'), how: l('ایک دن ساری سنتیں', 'Every sunnah in one day', 'كل السنن في يوم واحد'), goal: 1, value: (s) => s.fullDays },
+  { id: 'full', icon: '🌟', name: l('سنتوں بھرا دن', 'A Day Full of Sunnah', 'يوم مليء بالسنن'), how: l('ایک دن میں 20 سنتیں', '20 sunnahs in one day', '20 سنة في يوم واحد'), goal: 1, value: (s) => s.fullDays },
   { id: 's50', icon: '🥉', name: l('50 سنتیں', '50 Sunnahs', '50 سنة'), how: l('کل 50 سنتیں', '50 sunnahs in total', '50 سنة إجمالًا'), goal: 50, value: (s) => s.total },
   { id: 's150', icon: '🥈', name: l('150 سنتیں', '150 Sunnahs', '150 سنة'), how: l('کل 150 سنتیں', '150 sunnahs in total', '150 سنة إجمالًا'), goal: 150, value: (s) => s.total },
   { id: 's500', icon: '🥇', name: l('500 سنتیں', '500 Sunnahs', '500 سنة'), how: l('کل 500 سنتیں', '500 sunnahs in total', '500 سنة إجمالًا'), goal: 500, value: (s) => s.total },
