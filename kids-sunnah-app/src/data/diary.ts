@@ -24,6 +24,11 @@ export const DIARY: DiaryItem[] = [
   { id: 'c_right', stop: 'clothes', icon: '👕', label: l('کپڑے دائیں طرف سے پہنے', 'Got dressed starting with the right side', 'لبستُ ثيابي باليمين'), ref: 'صحیح بخاری، جلد 1، حدیث 168' },
   { id: 'hr_comb', stop: 'hair', icon: '💇', label: l('کنگھا دائیں طرف سے کیا', 'Combed my hair starting from the right', 'سرّحتُ شعري بدءًا باليمين'), ref: 'صحیح بخاری، جلد 7، حدیث 5926' },
   { id: 'sh_right', stop: 'shoes', icon: '👟', label: l('دایاں جوتا پہلے پہنا', 'Put my right shoe on first', 'لبستُ الحذاء الأيمن أولًا'), ref: 'صحیح بخاری، جلد 7، حدیث 5854' },
+  // 🕌 masjid and prayer
+  { id: 'q_adhan', stop: 'adhan', icon: '📢', label: l('اذان کا جواب دیا اور بعد کی دعا پڑھی', 'Replied to the adhan and said the dua after it', 'أجبتُ الأذان وقرأتُ الدعاء بعده'), ref: 'صحیح بخاری، جلد 1، حدیث 614' },
+  { id: 'q_masjid', stop: 'masjid', icon: '🕌', label: l('مسجد میں دایاں پاؤں اور دعا کے ساتھ داخل ہوا', 'Entered the masjid with my right foot and the dua', 'دخلتُ المسجد باليمنى والدعاء'), ref: 'صحیح مسلم، جلد 1، حدیث 1649' },
+  { id: 'q_salah', stop: 'salah', icon: '🧎', label: l('سکون سے سنت کے مطابق نماز پڑھی', 'Prayed calmly the Sunnah way', 'صلّيتُ بطمأنينة على السنة'), ref: 'صحیح مسلم، جلد 1، حدیث 1110' },
+  { id: 'q_tasbeeh', stop: 'salah_more', icon: '📿', label: l('نماز کے بعد تسبیح پڑھی', 'Said the tasbih after prayer', 'سبّحتُ بعد الصلاة'), ref: 'صحیح بخاری، جلد 2، حدیث 843' },
   // 🍽️ eating
   { id: 'e_wash', stop: 'eat', icon: '🧼', label: l('کھانے سے پہلے اور بعد ہاتھ دھوئے', 'Washed my hands before and after eating', 'غسلتُ يديّ قبل الطعام وبعده'), ref: 'جامع ترمذی، جلد 1، حدیث 1906' },
   { id: 'e_bismillah', stop: 'eat', icon: '🤲', label: l('بسم اللہ پڑھ کر کھانا شروع کیا', 'Said Bismillah before eating', 'سمّيتُ الله قبل الطعام'), ref: 'صحیح بخاری، جلد 7، حدیث 5376' },
@@ -53,6 +58,7 @@ export const DIARY: DiaryItem[] = [
 export const GROUPS: { id: string; icon: string; title: L; stops: string[] }[] = [
   { id: 'morning', icon: '🌅', title: l('صبح', 'Morning', 'الصباح'), stops: ['wake', 'miswak', 'washroom', 'wudu'] },
   { id: 'ready', icon: '👕', title: l('تیاری', 'Getting ready', 'الاستعداد'), stops: ['clothes', 'hair', 'shoes'] },
+  { id: 'prayer', icon: '🕌', title: l('مسجد اور نماز', 'Masjid and prayer', 'المسجد والصلاة'), stops: ['masjid', 'adhan', 'sutrah', 'salah', 'salah_more', 'girls_salah', 'chair', 'jumma'] },
   { id: 'food', icon: '🍽️', title: l('کھانا پینا', 'Food and drink', 'الطعام والشراب'), stops: ['eat', 'water'] },
   { id: 'people', icon: '🤝', title: l('لوگوں کے ساتھ', 'With people', 'مع الناس'), stops: ['people', 'home', 'guests', 'sneeze', 'yawn'] },
   { id: 'night', icon: '🌙', title: l('رات', 'Night', 'الليل'), stops: ['sleep'] },
