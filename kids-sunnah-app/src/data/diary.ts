@@ -44,8 +44,15 @@ export const DIARY: DiaryItem[] = [
   { id: 'h_salam', stop: 'home', icon: '🏡', label: l('گھر میں سلام کر کے داخل ہوا', 'Said salam when I came home', 'سلّمتُ عند دخول البيت'), ref: 'سنن ابوداؤد، جلد 3، حدیث 1657' },
   { id: 'sn_hamd', stop: 'sneeze', icon: '🤧', label: l('چھینک پر الحمد للہ کہا (یا جواب دیا)', 'Said Alhamdulillah when I sneezed (or replied)', 'قلتُ الحمد لله عند العطاس (أو شمّتُ)'), ref: 'سنن ابوداؤد، جلد 3، حدیث 1596' },
   { id: 'y_cover', stop: 'yawn', icon: '🥱', label: l('جمائی آئی تو منہ ڈھانپا', 'Covered my mouth when I yawned', 'غطّيتُ فمي عند التثاؤب'), ref: 'سنن ابوداؤد، جلد 3، حدیث 1592' },
+  // 💎 good character
+  { id: 'g_help', stop: 'homelife', icon: '🧹', label: l('گھر کے کام میں ہاتھ بٹایا', 'Helped with the housework', 'ساعدتُ في أعمال البيت'), ref: 'صحیح بخاری، جلد 7، حدیث 5363' },
+  { id: 'g_kind', stop: 'kindness', icon: '🌱', label: l('کسی انسان یا جانور کے ساتھ بھلائی کی', 'Did a kindness to a person or animal', 'أحسنتُ إلى إنسان أو حيوان'), ref: 'صحیح بخاری، جلد 3، حدیث 2466' },
+  { id: 'g_thanks', stop: 'kindness', icon: '🙏', label: l('کسی کا شکریہ ادا کیا', 'Thanked someone', 'شكرتُ أحدًا'), ref: 'سنن ابوداؤد، جلد 3، حدیث 1384' },
+  { id: 'g_calm', stop: 'akhlaq', icon: '😌', label: l('غصہ آیا تو صبر کیا', 'Stayed calm when angry', 'صبرتُ عند الغضب'), ref: 'سنن ابوداؤد، جلد 3، حدیث 1355' },
+  { id: 'g_dhikr', stop: 'akhlaq', icon: '💎', label: l('سبحان اللہ وبحمدہ، سبحان اللہ العظیم پڑھا', 'Said SubhanAllahi wa bihamdihi, SubhanAllahil ‘azim', 'قلتُ سبحان الله وبحمده سبحان الله العظيم'), ref: 'صحیح بخاری، جلد 8، حدیث 6682' },
   // 🌙 sleeping
   { id: 's_wudu', stop: 'sleep', icon: '💧', label: l('باوضو ہو کر سویا', 'Slept with wudu', 'نمتُ على وضوء'), ref: 'صحیح بخاری، جلد 7، حدیث 6311' },
+  { id: 's_four', stop: 'sleep', icon: '💡', label: l('بسم اللہ پڑھ کر لائٹ بند کی، برتن ڈھانکے', 'Said Bismillah, switched off lights, covered dishes', 'قلتُ بسم الله وأطفأتُ الأنوار وغطّيتُ الآنية'), ref: 'صحیح مسلم، جلد 3، حدیث 5214' },
   { id: 's_dust', stop: 'sleep', icon: '🛏️', label: l('سونے سے پہلے بستر جھاڑا', 'Dusted my bed before sleeping', 'نفضتُ فراشي قبل النوم'), ref: 'صحیح بخاری، جلد 7، حدیث 6320' },
   { id: 's_quls', stop: 'sleep', icon: '📖', label: l('تینوں قُل پڑھ کر جسم پر ہاتھ پھیرا', 'Read the three Quls and wiped over my body', 'قرأتُ المعوذات ومسحتُ جسدي'), ref: 'صحیح بخاری، جلد 6، حدیث 5017' },
   { id: 's_kursi', stop: 'sleep', icon: '🛡️', label: l('آیت الکرسی پڑھی', 'Read Ayat al-Kursi', 'قرأتُ آية الكرسي'), ref: 'صحیح بخاری، جلد 3، حدیث 2311' },
@@ -61,6 +68,7 @@ export const GROUPS: { id: string; icon: string; title: L; stops: string[] }[] =
   { id: 'prayer', icon: '🕌', title: l('مسجد اور نماز', 'Masjid and prayer', 'المسجد والصلاة'), stops: ['masjid', 'adhan', 'sutrah', 'salah', 'salah_more', 'girls_salah', 'chair', 'jumma'] },
   { id: 'food', icon: '🍽️', title: l('کھانا پینا', 'Food and drink', 'الطعام والشراب'), stops: ['eat', 'water'] },
   { id: 'people', icon: '🤝', title: l('لوگوں کے ساتھ', 'With people', 'مع الناس'), stops: ['people', 'home', 'guests', 'sneeze', 'yawn'] },
+  { id: 'good', icon: '💎', title: l('اچھے اخلاق', 'Good character', 'حسن الخلق'), stops: ['homelife', 'kindness', 'akhlaq', 'quran'] },
   { id: 'night', icon: '🌙', title: l('رات', 'Night', 'الليل'), stops: ['sleep'] },
 ];
 
