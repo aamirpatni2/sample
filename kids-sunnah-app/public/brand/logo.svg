@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17a673"/>
+      <stop offset="1" stop-color="#0a5a3a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.62" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe066"/>
+      <stop offset="1" stop-color="#ffb300"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="116" fill="url(#glow)"/>
+  <!-- the day's path: sunrise (right) to night (left), like Urdu reads -->
+  <path d="M398 300 A150 150 0 0 0 114 300" fill="none" stroke="#ffd54a" stroke-width="15" stroke-linecap="round" stroke-dasharray="0.1 30"/>
+  <!-- sun -->
+  <g transform="translate(404 292)">
+    <g stroke="#ffd54a" stroke-width="10" stroke-linecap="round">
+      <line x1="0" y1="-58" x2="0" y2="-46"/><line x1="41" y1="-41" x2="33" y2="-33"/>
+      <line x1="58" y1="0" x2="46" y2="0"/><line x1="-41" y1="-41" x2="-33" y2="-33"/>
+    </g>
+    <circle r="34" fill="url(#sun)"/>
+  </g>
+  <!-- crescent + star -->
+  <g transform="translate(108 290)">
+    <path d="M14 -36 A38 38 0 1 0 14 36 A30 30 0 1 1 14 -36 Z" fill="#fff4d6"/>
+  </g>
+  <path d="M150 226 l5 11 12 1 -9 8 3 12 -11 -6 -11 6 3 -12 -9 -8 12 -1 z" fill="#fff4d6"/>
+  <!-- masjid dome -->
+  <path d="M256 176 v-26" stroke="#fff4d6" stroke-width="7" stroke-linecap="round"/>
+  <path d="M262 140 a10 10 0 1 1 -6 -18 a8 8 0 1 0 6 18z" fill="#ffd54a"/>
+  <path d="M182 318 C182 252 214 214 256 184 C298 214 330 252 330 318 Z" fill="#fff4d6"/>
+  <rect x="170" y="314" width="172" height="86" rx="10" fill="#fff4d6"/>
+  <path d="M236 400 v-40 a20 20 0 0 1 40 0 v40 z" fill="#0f7a4f"/>
+  <path d="M196 354 v-12 a9 9 0 0 1 18 0 v12 z M298 354 v-12 a9 9 0 0 1 18 0 v12 z" fill="#0f7a4f" opacity=".75"/>
+  <rect x="140" y="398" width="232" height="14" rx="7" fill="#ffd54a"/>
+</svg>

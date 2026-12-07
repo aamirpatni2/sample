@@ -1,0 +1,44 @@
+import { useState } from 'react';
+import { sfx } from '../sound';
+
+const PARTS = [
+  { word: 'سُبْحَانَ اللّٰهِ', urdu: 'سبحان اللہ', count: 33, color: '#4ecdc4' },
+  { word: 'اَلْحَمْدُ لِلّٰهِ', urdu: 'الحمد للہ', count: 33, color: '#7b61ff' },
+  { word: 'اَللّٰهُ اَكْبَرُ', urdu: 'اللہ اکبر', count: 34, color: '#ff9f43' },
+];
+
+export function TasbeehGame({ prompt, onDone }: { prompt: string; onDone: (stars: number) => void }) {
+  const [part, setPart] = useState(0);
+  const [n, setN] = useState(0);
+  const p = PARTS[part];
+
+  function tap() {
+    navigator.vibrate?.(15);
+    const c = n + 1;
+    if (c < p.count) { sfx.tap(); setN(c); return; }
+    sfx.good();
+    if (part + 1 === PARTS.length) { setTimeout(() => onDone(3), 500); setN(c); return; }
+    setPart(part + 1); setN(0);
+  }
+
+  const pct = (n / p.count) * 100;
+  return (
+    <div className="game tasbeeh">
+      <h2 className="game-prompt">{prompt}</h2>
+      <div className="tas-parts">
+        {PARTS.map((x, i) => (
+          <span key={i} className={i < part ? 'done' : i === part ? 'cur' : ''} style={{ borderColor: x.color }}>
+            {x.urdu} <b>{i < part ? '✓' : x.count}</b>
+          </span>
+        ))}
+      </div>
+      <button className="tas-btn" style={{ background: `conic-gradient(${p.color} ${pct}%, #ffffff33 0)` }} onClick={tap}>
+        <span className="tas-inner">
+          <span className="arabic">{p.word}</span>
+          <b dir="ltr">{n} / {p.count}</b>
+        </span>
+      </button>
+      <p className="hint">دبائیں اور ساتھ ساتھ پڑھیں</p>
+    </div>
+  );
+}

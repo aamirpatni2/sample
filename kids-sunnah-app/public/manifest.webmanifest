@@ -1,0 +1,16 @@
+{
+  "name": "سنّت ساتھی — ایک دن حضور ﷺ کے ساتھ",
+  "short_name": "سنّت ساتھی",
+  "lang": "ur",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4fbf7",
+  "theme_color": "#0f7a4f",
+  "icons": [
+    { "src": "brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "brand/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "brand/logo.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
