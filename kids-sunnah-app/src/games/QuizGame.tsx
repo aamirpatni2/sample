@@ -1,6 +1,6 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { sfx } from '../sound';
-import { starsFor } from './scoring';
+import { shuffle, starsFor } from './scoring';
 
 type Q = { q: string; options: { label: string; emoji: string; correct?: boolean }[]; why: string };
 
@@ -8,7 +8,9 @@ export function QuizGame({ prompt, questions, onDone }: { prompt: string; questi
   const [idx, setIdx] = useState(0);
   const [mistakes, setMistakes] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
-  const q = questions[idx];
+  // shuffle answer positions so the right answer isn't always in the same place
+  const qs = useMemo(() => questions.map((x) => ({ ...x, options: shuffle(x.options) })), [questions]);
+  const q = qs[idx];
   const solved = picked !== null && q.options[picked].correct;
 
   function pick(i: number) {

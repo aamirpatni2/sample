@@ -17,8 +17,10 @@ export function TeethGame({ prompt, onDone }: { prompt: string; onDone: (stars: 
   const [next, setNext] = useState(1);
   const [mistakes, setMistakes] = useState(0);
   const [bad, setBad] = useState<number | null>(null);
+  const [done, setDone] = useState(false);
 
   function tap(n: number) {
+    if (done) return;
     if (n !== next) {
       sfx.oops(); setMistakes((m) => m + 1); setBad(n); setTimeout(() => setBad(null), 450);
       return;
@@ -26,7 +28,7 @@ export function TeethGame({ prompt, onDone }: { prompt: string; onDone: (stars: 
     sfx.tap();
     if (n < 4) return setNext(n + 1);
     sfx.good();
-    if (round + 1 === ROUNDS) setTimeout(() => onDone(starsFor(mistakes)), 600);
+    if (round + 1 === ROUNDS) { setDone(true); setTimeout(() => onDone(starsFor(mistakes)), 600); }
     else { setRound(round + 1); setNext(1); }
   }
 
@@ -40,7 +42,7 @@ export function TeethGame({ prompt, onDone }: { prompt: string; onDone: (stars: 
           {ZONES.map((z) => (
             <button
               key={z.n}
-              className={`tooth-zone ${z.cls} ${z.n < next ? 'clean' : ''} ${z.n === next ? 'glow' : ''} ${bad === z.n ? 'shake wrong' : ''}`}
+              className={`tooth-zone ${z.cls} ${z.n < next || done ? 'clean' : ''} ${z.n === next && !done ? 'glow' : ''} ${bad === z.n ? 'shake wrong' : ''}`}
               onClick={() => tap(z.n)}
             >
               <span className="row">{'🦷'.repeat(4)}</span>

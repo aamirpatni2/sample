@@ -10,14 +10,16 @@ const PARTS = [
 export function TasbeehGame({ prompt, onDone }: { prompt: string; onDone: (stars: number) => void }) {
   const [part, setPart] = useState(0);
   const [n, setN] = useState(0);
+  const [done, setDone] = useState(false);
   const p = PARTS[part];
 
   function tap() {
+    if (done) return;
     navigator.vibrate?.(15);
     const c = n + 1;
     if (c < p.count) { sfx.tap(); setN(c); return; }
     sfx.good();
-    if (part + 1 === PARTS.length) { setTimeout(() => onDone(3), 500); setN(c); return; }
+    if (part + 1 === PARTS.length) { setDone(true); setN(c); setTimeout(() => onDone(3), 500); return; }
     setPart(part + 1); setN(0);
   }
 

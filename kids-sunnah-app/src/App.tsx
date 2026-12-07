@@ -68,7 +68,7 @@ export default function App() {
                 onClick={() => go({ k: 'stop', id: s.id })}
               >
                 <span className="node-art">
-                  {s.art3d ? <img src={`art/3d/${s.art3d}.webp`} alt="" /> : <span className="node-emoji">{s.emoji}</span>}
+                  {s.mapArt ? <img src={`art/3d/${s.mapArt}.webp`} alt="" /> : <span className="node-emoji">{s.emoji}</span>}
                 </span>
                 <span className="node-info">
                   <small>{i + 1} · {s.time}</small>

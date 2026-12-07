@@ -3,7 +3,7 @@ import { bookImg } from '../components/Art';
 import { sfx } from '../sound';
 import { shuffle, starsFor } from './scoring';
 
-type Step = { label: string; img?: string };
+type Step = { label: string; img?: string; icon?: string };
 
 // Tap the cards in the right order. A wrong tap shakes; nothing is lost, the child just tries again.
 export function SequenceGame({ prompt, steps, onDone }: { prompt: string; steps: Step[]; onDone: (stars: number) => void }) {
@@ -43,7 +43,7 @@ export function SequenceGame({ prompt, steps, onDone }: { prompt: string; steps:
             onClick={() => tap(c.i)}
             disabled={c.i < next}
           >
-            {c.img ? <img src={bookImg(c.img)} alt="" /> : <span className="seq-emoji">🤲</span>}
+            {c.img ? <img src={bookImg(c.img)} alt="" /> : <span className="seq-emoji">{c.icon || '⭐'}</span>}
             <span>{c.label}</span>
             {c.i < next && <b className="seq-num">{c.i + 1}</b>}
           </button>

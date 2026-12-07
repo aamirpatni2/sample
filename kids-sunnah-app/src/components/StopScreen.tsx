@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { Stop } from '../data/stops';
-import { StopArt } from './Art';
+import { CardArt } from './Art';
 import { Stars } from './Stars';
 import { Confetti } from './Confetti';
 import { speak, sfx } from '../sound';
@@ -29,7 +29,7 @@ export function StopScreen({ stop, onBack, onFinish }: { stop: Stop; onBack: () 
         const last = phase.i === stop.cards.length - 1;
         return (
           <main className="lesson" key={phase.i}>
-            <StopArt stop={stop} inset={c.img} />
+            <CardArt card={c} stop={stop} />
             <section className="card pop">
               <p className="card-text">{c.text}</p>
               {c.dua && <p className="arabic dua">{c.dua}</p>}
