@@ -14,6 +14,7 @@ export default function App() {
   const [screen, setScreen] = useState<Screen>({ k: 'home' });
   const [gate, setGate] = useState<null | (() => void)>(null);
   const [started, setStarted] = useState(false);
+  const [armReset, setArmReset] = useState(false);
 
   const update = (fn: (p: Progress) => Progress) => setP((old) => { const n = fn(old); save(n); return n; });
   const go = (s: Screen) => { sfx.tap(); setScreen(s); window.scrollTo(0, 0); };
@@ -135,7 +136,10 @@ export default function App() {
             <p>⚠️ یہ پروٹوٹائپ ہے۔ بچوں کے لیے آسان الفاظ ابھی مسودہ ہیں؛ اشاعت سے پہلے علمائے کرام سے تصدیق ہوگی۔</p>
             <p>🔒 اس ایپ میں کوئی اشتہار، اکاؤنٹ یا ٹریکنگ نہیں۔ سارا ڈیٹا صرف اسی فون میں رہتا ہے۔</p>
           </div>
-          <button className="btn danger" onClick={() => { if (confirm('ساری پروگریس مٹا دیں؟')) update(() => ({ stars: {}, habits: {} })); }}>پروگریس ری سیٹ</button>
+          <button className="btn danger" onClick={() => {
+            if (!armReset) { setArmReset(true); setTimeout(() => setArmReset(false), 4000); return; }
+            setArmReset(false); update(() => ({ stars: {}, habits: {} }));
+          }}>{armReset ? 'پکا؟ دوبارہ دبائیں' : 'پروگریس ری سیٹ'}</button>
           <button className="btn" onClick={() => go({ k: 'home' })}>🗺️ نقشہ</button>
         </main>
       )}

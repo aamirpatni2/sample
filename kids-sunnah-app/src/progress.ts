@@ -18,7 +18,7 @@ export function load(): Progress {
 }
 
 export function save(p: Progress) {
-  localStorage.setItem(KEY, JSON.stringify(p));
+  try { localStorage.setItem(KEY, JSON.stringify(p)); } catch { /* storage unavailable: keep playing without saving */ }
 }
 
 export const today = () => new Date().toLocaleDateString('en-CA'); // YYYY-MM-DD
