@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { STOPS, SECTIONS } from './data';
 import { sunnahOfDay } from './data/diary';
-import { load, save, today, streak, totalStars, unlockedBadges, confirmedOn, weekSummary, type Progress, type Reminder } from './progress';
+import { today, streak, totalStars, unlockedBadges, confirmedOn, weekSummary, type Progress, type Reminder } from './progress';
 import { StopScreen } from './components/StopScreen';
 import { Stars } from './components/Stars';
 import { ParentGate } from './components/ParentGate';
@@ -10,14 +10,42 @@ import { Diary, BadgePopup } from './components/Diary';
 import { Certificate } from './components/Certificate';
 import { sfx } from './sound';
 import { useLang, refIn } from './i18n';
+import { loadFamily, saveFamily, emptyProgress, FREE_STOPS, type Family, type Child } from './family';
+import { ChildPicker, ChildForm, Scoreboard, Paywall, canAddChild } from './components/FamilyScreens';
 import { applyReminders, askBrowserPermission, dueBanner, remindersAreNative } from './reminders';
 
 const LOGO = 'brand/logo.svg';
-type Screen = { k: 'home' } | { k: 'stop'; id: string } | { k: 'diary' } | { k: 'parent' } | { k: 'cert' };
+type Screen = { k: 'home' } | { k: 'stop'; id: string } | { k: 'diary' } | { k: 'parent' } | { k: 'cert' } | { k: 'score' };
 
 export default function App() {
   const { t, tr, lang } = useLang();
-  const [p, setP] = useState<Progress>(load);
+  const [fam, setFam] = useState<Family>(loadFamily);
+  const [picking, setPicking] = useState(false);
+  const [form, setForm] = useState<null | { child?: Child }>(null);
+  const [paywall, setPaywall] = useState(false);
+  const child = fam.children.find((c) => c.id === fam.active) || null;
+  const p: Progress = child
+    ? (() => { const d = fam.data[child.id] || emptyProgress(); return { ...d, settings: { ...d.settings, childName: child.name } }; })()
+    : emptyProgress();
+  const setF = (fn: (f: Family) => Family) => setFam((old) => { const n = fn(old); saveFamily(n); return n; });
+  const isLocked = (id: string) => !fam.unlocked && !FREE_STOPS.includes(id);
+  const saveChild = (c: Child) => {
+    setF((f) => ({
+      ...f,
+      children: f.children.some((x) => x.id === c.id) ? f.children.map((x) => (x.id === c.id ? c : x)) : [...f.children, c],
+      active: f.active || c.id,
+      data: { ...f.data, [c.id]: f.data[c.id] || emptyProgress() },
+    }));
+    setForm(null);
+  };
+  const removeChild = (id: string) => {
+    setF((f) => {
+      const children = f.children.filter((x) => x.id !== id);
+      const data = { ...f.data }; delete data[id];
+      return { ...f, children, data, active: f.active === id ? children[0]?.id || null : f.active };
+    });
+    setForm(null);
+  };
   const [screen, setScreen] = useState<Screen>({ k: 'home' });
   const [gate, setGate] = useState<null | (() => void)>(null);
   const [started, setStarted] = useState(false);
@@ -26,7 +54,7 @@ export default function App() {
   const [newBadges, setNewBadges] = useState<string[]>([]);
   const [remBlocked, setRemBlocked] = useState(false);
 
-  const update = (fn: (p: Progress) => Progress) => setP((old) => { const n = fn(old); save(n); return n; });
+  const update = (fn: (p: Progress) => Progress) => setF((f) => (f.active ? { ...f, data: { ...f.data, [f.active]: fn(f.data[f.active] || emptyProgress()) } } : f));
   const go = (s: Screen) => { sfx.tap(); setScreen(s); window.scrollTo(0, 0); };
 
   // Celebrate badges that were just earned.
@@ -59,8 +87,23 @@ export default function App() {
         <p className="splash-tag">{t('tagline')}</p>
         <p className="splash-lang-label">🌐 {t('chooseLang')}</p>
         <LangPicker />
-        <button className="btn big go splash-go" onClick={() => { sfx.good(); setStarted(true); }}>{t('start')}</button>
+        <button className="btn big go splash-go" onClick={() => { sfx.good(); setStarted(true); setPicking(fam.children.length !== 1); }}>{t('start')}</button>
         <p className="splash-src">{t('source')}</p>
+      </div>
+    );
+  }
+
+  if (picking || !child) {
+    return (
+      <div className="splash picker">
+        <ChildPicker
+          f={fam}
+          onPick={(id) => { setF((f) => ({ ...f, active: id })); setPicking(false); setScreen({ k: 'home' }); }}
+          onAdd={() => setGate(() => () => (canAddChild(fam) ? setForm({}) : setPaywall(true)))}
+        />
+        {gate && <ParentGate onPass={() => { const fn = gate; setGate(null); fn(); }} onCancel={() => setGate(null)} />}
+        {form && <ChildForm child={form.child} onSave={saveChild} onCancel={() => setForm(null)} />}
+        {paywall && <Paywall onClose={() => setPaywall(false)} />}
       </div>
     );
   }
@@ -86,7 +129,9 @@ export default function App() {
   return (
     <div className="home">
       <header className="bar home-bar">
-        <span className="pill">⭐ {totalStars(p)}</span>
+        <button className="pill kid-chip" aria-label={t('switchChild')} onClick={() => { sfx.tap(); setPicking(true); }}>
+          <span>{child.avatar}</span> ⭐ {totalStars(p)}
+        </button>
         <div className="brand">
           <img src={LOGO} alt="" />
           <span><b>{t('brandName')}</b><small>{t('tagline')}</small></span>
@@ -123,10 +168,11 @@ export default function App() {
                   return (
                     <button
                       key={s.id}
-                      className={`node ${i % 2 ? 'left' : 'right'} ${p.stars[s.id] ? 'cleared' : ''}`}
+                      className={`node ${i % 2 ? 'left' : 'right'} ${p.stars[s.id] ? 'cleared' : ''} ${isLocked(s.id) ? 'locked' : ''}`}
                       style={{ background: `linear-gradient(150deg, ${s.sky[0]}, ${s.sky[1]})` }}
-                      onClick={() => go({ k: 'stop', id: s.id })}
+                      onClick={() => (isLocked(s.id) ? (sfx.tap(), setPaywall(true)) : go({ k: 'stop', id: s.id }))}
                     >
+                      {isLocked(s.id) && <span className="lock-badge">🔒</span>}
                       <span className="node-art">
                         {s.mapArt ? <img src={`art/3d/${s.mapArt}.webp`} alt="" /> : <span className="node-emoji">{s.emoji}</span>}
                       </span>
@@ -142,6 +188,9 @@ export default function App() {
             </section>
           ))}
           <button className="btn big tracker-btn" onClick={() => go({ k: 'diary' })}>{t('diaryBtn')}</button>
+          <button className="btn big tracker-btn score-btn" onClick={() => (fam.unlocked ? go({ k: 'score' }) : (sfx.tap(), setPaywall(true)))}>
+            {t('scoreBtn')} {fam.unlocked ? '' : '🔒'}
+          </button>
           <p className="streak">{t('streak', { n: streak(p) })}</p>
         </main>
       )}
@@ -149,6 +198,13 @@ export default function App() {
       {screen.k === 'diary' && (
         <>
           <Diary p={p} update={update} onCertificate={() => go({ k: 'cert' })} />
+          <div className="center-row"><button className="btn" onClick={() => go({ k: 'home' })}>{t('map')}</button></div>
+        </>
+      )}
+
+      {screen.k === 'score' && (
+        <>
+          <Scoreboard f={fam} setGoal={(g) => setF((f) => ({ ...f, goal: g }))} />
           <div className="center-row"><button className="btn" onClick={() => go({ k: 'home' })}>{t('map')}</button></div>
         </>
       )}
@@ -164,15 +220,29 @@ export default function App() {
             <p>{t('pToday')} <b>{doneToday.length}</b></p>
           </div>
 
+          <h3>{t('childrenTitle')}</h3>
+          <div className="parent-box kids">
+            {fam.children.map((c) => (
+              <div key={c.id} className="kid-row">
+                <span className="rank-av">{c.avatar}</span>
+                <span className="rank-name">{c.name} <small>· {c.age} {t('years')} · {t(c.gender)}</small></span>
+                <button className="btn" onClick={() => setForm({ child: c })}>{t('edit')}</button>
+              </div>
+            ))}
+            <button className="btn" onClick={() => (canAddChild(fam) ? setForm({}) : setPaywall(true))}>{t('addChild')} {canAddChild(fam) ? '' : '🔒'}</button>
+          </div>
+
+          <h3>{t('loginTitle')}</h3>
+          <div className="parent-box">
+            <button className="btn google" disabled>G {t('loginGoogle')}</button>
+            <p className="hint">{t('loginSoon')}</p>
+            <p><b>{fam.unlocked ? t('fullOn') : t('freeOn')}</b></p>
+            {!fam.unlocked && <button className="btn big go" onClick={() => setPaywall(true)}>⭐ {t('paywallTitle')}</button>}
+            <button className="btn ghost" onClick={() => setF((f) => ({ ...f, unlocked: !f.unlocked }))}>{t('demoUnlock')}</button>
+          </div>
+
           <h3>{t('settingsTitle')}</h3>
           <div className="parent-box settings">
-            <label className="field">
-              <span>{t('childName')}</span>
-              <input
-                type="text" maxLength={30} value={p.settings.childName}
-                onChange={(e) => { const v = e.target.value; update((o) => ({ ...o, settings: { ...o.settings, childName: v } })); }}
-              />
-            </label>
             <p className="field-title">{t('remindersTitle')}</p>
             {(['morning', 'night'] as const).map((k) => (
               <div key={k} className="rem-row">
@@ -211,6 +281,8 @@ export default function App() {
 
       {gate && <ParentGate onPass={() => { const f = gate; setGate(null); f(); }} onCancel={() => setGate(null)} />}
       {langOpen && <LangModal onClose={() => setLangOpen(false)} />}
+      {form && <ChildForm child={form.child} onSave={saveChild} onCancel={() => setForm(null)} onRemove={form.child ? () => removeChild(form.child!.id) : undefined} />}
+      {paywall && <Paywall onClose={() => setPaywall(false)} />}
       {newBadges.length > 0 && <BadgePopup ids={newBadges} onClose={() => { sfx.tap(); setNewBadges([]); }} />}
     </div>
   );
