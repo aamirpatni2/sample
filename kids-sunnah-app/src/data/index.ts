@@ -6,10 +6,11 @@ import { BATCH2 } from './batch2';
 import { BATCH3A } from './batch3a';
 import { BATCH3B } from './batch3b';
 import { BATCH4, SLEEP_EXTRA } from './batch4';
+import { STORY } from './story';
 
 import { ART3D } from './art3d';
 
-const ALL: Record<string, Stop> = Object.fromEntries([...FIRST, ...BATCH1, ...BATCH2, ...BATCH3A, ...BATCH3B, ...BATCH4].map((s) => [s.id, s]));
+const ALL: Record<string, Stop> = Object.fromEntries([...FIRST, ...BATCH1, ...BATCH2, ...BATCH3A, ...BATCH3B, ...BATCH4, STORY].map((s) => [s.id, s]));
 
 export type Section = { id: string; icon: string; title: L; stops: string[] };
 
@@ -22,6 +23,7 @@ export const SECTIONS: Section[] = [
   { id: 'people', icon: '🤝', title: l('لوگوں کے ساتھ', 'With people', 'مع الناس'), stops: ['people', 'home', 'guests', 'sneeze', 'yawn'] },
   { id: 'good', icon: '💎', title: l('اچھے اخلاق', 'Good character', 'حسن الخلق'), stops: ['homelife', 'kindness', 'akhlaq', 'quran'] },
   { id: 'night', icon: '🌙', title: l('رات', 'Night', 'الليل'), stops: ['sleep'] },
+  { id: 'story', icon: '🌴', title: l('کہانی', 'Story', 'قصة'), stops: ['story'] },
 ].map((s) => ({ ...s, stops: s.stops.filter((id) => ALL[id]) }));
 
 // Sleeping sunnahs added in the 3D Deluxe edition, before the bedtime dua.

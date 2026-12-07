@@ -253,6 +253,7 @@ const REF_WORDS: [RegExp, string, string][] = [
   [/سورۃ الحجرات، آیت (\d+)/g, 'Surah al-Hujurat, verse $1', 'سورة الحجرات، الآية $1'],
   [/سورۃ التحریم، آیت 6/g, 'Surah at-Tahrim, verse 6', 'سورة التحريم، الآية 6'],
   [/سورۃ المائدہ، آیت 105/g, 'Surah al-Ma’idah, verse 105', 'سورة المائدة، الآية 105'],
+  [/حضور ﷺ کی زندگی کا ایک دن/g, 'A day in the life of the Prophet ﷺ', 'يوم في حياة النبي ﷺ'],
   [/صفحہ (\d+)/g, 'p. $1', 'ص $1'],
 ];
 export function refIn(ur: string, lang: Lang): string {
