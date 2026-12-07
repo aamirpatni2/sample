@@ -1,8 +1,16 @@
 # Sunnat Saathi (سنّت ساتھی): product spec, v0.1
 
 **Source:** «ایک دن حضور ﷺ کے ساتھ — حضور ﷺ کے طریقے پر», Muhammad Ihsan Malik (permission confirmed by the owner).
-**Audience:** children aged 4–12, Urdu only. **Model:** free, as sadaqah jariyah: no ads, no in-app purchases, no tracking.
+**Audience:** children aged 4–12. **Languages:** Urdu, English and Arabic (picked on the title screen, changeable with 🌐; remembered on the device). **Model:** free, as sadaqah jariyah: no ads, no in-app purchases, no tracking.
 **Platforms:** one React + TypeScript codebase. Web now; Android and iOS through Capacitor.
+
+## Languages
+- All interface text lives in `src/i18n.tsx`; all content in `src/data/stops.ts` holds every line in three languages.
+- Duas always stay in Arabic with harakat. Their meaning is shown in Urdu and English, and hidden in Arabic.
+- Hadith references are written once, in Urdu exactly as in the book, and translated automatically
+  (صحیح بخاری → Sahih al-Bukhari → صحيح البخاري).
+- Urdu and Arabic are right to left; English is left to right. Fonts: Noto Nastaliq Urdu, Nunito, Noto Naskh Arabic; duas in Amiri.
+- The English and Arabic translations need the same scholar check as the Urdu.
 
 ## Core loop
 1. **Day map:** stops from sunrise to night. Every stop is always open.

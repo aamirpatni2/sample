@@ -1,4 +1,5 @@
 import type { Card, Stop } from '../data/stops';
+import { useLang } from '../i18n';
 
 export const bookImg = (k: string) => `art/book/${k}.webp`;
 
@@ -8,6 +9,7 @@ export const bookImg = (k: string) => `art/book/${k}.webp`;
 //  - several book pictures side by side
 //  - otherwise a large symbol (duas, Quran, intentions have no picture)
 export function CardArt({ card, stop }: { card: Card; stop: Stop }) {
+  const { t, tr } = useLang();
   const sky = { background: `linear-gradient(160deg, ${stop.sky[0]}, ${stop.sky[1]})` };
 
   if (card.art3d) {
@@ -17,7 +19,7 @@ export function CardArt({ card, stop }: { card: Card; stop: Stop }) {
         {card.img && (
           <figure className="art-inset">
             <img src={bookImg(card.img)} alt="" />
-            <figcaption>کتاب سے</figcaption>
+            <figcaption>{t('fromBook')}</figcaption>
           </figure>
         )}
       </div>
@@ -29,7 +31,7 @@ export function CardArt({ card, stop }: { card: Card; stop: Stop }) {
         {card.imgs.map((x) => (
           <figure key={x.img}>
             <img src={bookImg(x.img)} alt="" />
-            <figcaption>{x.label}</figcaption>
+            <figcaption>{tr(x.label)}</figcaption>
           </figure>
         ))}
       </div>

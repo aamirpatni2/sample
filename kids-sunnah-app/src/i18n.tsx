@@ -1,0 +1,156 @@
+import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
+
+export type Lang = 'ur' | 'en' | 'ar';
+export type L = Record<Lang, string>;
+export const l = (ur: string, en: string, ar: string): L => ({ ur, en, ar });
+
+export const LANGS: { id: Lang; name: string; dir: 'rtl' | 'ltr'; speech: string }[] = [
+  { id: 'ur', name: 'اردو', dir: 'rtl', speech: 'ur-PK' },
+  { id: 'en', name: 'English', dir: 'ltr', speech: 'en-US' },
+  { id: 'ar', name: 'العربية', dir: 'rtl', speech: 'ar-SA' },
+];
+
+// ---------- interface text ----------
+const UI = {
+  brandName: l('سنّت ساتھی', 'Sunnat Saathi', 'رفيق السنة'),
+  tagline: l('ایک دن حضور ﷺ کے ساتھ', 'A Day with the Prophet ﷺ', 'يوم مع النبي ﷺ'),
+  start: l('▶ شروع کریں', '▶ Start', '▶ ابدأ'),
+  chooseLang: l('زبان چنیں', 'Choose language', 'اختر اللغة'),
+  source: l(
+    'کتاب «ایک دن حضور ﷺ کے ساتھ» از محمد احسان ملک پر مبنی',
+    'Based on the book “Ek Din Huzoor ﷺ ke Saath” by Muhammad Ihsan Malik',
+    'مبني على كتاب «يوم مع النبي ﷺ» لمحمد إحسان ملك',
+  ),
+  hello: l(
+    'السلام علیکم! آئیں، آج کا دن حضور ﷺ کی سنتوں کے ساتھ گزاریں ✨',
+    'Assalamu alaikum! Come, let’s spend today with the Sunnahs of the Prophet ﷺ ✨',
+    'السلام عليكم! تعالَ نقضِ يومنا مع سنن النبي ﷺ ✨',
+  ),
+  myToday: l('📅 میری سنتیں آج', '📅 My Sunnahs today', '📅 سنني اليوم'),
+  todayI: l('📅 آج میں نے…', '📅 Today I…', '📅 اليوم أنا…'),
+  streak: l('🔥 {n} دن مسلسل', '🔥 {n} days in a row', '🔥 {n} أيام متتالية'),
+  parentStars: l('⭐ امی یا ابو لگائیں گے، جب آپ واقعی کر لیں!', '⭐ Mum or Dad adds the star when you really do it!', '⭐ تضع أمي أو أبي النجمة عندما تفعلها حقًا!'),
+  map: l('🗺️ نقشہ', '🗺️ Map', '🗺️ الخريطة'),
+  parents: l('والدین کا گوشہ', 'Parents’ corner', 'ركن الوالدين'),
+  pStreak: l('🔥 لگاتار دن:', '🔥 Days in a row:', '🔥 أيام متتالية:'),
+  pStars: l('⭐ کھیلوں کے ستارے:', '⭐ Game stars:', '⭐ نجوم الألعاب:'),
+  pToday: l('✅ آج کی سنتیں:', '✅ Sunnahs today:', '✅ سنن اليوم:'),
+  refs: l('حوالہ جات', 'References', 'المراجع'),
+  noteSource: l(
+    '📘 ماخذ: «ایک دن حضور ﷺ کے ساتھ — حضور ﷺ کے طریقے پر»، محمد احسان ملک۔',
+    '📘 Source: “Ek Din Huzoor ﷺ ke Saath”, Muhammad Ihsan Malik.',
+    '📘 المصدر: «يوم مع النبي ﷺ — على طريقة النبي ﷺ»، محمد إحسان ملك.',
+  ),
+  noteDraft: l(
+    '⚠️ یہ پروٹوٹائپ ہے۔ بچوں کے لیے آسان الفاظ اور ترجمے ابھی مسودہ ہیں؛ اشاعت سے پہلے علمائے کرام سے تصدیق ہوگی۔',
+    '⚠️ This is a prototype. The child-friendly wording and the translations are drafts and will be checked by scholars before release.',
+    '⚠️ هذا نموذج أولي. الصياغة المبسطة والترجمات مسودة، وستُراجع من قِبل العلماء قبل النشر.',
+  ),
+  notePrivacy: l(
+    '🔒 اس ایپ میں کوئی اشتہار، اکاؤنٹ یا ٹریکنگ نہیں۔ سارا ڈیٹا صرف اسی فون میں رہتا ہے۔',
+    '🔒 No ads, no accounts, no tracking. All data stays on this device.',
+    '🔒 لا إعلانات ولا حسابات ولا تتبع. تبقى كل البيانات على هذا الجهاز فقط.',
+  ),
+  reset: l('پروگریس ری سیٹ', 'Reset progress', 'إعادة ضبط التقدم'),
+  resetSure: l('پکا؟ دوبارہ دبائیں', 'Sure? Tap again', 'متأكد؟ اضغط مرة أخرى'),
+  gateTitle: l('والدین کے لیے', 'For parents', 'للوالدين'),
+  gateAsk: l('آگے جانے کے لیے جواب دیں:', 'Answer to continue:', 'أجب للمتابعة:'),
+  tryAgain: l('دوبارہ کوشش کریں', 'Try again', 'حاول مرة أخرى'),
+  back: l('واپس', 'Back', 'رجوع'),
+  listen: l('🔊 سنیں', '🔊 Listen', '🔊 استمع'),
+  prev: l('→ پیچھے', '← Back', '→ السابق'),
+  next: l('آگے ←', 'Next →', 'التالي ←'),
+  play: l('کھیلیں 🎮', 'Play 🎮', 'العب 🎮'),
+  meaning: l('ترجمہ:', 'Meaning:', 'المعنى:'),
+  fromBook: l('کتاب سے', 'From the book', 'من الكتاب'),
+  mashallah: l('ماشاء اللہ! 🎉', 'MashaAllah! 🎉', 'ما شاء الله! 🎉'),
+  learned: l('آپ نے «{t}» کی سنتیں سیکھ لیں!', 'You learned the Sunnahs of “{t}”!', 'تعلّمتَ سنن «{t}»!'),
+  doItToday: l(
+    'آج اصل زندگی میں بھی کر کے دکھائیں، پھر امی ابو سے ⭐ لگوائیں',
+    'Now do it for real today, then ask Mum or Dad for a ⭐',
+    'طبّقها اليوم في حياتك، ثم اطلب من أمك أو أبيك ⭐',
+  ),
+  replay: l('🔁 دوبارہ کھیلیں', '🔁 Play again', '🔁 العب مرة أخرى'),
+  toMap: l('🗺️ نقشے پر واپس', '🗺️ Back to map', '🗺️ العودة إلى الخريطة'),
+  thinkAgain: l('ایک بار پھر سوچیں 🙂', 'Think again 🙂', 'فكّر مرة أخرى 🙂'),
+  round: l('دفعہ', 'Round', 'المرة'),
+  washMiswak: l('ہر دفعہ کے بعد مسواک دھو لیں 💧', 'Rinse the miswak after each round 💧', 'اغسل المسواك بعد كل مرة 💧'),
+  right: l('دائیں', 'Right', 'اليمين'),
+  left: l('بائیں', 'Left', 'اليسار'),
+  upperRight: l('اوپر دائیں', 'Upper right', 'أعلى اليمين'),
+  upperLeft: l('اوپر بائیں', 'Upper left', 'أعلى اليسار'),
+  lowerRight: l('نیچے دائیں', 'Lower right', 'أسفل اليمين'),
+  lowerLeft: l('نیچے بائیں', 'Lower left', 'أسفل اليسار'),
+  tapAndSay: l('دبائیں اور ساتھ ساتھ پڑھیں', 'Tap and say it each time', 'اضغط وردّد مع كل ضغطة'),
+  subhanallah: l('سبحان اللہ', 'SubhanAllah', 'سبحان الله'),
+  alhamdulillah: l('الحمد للہ', 'Alhamdulillah', 'الحمد لله'),
+  allahuakbar: l('اللہ اکبر', 'Allahu Akbar', 'الله أكبر'),
+  starsAria: l('{n} ستارے', '{n} stars', '{n} نجوم'),
+  doneToday: l('آج کر لیا', 'Done today', 'تمّ اليوم'),
+};
+export type UIKey = keyof typeof UI;
+
+// ---------- hadith reference translation (written once in Urdu, as in the book) ----------
+const REF_WORDS: [RegExp, string, string][] = [
+  [/صحیح بخاری/g, 'Sahih al-Bukhari', 'صحيح البخاري'],
+  [/صحیح مسلم/g, 'Sahih Muslim', 'صحيح مسلم'],
+  [/سنن ابوداؤد/g, 'Sunan Abi Dawud', 'سنن أبي داود'],
+  [/سنن نسائی/g, 'Sunan an-Nasa’i', 'سنن النسائي'],
+  [/سنن ابن ماجہ/g, 'Sunan Ibn Majah', 'سنن ابن ماجه'],
+  [/جامع ترمذی/g, 'Jami‘ at-Tirmidhi', 'جامع الترمذي'],
+  [/فتاویٰ عالمگیری/g, 'Fatawa Alamgiri', 'الفتاوى الهندية (العالمكيرية)'],
+  [/کتاب الطہارۃ/g, 'Book of Purity', 'كتاب الطهارة'],
+  [/جلد (\d+)/g, 'Vol. $1', 'ج $1'],
+  [/حدیث/g, 'Hadith', 'حديث'],
+  [/کدو:/g, 'Pumpkin:', 'القرع:'],
+  [/سرکہ:/g, 'Vinegar:', 'الخل:'],
+  [/شہد:/g, 'Honey:', 'العسل:'],
+  [/کتاب «ایک دن حضور ﷺ کے ساتھ»/g, 'Book “Ek Din Huzoor ﷺ ke Saath”', 'كتاب «يوم مع النبي ﷺ»'],
+  [/مسواک کی سنتیں/g, 'Sunnahs of the miswak', 'سنن السواك'],
+  [/سوتے وقت کی سنتیں/g, 'Sunnahs of sleeping', 'سنن النوم'],
+];
+export function refIn(ur: string, lang: Lang): string {
+  if (lang === 'ur') return ur;
+  let s = ur;
+  for (const [re, en, ar] of REF_WORDS) s = s.replace(re, lang === 'en' ? en : ar);
+  if (lang === 'en') s = s.replace(/،/g, ',');
+  return s;
+}
+
+// ---------- context ----------
+const KEY = 'ekdin.lang';
+type Ctx = { lang: Lang; setLang: (x: Lang) => void; t: (k: UIKey, vars?: Record<string, string | number>) => string; tr: (x: L) => string };
+const LangCtx = createContext<Ctx>(null!);
+
+function initial(): Lang {
+  try {
+    const s = localStorage.getItem(KEY) as Lang | null;
+    if (s && LANGS.some((x) => x.id === s)) return s;
+  } catch { /* storage unavailable */ }
+  return 'ur';
+}
+
+export function LangProvider({ children }: { children: ReactNode }) {
+  const [lang, setLangState] = useState<Lang>(initial);
+  const setLang = (x: Lang) => {
+    setLangState(x);
+    try { localStorage.setItem(KEY, x); } catch { /* storage unavailable */ }
+  };
+  useEffect(() => {
+    const meta = LANGS.find((x) => x.id === lang)!;
+    document.documentElement.lang = lang;
+    document.documentElement.dir = meta.dir;
+    document.documentElement.className = `lang-${lang}`;
+    document.title = `${UI.brandName[lang]} — ${UI.tagline[lang]}`;
+  }, [lang]);
+  const tr = (x: L) => x[lang];
+  const t = (k: UIKey, vars?: Record<string, string | number>) => {
+    let s = UI[k][lang];
+    if (vars) for (const [a, b] of Object.entries(vars)) s = s.replace(`{${a}}`, String(b));
+    return s;
+  };
+  return <LangCtx.Provider value={{ lang, setLang, t, tr }}>{children}</LangCtx.Provider>;
+}
+
+export const useLang = () => useContext(LangCtx);
+export const speechLang = (lang: Lang) => LANGS.find((x) => x.id === lang)!.speech;

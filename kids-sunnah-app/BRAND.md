@@ -5,8 +5,14 @@
 - **Tagline / subtitle:** ایک دن حضور ﷺ کے ساتھ (the book's title, which keeps the link to the source)
 - **Store listing title:** `سنّت ساتھی — ایک دن حضور ﷺ کے ساتھ`
 
+| Language | App name | Tagline |
+|---|---|---|
+| اردو | سنّت ساتھی | ایک دن حضور ﷺ کے ساتھ |
+| English | Sunnat Saathi | A Day with the Prophet ﷺ |
+| العربية | رفيق السنة | يوم مع النبي ﷺ |
+
 Why: short (two words), easy for a 4-year-old to say, warm ("saathi" = a friend who walks with you),
-and it describes the whole app, not only one chapter. The name lives in `src/brand.ts`, so changing it is a one-line edit.
+and it describes the whole app, not only one chapter. The names live in `src/i18n.tsx` (`brandName`, `tagline`).
 
 Other names considered:
 | Name | Feeling |
@@ -38,6 +44,7 @@ afternoon gold, night indigo), so a child who can't read yet can still tell wher
 
 ## Type
 - Urdu: **Noto Nastaliq Urdu** (bundled for offline use). Line height is 2.1 or more, because Nastaliq needs the room.
+- English: **Nunito** (rounded and friendly for children). Arabic interface text: **Noto Naskh Arabic**.
 - Arabic (duas, Quranic words): **Amiri**, with full harakat.
 
 ## Illustration

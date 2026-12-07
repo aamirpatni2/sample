@@ -22,13 +22,13 @@ export const sfx = {
 
 // Placeholder narration with the device's text-to-speech. In the real app every card gets
 // a recorded Urdu voice-over and the duas are recorded by a qari (see SPEC.md).
-export function speak(text: string) {
+export function speak(text: string, lang = 'ur-PK') {
   if (!('speechSynthesis' in window)) return false;
   const voices = speechSynthesis.getVoices();
-  const v = voices.find((x) => x.lang.startsWith('ur')) || voices.find((x) => x.lang.startsWith('ar'));
+  const v = voices.find((x) => x.lang.startsWith(lang.slice(0, 2)));
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
-  u.lang = v?.lang || 'ur-PK';
+  u.lang = v?.lang || lang;
   if (v) u.voice = v;
   u.rate = 0.85;
   speechSynthesis.speak(u);

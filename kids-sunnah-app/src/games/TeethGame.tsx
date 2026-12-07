@@ -1,18 +1,20 @@
 import { useState } from 'react';
 import { sfx } from '../sound';
 import { starsFor } from './scoring';
+import { useLang, type UIKey } from '../i18n';
 
 // The child faces the screen like a mirror: the child's RIGHT side is on the screen's LEFT,
 // exactly as in the book's picture (miswak_teeth).
 const ZONES = [
-  { n: 1, label: 'اوپر دائیں', cls: 'tl' },
-  { n: 2, label: 'اوپر بائیں', cls: 'tr' },
-  { n: 3, label: 'نیچے دائیں', cls: 'bl' },
-  { n: 4, label: 'نیچے بائیں', cls: 'br' },
+  { n: 1, label: 'upperRight' as UIKey, cls: 'tl' },
+  { n: 2, label: 'upperLeft' as UIKey, cls: 'tr' },
+  { n: 3, label: 'lowerRight' as UIKey, cls: 'bl' },
+  { n: 4, label: 'lowerLeft' as UIKey, cls: 'br' },
 ];
 const ROUNDS = 3;
 
 export function TeethGame({ prompt, onDone }: { prompt: string; onDone: (stars: number) => void }) {
+  const { t } = useLang();
   const [round, setRound] = useState(0);
   const [next, setNext] = useState(1);
   const [mistakes, setMistakes] = useState(0);
@@ -35,9 +37,9 @@ export function TeethGame({ prompt, onDone }: { prompt: string; onDone: (stars: 
   return (
     <div className="game">
       <h2 className="game-prompt">{prompt}</h2>
-      <p className="round">دفعہ {round + 1} / {ROUNDS} {'💧'.repeat(round)}</p>
+      <p className="round">{t('round')} {round + 1} / {ROUNDS} {'💧'.repeat(round)}</p>
       <div className="mouth">
-        <div className="side-labels"><span>دائیں ←</span><span>→ بائیں</span></div>
+        <div className="side-labels"><span>← {t('right')}</span><span>{t('left')} →</span></div>
         <div className="teeth">
           {ZONES.map((z) => (
             <button
@@ -47,12 +49,12 @@ export function TeethGame({ prompt, onDone }: { prompt: string; onDone: (stars: 
             >
               <span className="row">{'🦷'.repeat(4)}</span>
               <b>{z.n}</b>
-              <small>{z.label}</small>
+              <small>{t(z.label)}</small>
             </button>
           ))}
         </div>
       </div>
-      <p className="hint">ہر دفعہ کے بعد مسواک دھو لیں 💧</p>
+      <p className="hint">{t('washMiswak')}</p>
     </div>
   );
 }

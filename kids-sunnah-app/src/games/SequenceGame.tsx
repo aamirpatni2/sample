@@ -2,11 +2,13 @@ import { useMemo, useState } from 'react';
 import { bookImg } from '../components/Art';
 import { sfx } from '../sound';
 import { shuffle, starsFor } from './scoring';
+import { useLang, type L } from '../i18n';
 
-type Step = { label: string; img?: string; icon?: string };
+type Step = { label: L; img?: string; icon?: string };
 
 // Tap the cards in the right order. A wrong tap shakes; nothing is lost, the child just tries again.
 export function SequenceGame({ prompt, steps, onDone }: { prompt: string; steps: Step[]; onDone: (stars: number) => void }) {
+  const { tr } = useLang();
   const cards = useMemo(() => shuffle(steps.map((s, i) => ({ ...s, i }))), [steps]);
   const [next, setNext] = useState(0);
   const [mistakes, setMistakes] = useState(0);
@@ -32,7 +34,7 @@ export function SequenceGame({ prompt, steps, onDone }: { prompt: string; steps:
       <h2 className="game-prompt">{prompt}</h2>
       <div className="seq-track">
         {steps.map((s, i) => (
-          <span key={i} className={i < next ? 'slot done' : 'slot'}>{i < next ? s.label : i + 1}</span>
+          <span key={i} className={i < next ? 'slot done' : 'slot'}>{i < next ? tr(s.label) : i + 1}</span>
         ))}
       </div>
       <div className="seq-grid">
@@ -44,7 +46,7 @@ export function SequenceGame({ prompt, steps, onDone }: { prompt: string; steps:
             disabled={c.i < next}
           >
             {c.img ? <img src={bookImg(c.img)} alt="" /> : <span className="seq-emoji">{c.icon || '⭐'}</span>}
-            <span>{c.label}</span>
+            <span>{tr(c.label)}</span>
             {c.i < next && <b className="seq-num">{c.i + 1}</b>}
           </button>
         ))}

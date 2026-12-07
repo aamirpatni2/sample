@@ -1,13 +1,15 @@
 import { useState } from 'react';
 import { sfx } from '../sound';
+import { useLang, type UIKey } from '../i18n';
 
 const PARTS = [
-  { word: 'سُبْحَانَ اللّٰهِ', urdu: 'سبحان اللہ', count: 33, color: '#4ecdc4' },
-  { word: 'اَلْحَمْدُ لِلّٰهِ', urdu: 'الحمد للہ', count: 33, color: '#7b61ff' },
-  { word: 'اَللّٰهُ اَكْبَرُ', urdu: 'اللہ اکبر', count: 34, color: '#ff9f43' },
+  { word: 'سُبْحَانَ اللّٰهِ', name: 'subhanallah' as UIKey, count: 33, color: '#4ecdc4' },
+  { word: 'اَلْحَمْدُ لِلّٰهِ', name: 'alhamdulillah' as UIKey, count: 33, color: '#7b61ff' },
+  { word: 'اَللّٰهُ اَكْبَرُ', name: 'allahuakbar' as UIKey, count: 34, color: '#ff9f43' },
 ];
 
 export function TasbeehGame({ prompt, onDone }: { prompt: string; onDone: (stars: number) => void }) {
+  const { t } = useLang();
   const [part, setPart] = useState(0);
   const [n, setN] = useState(0);
   const [done, setDone] = useState(false);
@@ -30,17 +32,17 @@ export function TasbeehGame({ prompt, onDone }: { prompt: string; onDone: (stars
       <div className="tas-parts">
         {PARTS.map((x, i) => (
           <span key={i} className={i < part ? 'done' : i === part ? 'cur' : ''} style={{ borderColor: x.color }}>
-            {x.urdu} <b>{i < part ? '✓' : x.count}</b>
+            {t(x.name)} <b>{i < part ? '✓' : x.count}</b>
           </span>
         ))}
       </div>
       <button className="tas-btn" style={{ background: `conic-gradient(${p.color} ${pct}%, #ffffff33 0)` }} onClick={tap}>
         <span className="tas-inner">
-          <span className="arabic">{p.word}</span>
+          <span className="arabic" lang="ar" dir="rtl">{p.word}</span>
           <b dir="ltr">{n} / {p.count}</b>
         </span>
       </button>
-      <p className="hint">دبائیں اور ساتھ ساتھ پڑھیں</p>
+      <p className="hint">{t('tapAndSay')}</p>
     </div>
   );
 }

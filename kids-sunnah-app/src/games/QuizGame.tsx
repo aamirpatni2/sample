@@ -1,10 +1,12 @@
 import { useMemo, useState } from 'react';
 import { sfx } from '../sound';
 import { shuffle, starsFor } from './scoring';
+import { useLang, type L } from '../i18n';
 
-type Q = { q: string; options: { label: string; emoji: string; correct?: boolean }[]; why: string };
+type Q = { q: L; options: { label: L; emoji: string; correct?: boolean }[]; why: L };
 
 export function QuizGame({ prompt, questions, onDone }: { prompt: string; questions: Q[]; onDone: (stars: number) => void }) {
+  const { t, tr } = useLang();
   const [idx, setIdx] = useState(0);
   const [mistakes, setMistakes] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
@@ -29,7 +31,7 @@ export function QuizGame({ prompt, questions, onDone }: { prompt: string; questi
     <div className="game">
       <h2 className="game-prompt">{prompt}</h2>
       <div className="dots">{questions.map((_, i) => <i key={i} className={i < idx ? 'on' : i === idx ? 'cur' : ''} />)}</div>
-      <p className="quiz-q">{q.q}</p>
+      <p className="quiz-q">{tr(q.q)}</p>
       <div className="quiz-opts">
         {q.options.map((o, i) => (
           <button
@@ -38,17 +40,17 @@ export function QuizGame({ prompt, questions, onDone }: { prompt: string; questi
             onClick={() => pick(i)}
           >
             <span className="quiz-emoji">{o.emoji}</span>
-            <span>{o.label}</span>
+            <span>{tr(o.label)}</span>
           </button>
         ))}
       </div>
       {solved && (
         <div className="quiz-why">
-          <p>✅ {q.why}</p>
-          <button className="btn big" onClick={next}>آگے ←</button>
+          <p>✅ {tr(q.why)}</p>
+          <button className="btn big" onClick={next}>{t('next')}</button>
         </div>
       )}
-      {picked !== null && !solved && <p className="hint">ایک بار پھر سوچیں 🙂</p>}
+      {picked !== null && !solved && <p className="hint">{t('thinkAgain')}</p>}
     </div>
   );
 }
