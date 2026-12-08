@@ -48,7 +48,7 @@ export default function App() {
     });
     setForm(null);
   };
-  const [screen, setScreen] = useState<Screen>({ k: 'home' });
+  const [screen, setScreen] = useState<Screen>(() => { const id = new URLSearchParams(location.search).get('stop'); return id && STOPS.some((x) => x.id === id) ? { k: 'stop', id } : { k: 'home' }; });
   const [gate, setGate] = useState<null | (() => void)>(null);
   const [started, setStarted] = useState(false);
   const [armReset, setArmReset] = useState(false);
@@ -118,11 +118,16 @@ export default function App() {
   if (screen.k === 'stop') {
     const stop = STOPS.find((s) => s.id === screen.id)!;
     return (
+      <>
       <StopScreen
         stop={stop}
         onBack={() => go({ k: 'home' })}
         onFinish={(stars) => update((o) => ({ ...o, stars: { ...o.stars, [stop.id]: Math.max(o.stars[stop.id] || 0, stars) } }))}
+        premium={premium}
+        onPaywall={() => setPaywall(true)}
       />
+      {paywall && <Paywall onClose={() => setPaywall(false)} onUnlocked={() => setF((f) => ({ ...f, unlocked: true }))} />}
+      </>
     );
   }
 

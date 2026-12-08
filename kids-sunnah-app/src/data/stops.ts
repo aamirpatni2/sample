@@ -28,7 +28,10 @@ export type Game =
   | { type: 'sequence'; prompt: L; steps: { label: L; img?: string; icon?: string }[] }
   | { type: 'quiz'; prompt: L; questions: { q: L; options: { label: L; emoji: string; correct?: boolean }[]; why: L }[] }
   | { type: 'teeth'; prompt: L }
-  | { type: 'tasbeeh'; prompt: L };
+  | { type: 'tasbeeh'; prompt: L }
+  | { type: 'truefalse'; prompt: L; items: { s: L; ok: boolean; why: L }[] }
+  | { type: 'match'; prompt: L; pairs: { a: L; b: L; icon: string }[] }
+  | { type: 'picture'; prompt: L; questions: { q: L; options: { img: string; correct?: boolean }[]; why: L }[] };
 
 export type Stop = {
   id: string;
@@ -40,6 +43,7 @@ export type Stop = {
   habit: L;
   cards: Card[];
   game: Game;
+  extra?: Game[]; // bonus games (premium)
 };
 
 const DUA_WAKE = 'اَلْحَمْدُ لِلّٰهِ الَّذِيْٓ اَحْيَانَا بَعْدَ مَآ اَمَاتَنَا وَاِلَيْهِ النُّشُوْرُ';

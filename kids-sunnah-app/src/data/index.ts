@@ -9,6 +9,7 @@ import { BATCH4, SLEEP_EXTRA } from './batch4';
 import { STORY } from './story';
 
 import { ART3D } from './art3d';
+import { EXTRA } from './extra';
 
 const ALL: Record<string, Stop> = Object.fromEntries([...FIRST, ...BATCH1, ...BATCH2, ...BATCH3A, ...BATCH3B, ...BATCH4, STORY].map((s) => [s.id, s]));
 
@@ -47,6 +48,10 @@ for (const [id, needle, pic] of ART3D) {
 }
 for (const st of Object.values(ALL)) st.mapArt ??= st.cards.find((c) => c.art3d)?.art3d;
 if (unmatched.length) console.error('3D pictures not matched:', unmatched);
+
+for (const [id, games] of Object.entries(EXTRA)) {
+  if (ALL[id]) ALL[id].extra = games; else console.warn('extra games: unknown stop', id);
+}
 
 export const STOPS: Stop[] = SECTIONS.flatMap((s) => s.stops.map((id) => ALL[id]));
 export type { Stop };
