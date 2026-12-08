@@ -29,7 +29,8 @@ export default function App() {
     ? (() => { const d = fam.data[child.id] || emptyProgress(); return { ...d, settings: { ...d.settings, childName: child.name } }; })()
     : emptyProgress();
   const setF = (fn: (f: Family) => Family) => setFam((old) => { const n = fn(old); saveFamily(n); return n; });
-  const isLocked = (id: string) => !fam.unlocked && !FREE_STOPS.includes(id);
+  const premium = fam.unlocked;
+  const isLocked = (id: string) => !premium && !FREE_STOPS.includes(id);
   const saveChild = (c: Child) => {
     setF((f) => ({
       ...f,
@@ -56,7 +57,12 @@ export default function App() {
   const [remBlocked, setRemBlocked] = useState(false);
 
   const update = (fn: (p: Progress) => Progress) => setF((f) => (f.active ? { ...f, data: { ...f.data, [f.active]: fn(f.data[f.active] || emptyProgress()) } } : f));
-  const go = (s: Screen) => { sfx.tap(); setScreen(s); window.scrollTo(0, 0); };
+  const PREMIUM_SCREENS: Screen['k'][] = ['diary', 'cert', 'score', 'sanad'];
+  const go = (s: Screen) => {
+    if (!premium && PREMIUM_SCREENS.includes(s.k)) { sfx.tap(); setPaywall(true); return; }
+    sfx.tap(); setScreen(s); window.scrollTo(0, 0);
+  };
+  const lock = premium ? '' : ' 🔒';
 
   // Celebrate badges that were just earned.
   useEffect(() => {
@@ -104,7 +110,7 @@ export default function App() {
         />
         {gate && <ParentGate onPass={() => { const fn = gate; setGate(null); fn(); }} onCancel={() => setGate(null)} />}
         {form && <ChildForm child={form.child} onSave={saveChild} onCancel={() => setForm(null)} />}
-        {paywall && <Paywall onClose={() => setPaywall(false)} />}
+        {paywall && <Paywall onClose={() => setPaywall(false)} onUnlocked={() => setF((f) => ({ ...f, unlocked: true }))} />}
       </div>
     );
   }
@@ -188,9 +194,9 @@ export default function App() {
               </div>
             </section>
           ))}
-          <button className="btn big tracker-btn" onClick={() => go({ k: 'diary' })}>{t('diaryBtn')}</button>
-          <button className="btn big tracker-btn score-btn" onClick={() => (fam.unlocked ? go({ k: 'score' }) : (sfx.tap(), setPaywall(true)))}>
-            {t('scoreBtn')} {fam.unlocked ? '' : '🔒'}
+          <button className="btn big tracker-btn" onClick={() => go({ k: 'diary' })}>{t('diaryBtn')}{lock}</button>
+          <button className="btn big tracker-btn score-btn" onClick={() => go({ k: 'score' })}>
+            {t('scoreBtn')}{lock}
           </button>
           <p className="streak">{t('streak', { n: streak(p) })}</p>
         </main>
@@ -262,7 +268,7 @@ export default function App() {
             {remBlocked && <p className="hint err">{t('remBlocked')}</p>}
           </div>
 
-          <button className="btn big" onClick={() => go({ k: 'cert' })}>{t('certBtn')}</button>
+          <button className="btn big" onClick={() => go({ k: 'cert' })}>{t('certBtn')}{lock}</button>
 
           <h3>{t('refs')}</h3>
           {STOPS.map((s) => (
@@ -287,7 +293,7 @@ export default function App() {
       {gate && <ParentGate onPass={() => { const f = gate; setGate(null); f(); }} onCancel={() => setGate(null)} />}
       {langOpen && <LangModal onClose={() => setLangOpen(false)} />}
       {form && <ChildForm child={form.child} onSave={saveChild} onCancel={() => setForm(null)} onRemove={form.child ? () => removeChild(form.child!.id) : undefined} />}
-      {paywall && <Paywall onClose={() => setPaywall(false)} />}
+      {paywall && <Paywall onClose={() => setPaywall(false)} onUnlocked={() => setF((f) => ({ ...f, unlocked: true }))} />}
       {newBadges.length > 0 && <BadgePopup ids={newBadges} onClose={() => { sfx.tap(); setNewBadges([]); }} />}
     </div>
   );

@@ -374,3 +374,15 @@ html[dir=rtl] .cal-head .icon-btn { transform: scaleX(-1); }
 .badge.gold .badge-no { background: #9a5a1f; }
 .badge-grid + .badge-grid { margin-top: 14px; }
 .sanad-btn { align-self: center; }
+
+/* ---------- plans (paywall) ---------- */
+.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; }
+.plan { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 14px 6px 10px; border: 2px solid #d9e6e3; border-radius: 16px; background: #fff; font: inherit; cursor: pointer; }
+.plan.on { border-color: #0e6b6b; background: #eef8f6; box-shadow: 0 0 0 3px rgba(14,107,107,.15); }
+.plan b { font-size: 1rem; }
+.plan-price { font-weight: 800; color: #0e6b6b; }
+.plan-price small { font-weight: 400; color: #555; }
+.plan-trial { color: #b8860b; font-weight: 700; }
+.plan-best { position: absolute; top: -10px; background: #b8860b; color: #fff; font-size: .7rem; padding: 2px 8px; border-radius: 10px; }
+.paywall .terms { font-size: .75rem; line-height: 1.6; }
+.paywall { max-height: 92vh; overflow-y: auto; }

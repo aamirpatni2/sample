@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { AVATARS, FREE_CHILDREN, MAX_CHILDREN, familyMonthTotal, newId, scoreboard, type Child, type Family, type Gender } from '../family';
 import { useLang } from '../i18n';
 import { sfx } from '../sound';
+import { PLANS, purchase, restore, billingReady, type PlanId } from '../billing';
 
 export function ChildPicker({ f, onPick, onAdd }: { f: Family; onPick: (id: string) => void; onAdd: () => void }) {
   const { t } = useLang();
@@ -106,16 +107,36 @@ export function Scoreboard({ f, setGoal }: { f: Family; setGoal: (n: number) => 
   );
 }
 
-export function Paywall({ onClose }: { onClose: () => void }) {
+export function Paywall({ onClose, onUnlocked }: { onClose: () => void; onUnlocked?: () => void }) {
   const { t } = useLang();
+  const [plan, setPlan] = useState<PlanId>('yearly');
+  const [msg, setMsg] = useState('');
+  const name = (id: PlanId) => t(id === 'monthly' ? 'planMonthly' : id === 'yearly' ? 'planYearly' : 'planLifetime');
+  const per = (id: PlanId) => t(id === 'monthly' ? 'perMonth' : id === 'yearly' ? 'perYear' : 'oneTime');
+  const run = async (fn: () => Promise<boolean>) => {
+    setMsg('');
+    if (await fn()) { sfx.win(); onUnlocked?.(); onClose(); } else setMsg(billingReady() ? t('buyFailed') : t('buySoon'));
+  };
   return (
     <div className="modal-bg" onClick={onClose}>
       <div className="modal paywall pop" onClick={(e) => e.stopPropagation()}>
         <h3>⭐ {t('paywallTitle')}</h3>
         <p>{t('paywallText')}</p>
         <ul>{(['pw1', 'pw2', 'pw3', 'pw4'] as const).map((k) => <li key={k}>{t(k)}</li>)}</ul>
-        <button className="btn big go" disabled>{t('buy')}</button>
-        <p className="hint">{t('buySoon')}</p>
+        <div className="plans">
+          {PLANS.map((pl) => (
+            <button key={pl.id} className={`plan ${plan === pl.id ? 'on' : ''}`} onClick={() => { sfx.tap(); setPlan(pl.id); }}>
+              {pl.best && <span className="plan-best">{t('bestValue')}</span>}
+              <b>{name(pl.id)}</b>
+              <span className="plan-price"><bdi dir="ltr">{pl.price}</bdi> <small>{per(pl.id)}</small></span>
+              {pl.trial && <small className="plan-trial">{t('trial3')}</small>}
+            </button>
+          ))}
+        </div>
+        <button className="btn big go" onClick={() => run(() => purchase(plan))}>{t('buy')}</button>
+        {msg && <p className="hint">{msg}</p>}
+        <p className="hint terms">{t('renewTerms')}</p>
+        <button className="btn ghost" onClick={() => run(restore)}>{t('restore')}</button>
         <button className="btn" onClick={onClose}>{t('back')}</button>
       </div>
     </div>
