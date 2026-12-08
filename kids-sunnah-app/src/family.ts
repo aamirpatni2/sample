@@ -21,6 +21,8 @@ export const TEST_MODE = true;
 export const AVATARS = ['🧒', '👦', '👧', '🧕', '👶', '🦁', '🐱', '🐼', '🦋', '🌙', '⭐', '🌸'];
 export const FREE_STOPS = ['wake', 'miswak', 'wudu', 'eat', 'sleep'];
 export const FREE_CHILDREN = 1;
+/** Client rule: at most 4 children per parent account (not advertised in the UI). */
+export const MAX_CHILDREN = 4;
 
 export const emptyProgress = (): Progress => ({ stars: {}, diary: {}, badgesSeen: [], settings: defaultSettings() });
 

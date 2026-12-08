@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { AVATARS, FREE_CHILDREN, familyMonthTotal, newId, scoreboard, type Child, type Family, type Gender } from '../family';
+import { AVATARS, FREE_CHILDREN, MAX_CHILDREN, familyMonthTotal, newId, scoreboard, type Child, type Family, type Gender } from '../family';
 import { useLang } from '../i18n';
 import { sfx } from '../sound';
 
@@ -16,7 +16,7 @@ export function ChildPicker({ f, onPick, onAdd }: { f: Family; onPick: (id: stri
             <b>{c.name}</b>
           </button>
         ))}
-        <button className="who-kid add" onClick={onAdd}><span className="who-av">➕</span><b>{t('addChild')}</b></button>
+        {!atMaxChildren(f) && <button className="who-kid add" onClick={onAdd}><span className="who-av">➕</span><b>{t('addChild')}</b></button>}
       </div>
     </div>
   );
@@ -122,4 +122,5 @@ export function Paywall({ onClose }: { onClose: () => void }) {
   );
 }
 
-export const canAddChild = (f: Family) => f.unlocked || f.children.length < FREE_CHILDREN;
+export const atMaxChildren = (f: Family) => f.children.length >= MAX_CHILDREN;
+export const canAddChild = (f: Family) => !atMaxChildren(f) && (f.unlocked || f.children.length < FREE_CHILDREN);

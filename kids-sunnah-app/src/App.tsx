@@ -12,7 +12,7 @@ import { Sanad } from './components/Sanad';
 import { sfx } from './sound';
 import { useLang, refIn } from './i18n';
 import { loadFamily, saveFamily, emptyProgress, FREE_STOPS, TEST_MODE, type Family, type Child } from './family';
-import { ChildPicker, ChildForm, Scoreboard, Paywall, canAddChild } from './components/FamilyScreens';
+import { ChildPicker, ChildForm, Scoreboard, Paywall, canAddChild, atMaxChildren } from './components/FamilyScreens';
 import { applyReminders, askBrowserPermission, dueBanner, remindersAreNative } from './reminders';
 
 const LOGO = 'brand/logo.svg';
@@ -232,7 +232,7 @@ export default function App() {
                 <button className="btn" onClick={() => setForm({ child: c })}>{t('edit')}</button>
               </div>
             ))}
-            <button className="btn" onClick={() => (canAddChild(fam) ? setForm({}) : setPaywall(true))}>{t('addChild')} {canAddChild(fam) ? '' : '🔒'}</button>
+            {!atMaxChildren(fam) && <button className="btn" onClick={() => (canAddChild(fam) ? setForm({}) : setPaywall(true))}>{t('addChild')} {canAddChild(fam) ? '' : '🔒'}</button>}
           </div>
 
           <h3>{t('loginTitle')}</h3>
