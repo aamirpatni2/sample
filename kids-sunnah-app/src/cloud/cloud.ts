@@ -38,7 +38,7 @@ let sdk: Promise<{
   a: import('firebase/auth').Auth; db: import('firebase/firestore').Firestore;
 }> | null = null;
 
-function load() {
+export function load() {
   if (!sdk) sdk = (async () => {
     const [app, auth, fs] = await Promise.all([import('firebase/app'), import('firebase/auth'), import('firebase/firestore')]);
     const fb = app.initializeApp(config as Record<string, string>);
@@ -139,4 +139,13 @@ export async function markActive(uid: string) {
   const { fs, db } = await load();
   await fs.setDoc(fs.doc(db, 'activity', day, 'users', uid), { at: fs.serverTimestamp() });
   localStorage.setItem(k, day);
+}
+
+/** Call a Cloud Function (admin panel). */
+export async function callFn<T = unknown>(name: string, data: unknown): Promise<T> {
+  const fns = await import('firebase/functions');
+  const app = (await import('firebase/app')).getApp();
+  await load();
+  const r = await fns.httpsCallable(fns.getFunctions(app), name)(data);
+  return r.data as T;
 }

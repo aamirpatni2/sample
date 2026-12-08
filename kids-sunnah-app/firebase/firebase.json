@@ -10,30 +10,19 @@
       "runtime": "nodejs20"
     }
   ],
-  "hosting": [
-    {
-      "target": "app",
-      "public": "../dist",
-      "ignore": [
-        "firebase.json",
-        "**/.*"
-      ]
-    },
-    {
-      "target": "admin",
-      "public": "../admin/dist",
-      "ignore": [
-        "firebase.json",
-        "**/.*"
-      ],
-      "rewrites": [
-        {
-          "source": "**",
-          "destination": "/index.html"
-        }
-      ]
-    }
-  ],
+  "hosting": {
+    "public": "../dist",
+    "ignore": [
+      "firebase.json",
+      "**/.*"
+    ],
+    "rewrites": [
+      {
+        "source": "/admin",
+        "destination": "/admin.html"
+      }
+    ]
+  },
   "emulators": {
     "firestore": {
       "port": 8085
