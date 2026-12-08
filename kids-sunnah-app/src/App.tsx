@@ -14,6 +14,7 @@ import { useLang, refIn } from './i18n';
 import { loadFamily, saveFamily, emptyProgress, FREE_STOPS, TEST_MODE, type Family, type Child } from './family';
 import { ChildPicker, ChildForm, Scoreboard, Paywall, canAddChild, atMaxChildren } from './components/FamilyScreens';
 import { useCloud } from './cloud/useCloud';
+import { enablePush } from './cloud/push';
 import { signIn, signOut, deleteAccount } from './cloud/cloud';
 import { applyReminders, askBrowserPermission, dueBanner, remindersAreNative } from './reminders';
 
@@ -67,6 +68,8 @@ export default function App() {
     sfx.tap(); setScreen(s); window.scrollTo(0, 0);
   };
   const lock = premium ? '' : ' 🔒';
+
+  useEffect(() => { void enablePush().catch(() => {}); }, []);
 
   // Celebrate badges that were just earned.
   useEffect(() => {

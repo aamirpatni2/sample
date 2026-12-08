@@ -187,6 +187,7 @@ const UI = {
   trial3: l('3 دن مفت', '3 days free', '3 أيام مجانًا'),
   bestValue: l('بہترین', 'Best value', 'الأفضل'),
   renewTerms: l('ماہانہ اور سالانہ پلان 3 دن مفت کے بعد خود بخود تجدید ہوتے ہیں، جب تک کم از کم 24 گھنٹے پہلے منسوخ نہ کریں۔ منسوخی Google Play / App Store کی سبسکرپشن سیٹنگ سے کسی بھی وقت۔ "ہمیشہ کے لیے" ایک ہی بار کی ادائیگی ہے۔', 'Monthly and yearly plans renew automatically after the 3-day free trial unless cancelled at least 24 hours before. Cancel anytime in Google Play / App Store subscription settings. Lifetime is a one-time payment.', 'تتجدد الخطة الشهرية والسنوية تلقائيًا بعد التجربة المجانية لمدة 3 أيام ما لم تُلغَ قبل 24 ساعة على الأقل. يمكن الإلغاء في أي وقت من إعدادات الاشتراك في Google Play / App Store. خطة مدى الحياة دفعة واحدة.'),
+  loginFirst: l('پہلے امی ابو کے حصے میں لاگ اِن کریں تاکہ خریداری آپ کے اکاؤنٹ میں محفوظ رہے', 'Please sign in first (Parents corner) so the purchase is saved to your account', 'سجّل الدخول أولًا (ركن الوالدين) ليُحفظ الشراء في حسابك'),
   restore: l('پچھلی خریداری بحال کریں', 'Restore purchase', 'استعادة الشراء'),
   buyFailed: l('خریداری مکمل نہیں ہوئی، دوبارہ کوشش کریں', 'Purchase not completed, please try again', 'لم يكتمل الشراء، حاول مرة أخرى'),
   buy: l('جاری رکھیں', 'Continue', 'متابعة'),

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Family } from '../family';
 import { TEST_MODE } from '../family';
+import { configureBilling } from '../billing';
 import { markActive, claimDevice, cloudEnabled, onUser, pullOrPush, pushFamily, signOut, watchFamily, type CloudUser } from './cloud';
 
 /** Connects the family to the parent's account: load on sign-in, save on every change, one device at a time. */
@@ -22,6 +23,7 @@ export function useCloud(fam: Family, setFam: (f: Family) => void) {
       setFam(merged);
       await claimDevice(u.uid);
       void markActive(u.uid).catch(() => {});
+      void configureBilling(u.uid).catch(() => {});
       setReady(true);
       stopWatch = await watchFamily(u.uid, ({ otherDevice, premium }) => {
         if (otherDevice) {

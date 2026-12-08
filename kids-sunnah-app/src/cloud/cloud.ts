@@ -42,7 +42,9 @@ export function load() {
   if (!sdk) sdk = (async () => {
     const [app, auth, fs] = await Promise.all([import('firebase/app'), import('firebase/auth'), import('firebase/firestore')]);
     const fb = app.initializeApp(config as Record<string, string>);
-    const a = auth.getAuth(fb);
+    const { Capacitor } = await import('@capacitor/core');
+    // Inside the phone app the WebView needs IndexedDB persistence to stay signed in.
+    const a = Capacitor.isNativePlatform() ? auth.initializeAuth(fb, { persistence: auth.indexedDBLocalPersistence }) : auth.getAuth(fb);
     // Offline cache: lessons and diary work without internet and sync later.
     const db = fs.initializeFirestore(fb, { localCache: fs.persistentLocalCache() });
     return { app, auth, fs, a, db };
@@ -58,10 +60,22 @@ export async function onUser(cb: (u: CloudUser | null) => void) {
 
 export async function signIn(provider: 'google' | 'apple') {
   const { auth, a } = await load();
+  const { Capacitor } = await import('@capacitor/core');
+  if (Capacitor.isNativePlatform()) {
+    // Phone app: native Google / Apple sign-in sheet, then sign in to Firebase with its token.
+    const { FirebaseAuthentication } = await import('@capacitor-firebase/authentication');
+    if (provider === 'google') {
+      const r = await FirebaseAuthentication.signInWithGoogle({ skipNativeAuth: true });
+      await auth.signInWithCredential(a, auth.GoogleAuthProvider.credential(r.credential?.idToken));
+    } else {
+      const r = await FirebaseAuthentication.signInWithApple({ skipNativeAuth: true });
+      const cred = new auth.OAuthProvider('apple.com').credential({ idToken: r.credential?.idToken, rawNonce: r.credential?.nonce });
+      await auth.signInWithCredential(a, cred);
+    }
+    return;
+  }
   const p = provider === 'google' ? new auth.GoogleAuthProvider() : new auth.OAuthProvider('apple.com');
-  if (provider === 'apple') { (p as import('firebase/auth').OAuthProvider).addScope('email'); (p as import('firebase/auth').OAuthProvider).addScope('name'); }
-  // In the Android/iOS app this is replaced by the native sign-in plugin
-  // (@capacitor-firebase/authentication) which then signs in here with the returned credential.
+  if (p instanceof auth.OAuthProvider) { p.addScope('email'); p.addScope('name'); }
   await auth.signInWithPopup(a, p);
 }
 

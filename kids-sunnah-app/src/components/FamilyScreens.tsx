@@ -1,8 +1,8 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { AVATARS, FREE_CHILDREN, MAX_CHILDREN, familyMonthTotal, newId, scoreboard, type Child, type Family, type Gender } from '../family';
 import { useLang } from '../i18n';
 import { sfx } from '../sound';
-import { PLANS, purchase, restore, billingReady, type PlanId } from '../billing';
+import { PLANS, purchase, restore, billingReady, billingNeedsLogin, storePrices, type PlanId } from '../billing';
 
 export function ChildPicker({ f, onPick, onAdd }: { f: Family; onPick: (id: string) => void; onAdd: () => void }) {
   const { t } = useLang();
@@ -111,10 +111,13 @@ export function Paywall({ onClose, onUnlocked }: { onClose: () => void; onUnlock
   const { t } = useLang();
   const [plan, setPlan] = useState<PlanId>('yearly');
   const [msg, setMsg] = useState('');
+  const [prices, setPrices] = useState<Partial<Record<PlanId, string>>>({});
+  useEffect(() => { void storePrices().then(setPrices).catch(() => {}); }, []);
   const name = (id: PlanId) => t(id === 'monthly' ? 'planMonthly' : id === 'yearly' ? 'planYearly' : 'planLifetime');
   const per = (id: PlanId) => t(id === 'monthly' ? 'perMonth' : id === 'yearly' ? 'perYear' : 'oneTime');
   const run = async (fn: () => Promise<boolean>) => {
     setMsg('');
+    if (billingNeedsLogin()) { setMsg(t('loginFirst')); return; }
     if (await fn()) { sfx.win(); onUnlocked?.(); onClose(); } else setMsg(billingReady() ? t('buyFailed') : t('buySoon'));
   };
   return (
@@ -128,7 +131,7 @@ export function Paywall({ onClose, onUnlocked }: { onClose: () => void; onUnlock
             <button key={pl.id} className={`plan ${plan === pl.id ? 'on' : ''}`} onClick={() => { sfx.tap(); setPlan(pl.id); }}>
               {pl.best && <span className="plan-best">{t('bestValue')}</span>}
               <b>{name(pl.id)}</b>
-              <span className="plan-price"><bdi dir="ltr">{pl.price}</bdi> <small>{per(pl.id)}</small></span>
+              <span className="plan-price"><bdi dir="ltr">{prices[pl.id] || pl.price}</bdi> <small>{per(pl.id)}</small></span>
               {pl.trial && <small className="plan-trial">{t('trial3')}</small>}
             </button>
           ))}

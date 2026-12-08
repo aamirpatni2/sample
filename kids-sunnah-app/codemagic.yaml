@@ -1,0 +1,90 @@
+# Codemagic cloud builds — Android and iOS without a Mac.
+# Codemagic reads this file from the repository root: move it there (or set the path in Codemagic)
+# if the app stays inside the kids-sunnah-app folder.
+#
+# Environment variable groups to create in Codemagic (Team settings > Global variables):
+#   firebase:   VITE_FIREBASE_API_KEY, VITE_FIREBASE_AUTH_DOMAIN, VITE_FIREBASE_PROJECT_ID,
+#               VITE_FIREBASE_STORAGE_BUCKET, VITE_FIREBASE_SENDER_ID, VITE_FIREBASE_APP_ID,
+#               VITE_RC_ANDROID_KEY, VITE_RC_IOS_KEY,
+#               GOOGLE_SERVICES_JSON (base64 of google-services.json),
+#               GOOGLE_SERVICE_INFO_PLIST (base64 of GoogleService-Info.plist)
+#   google_play: GCLOUD_SERVICE_ACCOUNT_CREDENTIALS (Play Console service account JSON)
+# Code signing: upload the Android keystore as "upload_keystore"; add the App Store Connect
+# API key integration named "SunnahSaathi ASC".
+
+definitions:
+  env_versions: &versions
+    node: 22
+    java: 21
+  scripts:
+    - &web_build
+      name: Build the web app
+      working_directory: kids-sunnah-app
+      script: |
+        npm ci
+        env | grep -E '^VITE_' > .env
+        npm run build
+
+workflows:
+  android:
+    name: Android (Google Play internal test)
+    instance_type: linux_x2
+    max_build_duration: 60
+    environment:
+      <<: *versions
+      groups: [firebase, google_play]
+      android_signing: [upload_keystore]
+    scripts:
+      - *web_build
+      - name: Native sync
+        working_directory: kids-sunnah-app
+        script: |
+          echo "$GOOGLE_SERVICES_JSON" | base64 --decode > android/app/google-services.json
+          npx cap sync android
+      - name: Build AAB
+        working_directory: kids-sunnah-app/android
+        script: |
+          ./gradlew bundleRelease -PversionCode=$((PROJECT_BUILD_NUMBER + 10))
+    artifacts:
+      - kids-sunnah-app/android/app/build/outputs/**/*.aab
+    publishing:
+      google_play:
+        credentials: $GCLOUD_SERVICE_ACCOUNT_CREDENTIALS
+        track: internal
+        submit_as_draft: true
+
+  ios:
+    name: iOS (TestFlight)
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    integrations:
+      app_store_connect: SunnahSaathi ASC
+    environment:
+      <<: *versions
+      xcode: latest
+      groups: [firebase]
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.sunnahsaathi.app
+    scripts:
+      - *web_build
+      - name: Native sync
+        working_directory: kids-sunnah-app
+        script: |
+          echo "$GOOGLE_SERVICE_INFO_PLIST" | base64 --decode > ios/App/App/GoogleService-Info.plist
+          npx cap sync ios
+      - name: Signing and build number
+        working_directory: kids-sunnah-app/ios/App
+        script: |
+          xcode-project use-profiles
+          agvtool new-version -all $((PROJECT_BUILD_NUMBER + 10))
+      - name: Build IPA
+        working_directory: kids-sunnah-app
+        script: |
+          xcode-project build-ipa --project ios/App/App.xcodeproj --scheme App
+    artifacts:
+      - kids-sunnah-app/build/ios/ipa/*.ipa
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
