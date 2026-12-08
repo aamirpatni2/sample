@@ -1,7 +1,7 @@
 # Building Sunnah Saathi (Android, iOS, web) — no Mac needed
 
 The app is one React code base. Capacitor wraps it as the Android and iOS apps.
-The `android/` and `ios/` projects are in the repo; **Codemagic** builds them in the cloud.
+The `android/` and `ios/` projects are in the repo; **Codemagic** builds them in the cloud (`codemagic.yaml` at the repository root).
 
 ## 1. One-time setup when the client's accounts are ready
 1. **Firebase** (client's project, you are Owner)

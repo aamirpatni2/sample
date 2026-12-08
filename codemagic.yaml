@@ -1,6 +1,5 @@
 # Codemagic cloud builds — Android and iOS without a Mac.
-# Codemagic reads this file from the repository root: move it there (or set the path in Codemagic)
-# if the app stays inside the kids-sunnah-app folder.
+# The app lives in kids-sunnah-app/, so every step sets working_directory.
 #
 # Environment variable groups to create in Codemagic (Team settings > Global variables):
 #   firebase:   VITE_FIREBASE_API_KEY, VITE_FIREBASE_AUTH_DOMAIN, VITE_FIREBASE_PROJECT_ID,
