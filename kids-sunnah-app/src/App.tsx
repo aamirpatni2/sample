@@ -13,6 +13,8 @@ import { sfx } from './sound';
 import { useLang, refIn } from './i18n';
 import { loadFamily, saveFamily, emptyProgress, FREE_STOPS, TEST_MODE, type Family, type Child } from './family';
 import { ChildPicker, ChildForm, Scoreboard, Paywall, canAddChild, atMaxChildren } from './components/FamilyScreens';
+import { useCloud } from './cloud/useCloud';
+import { signIn, signOut, deleteAccount } from './cloud/cloud';
 import { applyReminders, askBrowserPermission, dueBanner, remindersAreNative } from './reminders';
 
 const LOGO = 'brand/logo.svg';
@@ -29,6 +31,8 @@ export default function App() {
     ? (() => { const d = fam.data[child.id] || emptyProgress(); return { ...d, settings: { ...d.settings, childName: child.name } }; })()
     : emptyProgress();
   const setF = (fn: (f: Family) => Family) => setFam((old) => { const n = fn(old); saveFamily(n); return n; });
+  const cloud = useCloud(fam, (f) => { saveFamily(f); setFam(f); });
+  const [armDelete, setArmDelete] = useState(false);
   const premium = fam.unlocked;
   const isLocked = (id: string) => !premium && !FREE_STOPS.includes(id);
   const saveChild = (c: Child) => {
@@ -248,8 +252,20 @@ export default function App() {
 
           <h3>{t('loginTitle')}</h3>
           <div className="parent-box">
-            <button className="btn google" disabled>G {t('loginGoogle')}</button>
-            <p className="hint">{t('loginSoon')}</p>
+            {!cloud.enabled && <><button className="btn google" disabled>G {t('loginGoogle')}</button><p className="hint">{t('loginSoon')}</p></>}
+            {cloud.enabled && !cloud.user && <>
+              <button className="btn google" onClick={() => void signIn('google')}>G {t('loginGoogle')}</button>
+              <button className="btn apple" onClick={() => void signIn('apple')}> {t('loginApple')}</button>
+            </>}
+            {cloud.user && <>
+              <p>{t('signedInAs')} <b><bdi>{cloud.user.email}</bdi></b></p>
+              <p className="hint">{t('syncOn')}</p>
+              <button className="btn" onClick={() => void signOut()}>{t('signOut')}</button>
+              <button className="btn danger" onClick={() => {
+                if (!armDelete) { setArmDelete(true); setTimeout(() => setArmDelete(false), 4000); return; }
+                setArmDelete(false); void deleteAccount(cloud.user!.uid);
+              }}>{armDelete ? t('deleteSure') : t('deleteAcc')}</button>
+            </>}
             <p><b>{fam.unlocked ? t('fullOn') : t('freeOn')}</b></p>
             {!fam.unlocked && <button className="btn big go" onClick={() => setPaywall(true)}>⭐ {t('paywallTitle')}</button>}
             {TEST_MODE
@@ -299,6 +315,15 @@ export default function App() {
       {langOpen && <LangModal onClose={() => setLangOpen(false)} />}
       {form && <ChildForm child={form.child} onSave={saveChild} onCancel={() => setForm(null)} onRemove={form.child ? () => removeChild(form.child!.id) : undefined} />}
       {paywall && <Paywall onClose={() => setPaywall(false)} onUnlocked={() => setF((f) => ({ ...f, unlocked: true }))} />}
+      {cloud.kicked && (
+        <div className="modal-bg" onClick={cloud.clearKicked}>
+          <div className="modal pop" onClick={(e) => e.stopPropagation()}>
+            <h3>📱 {t('kickedTitle')}</h3>
+            <p>{t('kickedText')}</p>
+            <button className="btn big go" onClick={() => { cloud.clearKicked(); go({ k: 'parent' }); }}>{t('loginTitle')}</button>
+          </div>
+        </div>
+      )}
       {newBadges.length > 0 && <BadgePopup ids={newBadges} onClose={() => { sfx.tap(); setNewBadges([]); }} />}
     </div>
   );

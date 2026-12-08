@@ -408,3 +408,4 @@ html[dir=rtl] .cal-head .icon-btn { transform: scaleX(-1); }
 .pic-opt.right { border-color: #2ecc71; }
 .pic-opt.wrong { border-color: #e74c3c; }
 .pic-mark { position: absolute; top: 6px; inset-inline-end: 6px; font-size: 1.6rem; }
+.btn.apple { background: #111; color: #fff; }
