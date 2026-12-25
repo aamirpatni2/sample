@@ -1,0 +1,1590 @@
+SUNNAH HERO: 48 STRICT GEMINI PROMPTS
+
+1. New chat for every picture.
+2. Attach the guide picture with the same number.
+3. Send PROMPT.
+4. Compare with the MUST list.
+5. If wrong, send FIX in the same chat (2 times at most).
+6. Still wrong? Skip it. The book drawing stays in the app.
+
+
+==================================================
+B01 — Holding the miswak   (replaces: miswak_hold)
+==================================================
+ATTACH: B01.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the position, the hands, the finger positions and the direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Close view of a child's hand with a white kurta sleeve holding a natural wooden miswak: the little finger is under the stick, the thumb is under the top end near the bristles, and the other three fingers rest on top.
+
+MUST BE CORRECT:
+1. The little finger goes UNDER the miswak.
+2. The thumb goes UNDER the miswak near the bristle end.
+3. The other three fingers lie ON TOP of the miswak.
+4. It is the RIGHT hand, with the bristle end pointing to the upper right of the picture.
+
+NEVER SHOW: all four fingers on top; a plastic toothbrush; extra fingers.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. The little finger goes UNDER the miswak.
+2. The thumb goes UNDER the miswak near the bristle end.
+3. The other three fingers lie ON TOP of the miswak.
+4. It is the RIGHT hand, with the bristle end pointing to the upper right of the picture.
+Never show: all four fingers on top; a plastic toothbrush; extra fingers.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B02 — Masah of the head   (replaces: wudu_masah)
+==================================================
+ATTACH: B02.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar, bareheaded with short black hair, sleeves rolled up, passes both wet hands over his hair from the forehead to the back of the head. One red curved arrow goes from front to back.
+
+MUST BE CORRECT:
+1. Both wet hands lie flat on the hair at the front of the head.
+2. The red arrow curves from the forehead over the top to the back of the head.
+3. Water shines on the hands.
+
+NEVER SHOW: hands only on the face; the arrow pointing forward; a cap.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Both wet hands lie flat on the hair at the front of the head.
+2. The red arrow curves from the forehead over the top to the back of the head.
+3. Water shines on the hands.
+Never show: hands only on the face; the arrow pointing forward; a cap.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B03 — Masah of the ears   (replaces: wudu_ears)
+==================================================
+ATTACH: B03.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar, bareheaded with short black hair, wipes both ears with wet hands: index fingers inside the ears, thumbs behind the ears.
+
+MUST BE CORRECT:
+1. The tips of the index fingers are inside the ears.
+2. The thumbs are behind the ears.
+3. Both ears are wiped at the same time.
+
+NEVER SHOW: hands covering the whole ear; fingers in the hair; a cap.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. The tips of the index fingers are inside the ears.
+2. The thumbs are behind the ears.
+3. Both ears are wiped at the same time.
+Never show: hands covering the whole ear; fingers in the hair; a cap.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B04 — Masah of the neck   (replaces: wudu_neck)
+==================================================
+ATTACH: B04.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar, bareheaded with short black hair, head bent forward, wipes the back of his neck with the backs of his wet hands. One small red arrow points down along the neck.
+
+MUST BE CORRECT:
+1. The head is bent forward.
+2. The BACK of the hands (knuckle side) touches the back of the neck.
+3. The red arrow points down along the neck.
+
+NEVER SHOW: palms touching the neck; hands on the throat or the front of the neck; a cap.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. The head is bent forward.
+2. The BACK of the hands (knuckle side) touches the back of the neck.
+3. The red arrow points down along the neck.
+Never show: palms touching the neck; hands on the throat or the front of the neck; a cap.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B05 — Khilal of the fingers   (replaces: wudu_fingers)
+==================================================
+ATTACH: B05.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the position, the hands, the finger positions and the direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Close view of two wet child's hands, one on top of the other, with the fingers of the top hand passing between the fingers of the lower hand. Exactly five fingers on each hand.
+
+MUST BE CORRECT:
+1. One hand lies on top of the other, both pointing up.
+2. The fingers of the top hand pass between the fingers of the lower hand.
+3. Exactly five fingers on each hand, ten in total.
+
+NEVER SHOW: palms pressed together; a handshake; missing or extra fingers.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. One hand lies on top of the other, both pointing up.
+2. The fingers of the top hand pass between the fingers of the lower hand.
+3. Exactly five fingers on each hand, ten in total.
+Never show: palms pressed together; a handshake; missing or extra fingers.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B06 — Washing the hands before ghusl or food   (replaces: hands_wash)
+==================================================
+ATTACH: B06.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the position, the hands, the finger positions and the direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Close view of two child's hands with rolled-up white sleeves: the upper hand pours water onto the lower open hand, over a basin.
+
+MUST BE CORRECT:
+1. The RIGHT hand is above, at the upper right of the picture, and pours the water.
+2. The LEFT hand is below, at the left of the picture, open, and receives the water.
+3. There are only two hands.
+
+NEVER SHOW: a jug or mug in the hand; three hands; water beside the hands.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. The RIGHT hand is above, at the upper right of the picture, and pours the water.
+2. The LEFT hand is below, at the left of the picture, open, and receives the water.
+3. There are only two hands.
+Never show: a jug or mug in the hand; three hands; water beside the hands.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B07 — Washing both hands up to the wrists   (replaces: wudu_hands)
+==================================================
+ATTACH: B07.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the position, the hands, the finger positions and the direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Close view of two child's hands washing each other under a running tap, water reaching the wrists, sleeves rolled up.
+
+MUST BE CORRECT:
+1. Both hands are together under the running water.
+2. The water reaches the wrists.
+3. The sleeves are rolled up and dry.
+
+NEVER SHOW: hands beside the water; only the fingertips wet; more than two hands.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Both hands are together under the running water.
+2. The water reaches the wrists.
+3. The sleeves are rolled up and dry.
+Never show: hands beside the water; only the fingertips wet; more than two hands.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B08 — Tayammum 1: strike the earth   (replaces: tay_1)
+==================================================
+ATTACH: B08.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap kneels facing the camera, sleeves rolled up, and places both palms flat on a patch of clean dry earth.
+
+MUST BE CORRECT:
+1. He kneels and faces the camera.
+2. BOTH palms are flat on the clean earth.
+3. Both sleeves are rolled up to the elbows.
+
+NEVER SHOW: fists; only one hand on the earth; water or mud.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. He kneels and faces the camera.
+2. BOTH palms are flat on the clean earth.
+3. Both sleeves are rolled up to the elbows.
+Never show: fists; only one hand on the earth; water or mud.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B09 — Tayammum 2: shake off the hands   (replaces: tay_2)
+==================================================
+ATTACH: B09.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap kneels facing the camera and shakes off his two hands just above the patch of clean earth. A little dust falls. Small red arrows show the movement.
+
+MUST BE CORRECT:
+1. Both hands are lifted a little ABOVE the earth and do not touch it.
+2. A little dust falls from the hands.
+3. Small red arrows left and right show the shaking.
+
+NEVER SHOW: hands on the earth; water; clapping hands high in the air.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Both hands are lifted a little ABOVE the earth and do not touch it.
+2. A little dust falls from the hands.
+3. Small red arrows left and right show the shaking.
+Never show: hands on the earth; water; clapping hands high in the air.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B10 — Tayammum 3: wipe the face   (replaces: tay_3)
+==================================================
+ATTACH: B10.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar, bareheaded with short black hair, faces the camera with both palms over his whole face, wiping it once.
+
+MUST BE CORRECT:
+1. Both palms cover the face.
+2. The fingers point up to the forehead.
+3. The hands and the face are DRY.
+
+NEVER SHOW: water drops; hands beside the face; crying.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Both palms cover the face.
+2. The fingers point up to the forehead.
+3. The hands and the face are DRY.
+Never show: water drops; hands beside the face; crying.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B11 — Tayammum 4: back of the right arm   (replaces: tay_4)
+==================================================
+ATTACH: B11.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap kneels facing the camera. The arm on the LEFT SIDE OF THE PICTURE (his right arm) is stretched forward with the sleeve rolled above the elbow. His other hand wipes the back of it from the fingers up to the elbow. One red arrow points from the hand to the elbow.
+
+MUST BE CORRECT:
+1. The arm being wiped is on the LEFT side of the picture (his right arm).
+2. The OTHER hand wipes the BACK of that arm.
+3. The red arrow points from the hand UP to the elbow.
+
+NEVER SHOW: wiping the arm on the right side of the picture; the arrow pointing to the fingers; water.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. The arm being wiped is on the LEFT side of the picture (his right arm).
+2. The OTHER hand wipes the BACK of that arm.
+3. The red arrow points from the hand UP to the elbow.
+Never show: wiping the arm on the right side of the picture; the arrow pointing to the fingers; water.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B12 — Tayammum 5: inside of the right arm   (replaces: tay_5)
+==================================================
+ATTACH: B12.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap kneels facing the camera. The arm on the LEFT SIDE OF THE PICTURE (his right arm) is stretched forward with the inner side up and the sleeve rolled above the elbow. His other hand wipes the inside of it from the elbow down to the hand. One red arrow points from the elbow to the hand.
+
+MUST BE CORRECT:
+1. The arm being wiped is on the LEFT side of the picture (his right arm).
+2. Its INNER side faces up and the other hand wipes it.
+3. The red arrow points from the elbow DOWN to the hand.
+
+NEVER SHOW: wiping the arm on the right side of the picture; the arrow pointing to the elbow; water.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. The arm being wiped is on the LEFT side of the picture (his right arm).
+2. Its INNER side faces up and the other hand wipes it.
+3. The red arrow points from the elbow DOWN to the hand.
+Never show: wiping the arm on the right side of the picture; the arrow pointing to the elbow; water.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B13 — Tayammum 6: the left arm   (replaces: tay_6)
+==================================================
+ATTACH: B13.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap kneels facing the camera. The arm on the RIGHT SIDE OF THE PICTURE (his left arm) is stretched forward with the sleeve rolled above the elbow. His other hand wipes it. One red arrow points from the hand to the elbow.
+
+MUST BE CORRECT:
+1. The arm being wiped is on the RIGHT side of the picture (his left arm).
+2. The hand from the left side of the picture wipes it.
+3. The red arrow points from the hand UP to the elbow.
+
+NEVER SHOW: wiping the arm on the left side of the picture; the arrow pointing to the fingers; water.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. The arm being wiped is on the RIGHT side of the picture (his left arm).
+2. The hand from the left side of the picture wipes it.
+3. The red arrow points from the hand UP to the elbow.
+Never show: wiping the arm on the left side of the picture; the arrow pointing to the fingers; water.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B14 — Kurta: right sleeve first   (replaces: clothes_kurta)
+==================================================
+ATTACH: B14.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: The attached picture only shows the idea. Do not copy its layout, its writing or its people. Make the new scene described below.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap faces the camera and puts on a light green kurta over a white vest. The arm on the LEFT SIDE OF THE PICTURE (his right arm) is already inside the sleeve, the other sleeve still hangs empty. One red arrow points to the filled sleeve.
+
+MUST BE CORRECT:
+1. The arm on the LEFT side of the picture (his right arm) is already inside its sleeve.
+2. The sleeve on the RIGHT side of the picture is still empty and hangs down.
+3. One red arrow points to the filled sleeve.
+
+NEVER SHOW: both arms in the sleeves; both sleeves empty; bare chest.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Correct ONLY the mistake. It must be exactly like this:
+1. The arm on the LEFT side of the picture (his right arm) is already inside its sleeve.
+2. The sleeve on the RIGHT side of the picture is still empty and hangs down.
+3. One red arrow points to the filled sleeve.
+Never show: both arms in the sleeves; both sleeves empty; bare chest.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B15 — Shalwar: right side first   (replaces: clothes_pajama)
+==================================================
+ATTACH: B15.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the position, the hands, the finger positions and the direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Only a clean white child's shalwar hanging on a wooden stand, seen from the front, no person. One red arrow points up along the leg that is on the LEFT SIDE OF THE PICTURE.
+
+MUST BE CORRECT:
+1. Only the shalwar, no person.
+2. The shalwar is seen from the front with two separate legs.
+3. One red arrow points UP along the leg on the LEFT side of the picture.
+
+NEVER SHOW: a person; jeans or trousers with pockets; an arrow on the right side.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Only the shalwar, no person.
+2. The shalwar is seen from the front with two separate legs.
+3. One red arrow points UP along the leg on the LEFT side of the picture.
+Never show: a person; jeans or trousers with pockets; an arrow on the right side.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B16 — Oil in the palm   (replaces: oil_palm)
+==================================================
+ATTACH: B16.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the position, the hands, the finger positions and the direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Close view of a child's hand with a white kurta sleeve, palm open upwards, with a little golden oil in the middle of the palm. A small glass oil bottle stands behind it.
+
+MUST BE CORRECT:
+1. One open hand, palm facing up, with the fingers pointing to the LEFT of the picture.
+2. A little golden oil in the middle of the palm.
+3. Exactly five fingers.
+
+NEVER SHOW: oil running over the hand; two hands; the palm facing down.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. One open hand, palm facing up, with the fingers pointing to the LEFT of the picture.
+2. A little golden oil in the middle of the palm.
+3. Exactly five fingers.
+Never show: oil running over the hand; two hands; the palm facing down.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B17 — Oil: eyebrows first   (replaces: oil_brows)
+==================================================
+ATTACH: B17.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar, bareheaded with short black hair, faces the camera and puts a little oil on his eyebrow with the index finger of the arm on the LEFT SIDE OF THE PICTURE (his right arm). The other hand holds a little oil in the open palm.
+
+MUST BE CORRECT:
+1. The hand on the LEFT side of the picture (his right hand) puts the oil on.
+2. Its fingertip touches the eyebrow on the LEFT side of the picture.
+3. The other hand is open and holds a little oil.
+
+NEVER SHOW: oil in the eye; a finger on the cheek or eyelid; a cap.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. The hand on the LEFT side of the picture (his right hand) puts the oil on.
+2. Its fingertip touches the eyebrow on the LEFT side of the picture.
+3. The other hand is open and holds a little oil.
+Never show: oil in the eye; a finger on the cheek or eyelid; a cap.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B18 — Oil on the head   (replaces: oil_head)
+==================================================
+ATTACH: B18.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar, bareheaded with short black hair, faces the camera and rubs oil into his hair with both hands, starting at the front of the head above the forehead.
+
+MUST BE CORRECT:
+1. Both hands are on the FRONT of the hair, just above the forehead.
+2. The fingers of both hands rest on the hair.
+3. The eyes are visible.
+
+NEVER SHOW: hands at the back of the head; hands covering the eyes; a cap.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Both hands are on the FRONT of the hair, just above the forehead.
+2. The fingers of both hands rest on the hair.
+3. The eyes are visible.
+Never show: hands at the back of the head; hands covering the eyes; a cap.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B19 — Do not step over people   (replaces: rows_wrong)
+==================================================
+ATTACH: B19.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Seen from behind in a masjid: three men sit close together in a row on the carpet, and one man wrongly steps over their shoulders to go forward. A small red cross sign in the top corner shows that this is the WRONG way. Nobody is hurt.
+
+MUST BE CORRECT:
+1. Seen from behind.
+2. Three people sit close together in one row on the carpet.
+3. One standing man steps over them.
+4. A small red cross in the top corner.
+
+NEVER SHOW: an empty space to walk through; fighting or anyone hurt; faces turned to the camera.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Seen from behind.
+2. Three people sit close together in one row on the carpet.
+3. One standing man steps over them.
+4. A small red cross in the top corner.
+Never show: an empty space to walk through; fighting or anyone hurt; faces turned to the camera.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B20 — Holding the shoes in the left hand   (replaces: masjid_shoes)
+==================================================
+ATTACH: B20.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the position, the hands, the finger positions and the direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Close view of a child's hand with a white kurta sleeve holding a pair of clean sandals together, soles facing each other.
+
+MUST BE CORRECT:
+1. It is a LEFT hand, coming in from the left side of the picture.
+2. The two shoes are held together in this one hand.
+3. Clean shoes.
+
+NEVER SHOW: a right hand; two hands; the shoes on the feet; only one shoe.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. It is a LEFT hand, coming in from the left side of the picture.
+2. The two shoes are held together in this one hand.
+3. Clean shoes.
+Never show: a right hand; two hands; the shoes on the feet; only one shoe.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B21 — The sutrah   (replaces: sutrah)
+==================================================
+ATTACH: B21.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Side view of a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap in sajdah on a prayer mat with his elbows raised off the ground. A short wooden stand (sutrah) stands upright a small distance in front of his head. A thin double arrow on the floor shows the gap.
+
+MUST BE CORRECT:
+1. Side view, the head points to the RIGHT of the picture.
+2. Forehead and nose on the mat, elbows raised off the ground.
+3. The upright stand is ahead of the head with a small clear gap.
+4. A thin double arrow shows the gap.
+
+NEVER SHOW: elbows on the ground; the stand touching the head; the stand behind him.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Side view, the head points to the RIGHT of the picture.
+2. Forehead and nose on the mat, elbows raised off the ground.
+3. The upright stand is ahead of the head with a small clear gap.
+4. A thin double arrow shows the gap.
+Never show: elbows on the ground; the stand touching the head; the stand behind him.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B22 — Takbir: hands at the earlobes   (replaces: pr_takbir)
+==================================================
+ATTACH: B22.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap faces the camera, both hands raised beside his ears, palms facing forward, thumbs level with his earlobes, fingers natural.
+
+MUST BE CORRECT:
+1. The palms face the CAMERA.
+2. The thumbs are level with the earlobes.
+3. The fingers point straight up.
+4. Both hands are at the same height.
+
+NEVER SHOW: palms facing the head; hands above the head; hands covering the ears; waving.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. The palms face the CAMERA.
+2. The thumbs are level with the earlobes.
+3. The fingers point straight up.
+4. Both hands are at the same height.
+Never show: palms facing the head; hands above the head; hands covering the ears; waving.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B23 — Takbir: the wrong way   (replaces: pr_takbir_wrong)
+==================================================
+ATTACH: B23.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap faces the camera, both hands raised beside his head but with the palms wrongly turned towards his own head. A small red cross sign in the top corner shows that this is the WRONG way.
+
+MUST BE CORRECT:
+1. The palms face his own HEAD, so we see the hands from the side.
+2. Both hands are beside the ears.
+3. A small red cross in the top corner.
+
+NEVER SHOW: palms facing the camera; a green tick; hands touching the ears.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. The palms face his own HEAD, so we see the hands from the side.
+2. Both hands are beside the ears.
+3. A small red cross in the top corner.
+Never show: palms facing the camera; a green tick; hands touching the ears.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B24 — Folding the hands   (replaces: pr_hands_close)
+==================================================
+ATTACH: B24.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the position, the hands, the finger positions and the direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Close view of the middle of a child's white kurta with folded hands: the right hand lies on top of the left hand, its thumb and little finger make a ring around the left wrist and the other three fingers lie straight along the left forearm. No face.
+
+MUST BE CORRECT:
+1. The RIGHT hand lies ON TOP of the left hand.
+2. The right thumb and little finger close like a ring around the left wrist.
+3. The three middle fingers of the right hand lie straight along the left forearm.
+4. Only two hands, five fingers each.
+
+NEVER SHOW: interlocked fingers; crossed arms; the left hand on top.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. The RIGHT hand lies ON TOP of the left hand.
+2. The right thumb and little finger close like a ring around the left wrist.
+3. The three middle fingers of the right hand lie straight along the left forearm.
+4. Only two hands, five fingers each.
+Never show: interlocked fingers; crossed arms; the left hand on top.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B25 — Eyes on the place of sajdah   (replaces: pr_gaze_qiyam)
+==================================================
+ATTACH: B25.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Side view of a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap standing straight on a prayer mat, hands folded in front, eyes looking down. A thin dotted blue line goes from his eyes to the front end of the mat.
+
+MUST BE CORRECT:
+1. Side view, he faces the RIGHT of the picture.
+2. He stands straight and only his eyes look down.
+3. His hands are folded in front.
+4. The dotted blue line goes from his eyes to the front end of the mat, where the forehead goes in sajdah.
+
+NEVER SHOW: looking at the camera; arms hanging down; the line ending at his feet.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Side view, he faces the RIGHT of the picture.
+2. He stands straight and only his eyes look down.
+3. His hands are folded in front.
+4. The dotted blue line goes from his eyes to the front end of the mat, where the forehead goes in sajdah.
+Never show: looking at the camera; arms hanging down; the line ending at his feet.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B26 — Ruku: hands on the knees   (replaces: pr_ruku_knees)
+==================================================
+ATTACH: B26.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the position, the hands, the finger positions and the direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Close view of a child's two hands holding his own knees in ruku, fingers spread wide apart, white kurta and shalwar. No face.
+
+MUST BE CORRECT:
+1. Two hands hold the two knees.
+2. All fingers are spread wide apart.
+3. Seen from the front with the legs straight.
+
+NEVER SHOW: closed fingers; hands on the thighs above the knees; sitting.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Two hands hold the two knees.
+2. All fingers are spread wide apart.
+3. Seen from the front with the legs straight.
+Never show: closed fingers; hands on the thighs above the knees; sitting.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B27 — Ruku: straight back, eyes on the feet   (replaces: pr_ruku)
+==================================================
+ATTACH: B27.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Side view of a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap in ruku on a prayer mat: back flat and level, head in line with the back, arms straight, hands holding the knees, legs straight. A thin dotted blue line goes from his eyes to his feet.
+
+MUST BE CORRECT:
+1. Side view, he faces the RIGHT of the picture.
+2. The back is flat like a table and the head is level with the back.
+3. The arms and legs are straight, the hands hold the knees.
+4. The dotted blue line goes from his eyes to his feet.
+
+NEVER SHOW: a round back; bent knees; the head hanging down; hands on the shins.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Side view, he faces the RIGHT of the picture.
+2. The back is flat like a table and the head is level with the back.
+3. The arms and legs are straight, the hands hold the knees.
+4. The dotted blue line goes from his eyes to his feet.
+Never show: a round back; bent knees; the head hanging down; hands on the shins.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B28 — The correct sajdah   (replaces: pr_sajda)
+==================================================
+ATTACH: B28.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Side view of a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap in sajdah on a prayer mat: forehead and nose on the mat, palms flat near his ears, elbows clearly raised off the ground, stomach away from the thighs, both knees on the mat, toes bent forward on the mat.
+
+MUST BE CORRECT:
+1. Side view, the head is on the RIGHT of the picture.
+2. Forehead AND nose touch the mat.
+3. The palms are flat on the mat beside the ears.
+4. The elbows are RAISED off the ground, away from the body.
+5. The stomach does not touch the thighs.
+6. Both knees are on the mat and the toes are bent under, pressed on the mat.
+
+NEVER SHOW: elbows or forearms on the ground; feet in the air; the tops of the feet flat on the mat; hands under the face; lying flat; the small zoom circle from the drawing.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Side view, the head is on the RIGHT of the picture.
+2. Forehead AND nose touch the mat.
+3. The palms are flat on the mat beside the ears.
+4. The elbows are RAISED off the ground, away from the body.
+5. The stomach does not touch the thighs.
+6. Both knees are on the mat and the toes are bent under, pressed on the mat.
+Never show: elbows or forearms on the ground; feet in the air; the tops of the feet flat on the mat; hands under the face; lying flat; the small zoom circle from the drawing.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B29 — Feet in sajdah   (replaces: pr_sajda_toes)
+==================================================
+ATTACH: B29.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the position, the hands, the finger positions and the direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Close view of a child's bare foot in sajdah: the foot stands upright, the heel is up, and the toes are bent forward and pressed on the prayer mat. The end of a white shalwar above the ankle.
+
+MUST BE CORRECT:
+1. The foot stands upright with the heel UP.
+2. The toes are bent forward and pressed on the mat.
+3. Five toes on each foot shown.
+
+NEVER SHOW: the top of the foot flat on the mat; pointed ballet toes; a foot in the air; shoes or socks.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. The foot stands upright with the heel UP.
+2. The toes are bent forward and pressed on the mat.
+3. Five toes on each foot shown.
+Never show: the top of the foot flat on the mat; pointed ballet toes; a foot in the air; shoes or socks.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B30 — Sitting between the sajdahs, from behind   (replaces: pr_sit_back)
+==================================================
+ATTACH: B30.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Seen from BEHIND: a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sits on a prayer mat on his left foot, which lies flat. His right foot stands upright with the toes bent forward, on the RIGHT SIDE OF THE PICTURE.
+
+MUST BE CORRECT:
+1. Seen from BEHIND, we see his back.
+2. The RIGHT foot, on the right side of the picture, stands upright with the toes bent on the mat.
+3. The LEFT foot, on the left side of the picture, lies flat and he sits on it.
+
+NEVER SHOW: both feet the same; the front view; sitting cross-legged; sitting on a chair.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Seen from BEHIND, we see his back.
+2. The RIGHT foot, on the right side of the picture, stands upright with the toes bent on the mat.
+3. The LEFT foot, on the left side of the picture, lies flat and he sits on it.
+Never show: both feet the same; the front view; sitting cross-legged; sitting on a chair.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B31 — Sitting: the wrong hand position   (replaces: pr_sit_wrong)
+==================================================
+ATTACH: B31.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Side view of a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sitting on a prayer mat between the sajdahs. His fingers wrongly hang down over his knees. A small red cross sign in the top corner shows that this is the WRONG way. A thin red circle marks the fingers.
+
+MUST BE CORRECT:
+1. Side view, he faces the RIGHT of the picture.
+2. He sits on his folded legs.
+3. The fingers hang DOWN over the front of the knees.
+4. A red circle around the fingers and a small red cross.
+
+NEVER SHOW: a green tick; hands resting on the thighs; hands in the air.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Side view, he faces the RIGHT of the picture.
+2. He sits on his folded legs.
+3. The fingers hang DOWN over the front of the knees.
+4. A red circle around the fingers and a small red cross.
+Never show: a green tick; hands resting on the thighs; hands in the air.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B32 — Sitting: the correct hand position   (replaces: pr_sit_gaze)
+==================================================
+ATTACH: B32.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Side view of a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sitting on a prayer mat between the sajdahs, back straight, hands flat on his thighs with the fingertips ending where the knees start, eyes looking down at his lap.
+
+MUST BE CORRECT:
+1. Side view, he faces the RIGHT of the picture.
+2. He sits on his folded legs with a straight back.
+3. The hands lie flat on the thighs and the fingertips END where the knees start.
+4. His eyes look down at his lap.
+
+NEVER SHOW: fingers hanging over the knees; hands in the air; a red cross; a raised finger.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Side view, he faces the RIGHT of the picture.
+2. He sits on his folded legs with a straight back.
+3. The hands lie flat on the thighs and the fingertips END where the knees start.
+4. His eyes look down at his lap.
+Never show: fingers hanging over the knees; hands in the air; a red cross; a raised finger.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B33 — Pointing in tashahhud   (replaces: pr_finger)
+==================================================
+ATTACH: B33.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the position, the hands, the finger positions and the direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Close view of a child's hand with a white kurta sleeve resting on the thigh: the index finger points forward, the middle finger and thumb join in a ring, and the last two fingers are closed.
+
+MUST BE CORRECT:
+1. It is a RIGHT hand.
+2. ONLY the index finger points.
+3. The tips of the middle finger and thumb join in a round ring.
+4. The ring finger and little finger are closed into the palm.
+
+NEVER SHOW: two fingers pointing; a thumbs-up; an open hand; an OK sign with three open fingers.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. It is a RIGHT hand.
+2. ONLY the index finger points.
+3. The tips of the middle finger and thumb join in a round ring.
+4. The ring finger and little finger are closed into the palm.
+Never show: two fingers pointing; a thumbs-up; an open hand; an OK sign with three open fingers.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B34 — Women: takbir   (replaces: w_takbir)
+==================================================
+ATTACH: B34.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: A Pakistani Muslim woman in a full light blue prayer dress and head covering, only her face and hands visible, faces the camera. Both hands are raised only to the level of her chest, palms forward, fingers together.
+
+MUST BE CORRECT:
+1. The hands are raised only to the level of the chest and shoulders.
+2. The palms face the camera with the fingers together, pointing up.
+3. All her hair, neck and arms are covered.
+
+NEVER SHOW: hands at the ears or above; any hair showing; short sleeves; tight clothes.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. The hands are raised only to the level of the chest and shoulders.
+2. The palms face the camera with the fingers together, pointing up.
+3. All her hair, neck and arms are covered.
+Never show: hands at the ears or above; any hair showing; short sleeves; tight clothes.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B35 — Women: sajdah   (replaces: w_sajda)
+==================================================
+ATTACH: B35.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Side view of a Pakistani Muslim woman in a loose light blue prayer dress that covers her completely, in sajdah on a prayer mat: her body is low and drawn together, stomach against the thighs, arms close to the sides, forearms on the mat.
+
+MUST BE CORRECT:
+1. Side view, the head is on the RIGHT of the picture.
+2. The body is LOW and drawn together, the stomach touches the thighs.
+3. The forearms lie ON the mat, close to the body.
+4. Loose clothes cover her completely.
+
+NEVER SHOW: raised elbows; the hips high in the air; tight clothes; any hair showing.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Side view, the head is on the RIGHT of the picture.
+2. The body is LOW and drawn together, the stomach touches the thighs.
+3. The forearms lie ON the mat, close to the body.
+4. Loose clothes cover her completely.
+Never show: raised elbows; the hips high in the air; tight clothes; any hair showing.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B36 — Women: sitting   (replaces: w_sajda_feet)
+==================================================
+ATTACH: B36.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Seen from BEHIND: a Pakistani Muslim woman in a loose light blue prayer dress and full head covering sits on a prayer mat on her left hip. Both feet come out on the RIGHT SIDE OF THE PICTURE.
+
+MUST BE CORRECT:
+1. Seen from BEHIND.
+2. She sits with her hips on the mat.
+3. BOTH feet come out on the RIGHT side of the picture.
+4. A loose dress and full head covering.
+
+NEVER SHOW: one foot upright; feet on the left side; sitting on her feet; any hair showing.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Seen from BEHIND.
+2. She sits with her hips on the mat.
+3. BOTH feet come out on the RIGHT side of the picture.
+4. A loose dress and full head covering.
+Never show: one foot upright; feet on the left side; sitting on her feet; any hair showing.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B37 — Chair prayer, ruku: the wrong way   (replaces: chair_wrong)
+==================================================
+ATTACH: B37.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Side view of an old bearded Pakistani man in a white kurta and cap praying on a simple chair, bent slightly forward, with his hands wrongly held in the air above his knees. A small red cross sign in the top corner shows that this is the WRONG way.
+
+MUST BE CORRECT:
+1. Side view, he faces the RIGHT of the picture.
+2. He sits on the chair and bends a little forward.
+3. The hands float in the AIR above the knees and touch nothing.
+4. A red circle around the hands and a small red cross.
+
+NEVER SHOW: hands on the knees; a green tick; standing up.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Side view, he faces the RIGHT of the picture.
+2. He sits on the chair and bends a little forward.
+3. The hands float in the AIR above the knees and touch nothing.
+4. A red circle around the hands and a small red cross.
+Never show: hands on the knees; a green tick; standing up.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B38 — Chair prayer: ruku   (replaces: chair_ruku)
+==================================================
+ATTACH: B38.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Side view of an old bearded Pakistani man in a white kurta and cap praying on a simple chair, bent a LITTLE forward, both hands resting on his thighs and holding the knees, feet flat on the floor. A small green tick sign in the corner.
+
+MUST BE CORRECT:
+1. Side view, he faces the RIGHT of the picture.
+2. He sits on the chair and bends only a LITTLE forward.
+3. Both hands REST on the thighs near the knees.
+4. Both feet are flat on the floor.
+5. A small green tick.
+
+NEVER SHOW: hands in the air; bending very low; a red cross; a table in front of him.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Side view, he faces the RIGHT of the picture.
+2. He sits on the chair and bends only a LITTLE forward.
+3. Both hands REST on the thighs near the knees.
+4. Both feet are flat on the floor.
+5. A small green tick.
+Never show: hands in the air; bending very low; a red cross; a table in front of him.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B39 — Chair prayer: sajdah   (replaces: chair_sajda)
+==================================================
+ATTACH: B39.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Side view of an old bearded Pakistani man in a white kurta and cap praying on a simple chair, bent FAR forward, both hands resting on his thighs, fingers together, feet flat on the floor. A small green tick sign in the corner.
+
+MUST BE CORRECT:
+1. Side view, he faces the RIGHT of the picture.
+2. He sits on the chair and bends FAR forward, much lower than in ruku.
+3. Both hands REST on the thighs.
+4. Both feet are flat on the floor.
+5. A small green tick.
+
+NEVER SHOW: hands in the air; the head on a table or cushion; only a small bend; a red cross.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Side view, he faces the RIGHT of the picture.
+2. He sits on the chair and bends FAR forward, much lower than in ruku.
+3. Both hands REST on the thighs.
+4. Both feet are flat on the floor.
+5. A small green tick.
+Never show: hands in the air; the head on a table or cushion; only a small bend; a red cross.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B40 — Chair prayer, sajdah: the wrong way   (replaces: chair_sajda_wrong)
+==================================================
+ATTACH: B40.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Side view of an old bearded Pakistani man in a white kurta and cap praying on a simple chair, bent far forward, with his hands wrongly stretched out in the air in front of him. A small red cross sign in the top corner shows that this is the WRONG way.
+
+MUST BE CORRECT:
+1. Side view, he faces the RIGHT of the picture.
+2. He sits on the chair and bends FAR forward.
+3. The hands are stretched out in the AIR in front of the knees.
+4. A red circle around the hands and a small red cross.
+
+NEVER SHOW: hands on the thighs; hands on the floor; a green tick.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. Side view, he faces the RIGHT of the picture.
+2. He sits on the chair and bends FAR forward.
+3. The hands are stretched out in the AIR in front of the knees.
+4. A red circle around the hands and a small red cross.
+Never show: hands on the thighs; hands on the floor; a green tick.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B41 — Sitting to eat 1: on both knees   (replaces: eat_sit_dozanu)
+==================================================
+ATTACH: B41.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap faces the camera and sits on both folded legs, knees on the ground, with a plate of food in front of him.
+
+MUST BE CORRECT:
+1. He faces the camera.
+2. He sits on both folded legs, with BOTH knees on the ground.
+3. The plate is on the floor in front of him.
+
+NEVER SHOW: sitting cross-legged; a raised knee; a table or chair.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. He faces the camera.
+2. He sits on both folded legs, with BOTH knees on the ground.
+3. The plate is on the floor in front of him.
+Never show: sitting cross-legged; a raised knee; a table or chair.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B42 — Sitting to eat 2: both knees raised   (replaces: eat_sit_knees)
+==================================================
+ATTACH: B42.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap faces the camera and sits with his hips on the ground, both knees raised in front of his chest and both feet flat on the floor, with a plate of food in front of him.
+
+MUST BE CORRECT:
+1. He faces the camera.
+2. His hips are on the ground.
+3. BOTH knees are raised in front of his chest.
+4. Both feet are flat on the floor.
+
+NEVER SHOW: knees on the ground; only one knee raised; a table or chair.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. He faces the camera.
+2. His hips are on the ground.
+3. BOTH knees are raised in front of his chest.
+4. Both feet are flat on the floor.
+Never show: knees on the ground; only one knee raised; a table or chair.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B43 — Sitting to eat 3: right knee raised   (replaces: eat_sit_oneknee)
+==================================================
+ATTACH: B43.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the body position, the hands, the feet and the facing direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style, not the clothes and not the person. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap faces the camera with a plate of food in front of him. The knee on the LEFT SIDE OF THE PICTURE (his right knee) is raised with the foot flat on the floor. The other leg is folded flat on the ground.
+
+MUST BE CORRECT:
+1. He faces the camera.
+2. The knee on the LEFT side of the picture (his right knee) is RAISED with the foot flat on the floor.
+3. The leg on the RIGHT side of the picture is folded flat on the ground.
+
+NEVER SHOW: both knees raised; the raised knee on the right side; a table or chair.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. He faces the camera.
+2. The knee on the LEFT side of the picture (his right knee) is RAISED with the foot flat on the floor.
+3. The leg on the RIGHT side of the picture is folded flat on the ground.
+Never show: both knees raised; the raised knee on the right side; a table or chair.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B44 — Eating with three fingers   (replaces: eat_fingers)
+==================================================
+ATTACH: B44.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the position, the hands, the finger positions and the direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Close view of a child's hand with a white kurta sleeve: the thumb, index finger and middle finger are open, the ring finger and little finger are folded down into the palm. Above a small plate of rice.
+
+MUST BE CORRECT:
+1. It is a RIGHT hand with the palm to the camera.
+2. The thumb, index finger and middle finger are OPEN.
+3. The ring finger and little finger are folded down into the palm.
+
+NEVER SHOW: four or five open fingers; a closed thumb; a fork or spoon.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. It is a RIGHT hand with the palm to the camera.
+2. The thumb, index finger and middle finger are OPEN.
+3. The ring finger and little finger are folded down into the palm.
+Never show: four or five open fingers; a closed thumb; a fork or spoon.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B45 — Taking out the date stone   (replaces: eat_datepit)
+==================================================
+ATTACH: B45.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: Copy the position, the hands, the finger positions and the direction exactly from the attached drawing. Do not mirror it. Copy only the position, not the drawing style. If the drawing and my MUST list differ, follow the MUST list.
+
+SCENE: Close view of a child's hand with a white kurta sleeve, palm facing down, with one date stone lying on top of the index and middle fingers. A plate of dates behind it.
+
+MUST BE CORRECT:
+1. It is a LEFT hand with the palm facing DOWN.
+2. ONE date stone lies on top of the index and middle fingers.
+3. We see the back of the hand.
+
+NEVER SHOW: the stone in the palm; the stone held between the fingertips; a whole date instead of a stone.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Look at the attached drawing again and correct ONLY the position. It must be exactly like this:
+1. It is a LEFT hand with the palm facing DOWN.
+2. ONE date stone lies on top of the index and middle fingers.
+3. We see the back of the hand.
+Never show: the stone in the palm; the stone held between the fingertips; a whole date instead of a stone.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B46 — Asking permission at the door   (replaces: home_knock)
+==================================================
+ATTACH: B46.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: The attached picture only shows the idea. Do not copy its layout, its writing or its people. Make the new scene described below.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap stands politely a little to the side of a closed wooden house door and knocks softly with one hand, waiting for permission.
+
+MUST BE CORRECT:
+1. The door is fully CLOSED.
+2. He knocks softly with one hand.
+3. He stands a little to the side of the door, not in front of it.
+
+NEVER SHOW: an open door; looking through a window or keyhole; angry knocking.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Correct ONLY the mistake. It must be exactly like this:
+1. The door is fully CLOSED.
+2. He knocks softly with one hand.
+3. He stands a little to the side of the door, not in front of it.
+Never show: an open door; looking through a window or keyhole; angry knocking.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B47 — Covering the face when sneezing   (replaces: sneeze_cover)
+==================================================
+ATTACH: B47.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: The attached picture only shows the idea. Do not copy its layout, its writing or its people. Make the new scene described below.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sneezes with his eyes closed and covers his nose and mouth with a clean white cloth.
+
+MUST BE CORRECT:
+1. The white cloth covers BOTH the nose and the mouth.
+2. The eyes are closed.
+3. The head is bent a little down.
+
+NEVER SHOW: an uncovered nose; spray in the air; a medical mask.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Correct ONLY the mistake. It must be exactly like this:
+1. The white cloth covers BOTH the nose and the mouth.
+2. The eyes are closed.
+3. The head is bent a little down.
+Never show: an uncovered nose; spray in the air; a medical mask.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
+
+
+==================================================
+B48 — Do not sit half in sun, half in shade   (replaces: bench)
+==================================================
+ATTACH: B48.png
+
+--- PROMPT ---
+Create one picture for an Islamic children's learning app. This picture TEACHES children the correct way, so a wrong hand, finger, foot or side makes it unusable. A correct position is more important than beauty.
+
+GUIDE: The attached picture only shows the idea. Do not copy its layout, its writing or its people. Make the new scene described below.
+
+SCENE: A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sits in the middle of a wooden park bench. A tree shadow covers exactly half of the bench and half of the boy, the other half is in bright sun. A small red cross sign in the top corner shows that this is the WRONG way.
+
+MUST BE CORRECT:
+1. He sits on the bench exactly where the shade ends.
+2. HALF of his body is in bright sun and HALF is in shade.
+3. The line between sun and shade is very clear.
+4. A small red cross in the top corner.
+
+NEVER SHOW: all in sun; all in shade; a green tick.
+
+STYLE: 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Natural hands with exactly five fingers. No text, no letters, no numbers, no Arabic or Urdu writing, no logos. Wide picture, aspect ratio 16:9.
+
+BEFORE YOU FINISH: check your picture against every line of the MUST list. If even one line is wrong, correct it before you show me the picture.
+
+--- FIX (only if the picture is wrong) ---
+This picture is wrong. Correct ONLY the mistake. It must be exactly like this:
+1. He sits on the bench exactly where the shade ends.
+2. HALF of his body is in bright sun and HALF is in shade.
+3. The line between sun and shade is very clear.
+4. A small red cross in the top corner.
+Never show: all in sun; all in shade; a green tick.
+Keep the same character, clothes, style and 16:9 size. Do not mirror the picture.
