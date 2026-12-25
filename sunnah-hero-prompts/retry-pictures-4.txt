@@ -1,0 +1,44 @@
+SUNNAH HERO — 4 PICTURES TO MAKE AGAIN
+
+HOW TO USE WITH GEMINI
+1. Start a NEW chat in Gemini and paste one prompt at a time.
+2. Check it against the CHECK line before you download.
+3. If the hand is wrong, reply to Gemini:  Use only the arm on the left side of the picture. Keep everything else the same.
+   Do not flip (mirror) the picture yourself.
+4. Name the files P15, P16, P17 and P27, then send them here (zip or one by one).
+
+========================================
+P15 — Serving food starting from the right
+========================================
+PROBLEM LAST TIME: The person was on the boy's left, and he used his left hand.
+CHECK: the plate is in the hand on the left side of the picture, and the grandfather is on the left side.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A family sits on the floor around a dastarkhwan. In the CENTRE, a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sits facing the camera. On the LEFT SIDE OF THE PICTURE, right beside him, sits a kind grandfather with a white beard. The boy turns towards the LEFT SIDE OF THE PICTURE and gives the grandfather a plate of food, using only the arm that is on the LEFT SIDE OF THE PICTURE (this is the boy's own right hand). His other hand rests on his knee. His father and his little sister sit on the RIGHT SIDE OF THE PICTURE, waiting and smiling. One small glowing green arrow points from the boy towards the grandfather, to the LEFT. Polite, happy mood. Aspect ratio 16:9.
+
+========================================
+P16 — Different kinds of food: take from anywhere
+========================================
+PROBLEM LAST TIME: He was taking food with his left hand.
+CHECK: food is in the hand on the left side of the picture.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sits on the floor facing the camera, behind a dastarkhwan with several different dishes: rice, curry, salad, bread and fruit. He takes a piece of food from a dish using only the arm that is on the LEFT SIDE OF THE PICTURE (this is his own right hand). His other hand, on the RIGHT SIDE OF THE PICTURE, rests on his knee and touches no food. Bright, cheerful mood. Aspect ratio 16:9.
+
+========================================
+P17 — Licking the fingers and cleaning the plate
+========================================
+PROBLEM LAST TIME: He looked like he was waving hello.
+CHECK: finger at the lips, hand on the left side of the picture, clean plate, no waving.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sits on the floor facing the camera at a dastarkhwan after finishing his meal. He licks the tip of his index finger clean, with the finger touching his lips, using only the hand that is on the LEFT SIDE OF THE PICTURE (this is his own right hand). He is NOT waving and the palm is not open. In front of him is a plate wiped completely clean, with only a tiny trace of curry at its edge. His other hand rests on his knee. Neat, happy mood. Aspect ratio 16:9.
+
+========================================
+P27 — Leave soon after the meal at an invitation
+========================================
+PROBLEM LAST TIME: The woman at the door had her hair uncovered.
+CHECK: only four people, and the mother's hair is covered.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. Evening at the front door of a house. A guest family of three, a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap, his bearded father and his mother in a modest dupatta fully covering her hair, stand outside and say goodbye after a meal. The host, a smiling bearded man in a shalwar kameez, stands ALONE in the doorway and waves with one hand. Behind him, through the open door, a dastarkhwan with finished plates can be seen. There are only four people in the picture. Polite, warm mood. Aspect ratio 16:9.
