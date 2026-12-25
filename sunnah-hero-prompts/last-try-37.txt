@@ -1,0 +1,310 @@
+SUNNAH HERO — LAST TRY: 37 PICTURES FOR 40 CARDS
+
+RULE: a correct picture goes in the app. If it is not correct after 2 or 3 tries, skip it. That card stays as text.
+
+HOW TO USE WITH GEMINI
+1. Start a NEW chat and paste ONE prompt at a time.
+2. Compare the picture with its CHECK line.
+3. If a hand is wrong, reply:  Use only the arm on the left side of the picture. Keep everything else the same.
+   Never flip (mirror) a picture yourself.
+4. For every picture check: 5 fingers on each hand, no writing, women's and older girls' hair covered.
+   No picture may show the Prophet ﷺ, a Companion or an angel.
+5. Name the files Q01, Q02 ... Q37 and send one zip. Missing numbers are fine.
+
+Prompts marked HARD are the ones AI often gets wrong. Check them twice.
+
+========================================
+Q01 — Wudu with a small amount of water   (card: wudu:0)
+========================================
+CHECK: a small jug, no running tap.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sits on a low stool in a courtyard and makes wudu from one small clay jug of water with a small basin below. Only a thin little stream of water, nothing wasted, no tap in the picture. Calm, careful mood. Aspect ratio 16:9.
+
+========================================
+Q02 — Begin wudu from the right side   *HARD*   (card: wudu:3)
+========================================
+CHECK: the wet arm is on the left side of the picture.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap faces the camera at a wudu tap with his sleeves rolled up. The arm on the LEFT SIDE OF THE PICTURE (his own right arm) is stretched forward under the running water, and his other hand gently rubs it. The other arm is still dry. One small glowing green arrow points to the wet arm. Fresh mood. Aspect ratio 16:9.
+
+========================================
+Q03 — Miswak with wudu   (card: wudu:5)
+========================================
+CHECK: miswak in the hand on the left side of the picture.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap faces the camera beside a wudu tap and brushes his teeth with a natural wooden miswak stick, holding it with the arm on the LEFT SIDE OF THE PICTURE (his own right arm). A small jug of water stands next to him. The miswak is a plain wooden twig, not a toothbrush. Fresh mood. Aspect ratio 16:9.
+
+========================================
+Q04 — Rinsing the mouth well   (card: wudu:7)
+========================================
+CHECK: water at the mouth, hand on the left side of the picture.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap faces the camera at a wudu tap, cheeks puffed out as he rinses his mouth with water. He brings the water up with the cupped hand of the arm on the LEFT SIDE OF THE PICTURE (his own right arm). His other hand hangs down. Fresh, clean mood. Aspect ratio 16:9.
+
+========================================
+Q05 — Tayammum with clean earth   (card: tayammum:1)
+========================================
+CHECK: clean earth only, both palms just above it.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap kneels in a dry sandy place with an empty water jug lying beside him. Both his open palms are just above a patch of clean, soft, light brown earth. Quiet, sincere mood. Aspect ratio 16:9.
+
+========================================
+Q06 — Keep the beard, trim the moustache   (card: hair:5)
+========================================
+CHECK: full beard, short neat moustache.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A kind Pakistani father with a full neat beard stands at a mirror and carefully trims his short moustache with small scissors. a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap watches him with love. Clean, warm mood. Aspect ratio 16:9.
+
+========================================
+Q07 — The first row in the masjid   (card: masjid:1 and salah_more:10)
+========================================
+CHECK: they sit, nobody is praying.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. Inside a beautiful simple masjid seen from the side. a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap and his bearded father have come early and sit happily on the carpet in the very first row, close to the front wall with a plain empty mihrab. The rows behind them are still empty. Peaceful, happy mood. Aspect ratio 16:9.
+
+========================================
+Q08 — The Fajr adhan   (card: adhan:1)
+========================================
+CHECK: dawn sky, no writing.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. Very early dawn with a dark blue and orange sky and a few stars. A masjid with a glowing minaret stands in the distance. Through an open bedroom window we see a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sitting up in bed, awake and smiling as he listens. Soft golden sound waves come from the minaret. Peaceful mood. Aspect ratio 16:9.
+
+========================================
+Q09 — Durood and dua after the adhan   (card: adhan:4 and adhan:5)
+========================================
+CHECK: both palms open and raised, masjid outside the window.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sits on a carpet at home beside a window, both hands raised in front of his chest with open palms in dua, eyes gently closed. Outside the window a masjid minaret glows at sunset with fading golden sound waves. Peaceful mood. Aspect ratio 16:9.
+
+========================================
+Q10 — Dua between the adhan and the iqamah   (card: adhan:10)
+========================================
+CHECK: sitting in dua, people sitting, nobody praying.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. Inside a masjid, a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sits on the carpet and makes dua with both open palms raised in front of his chest. Behind him a few men sit quietly and wait for the prayer. Nobody is standing or bowing. Calm mood. Aspect ratio 16:9.
+
+========================================
+Q11 — Facing the qiblah   *HARD*   (card: salah:12)
+========================================
+CHECK: boy seen from behind, Kaaba only in the bubble, no writing on it.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap seen from BEHIND, standing on a prayer mat with his arms relaxed at his sides. In front of him, high up, a soft glowing cloud shows a simple Kaaba, a plain black cube with a gold band and no writing. A soft beam of light goes from the mat to the cloud. Peaceful mood. Aspect ratio 16:9.
+
+========================================
+Q12 — Shoulder to shoulder in the row   *HARD*   (card: salah:16)
+========================================
+CHECK: seen from behind, no gaps, feet in one line.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. Seen from BEHIND: one straight row of three men and a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap standing in a masjid, shoulders touching, no gaps, feet side by side on one straight line on the carpet. All stand still and upright. Calm, united mood. Aspect ratio 16:9.
+
+========================================
+Q13 — Trousers above the ankles   (card: salah:17)
+========================================
+CHECK: both ankles are clearly visible.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. Close view of the lower legs and bare feet of a man and a child standing side by side on a prayer mat in white shalwar. The hems end clearly ABOVE the ankles, so all four ankles can be seen. No faces. Clean, simple mood. Aspect ratio 16:9.
+
+========================================
+Q14 — Sleeves down for prayer   (card: salah:19)
+========================================
+CHECK: one sleeve down, the other being pulled down.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap stands beside a prayer mat and pulls down one sleeve of his kurta to his wrist. The other sleeve is already down. He looks neat and ready. Calm mood. Aspect ratio 16:9.
+
+========================================
+Q15 — Elbows off the ground in sajdah   *HARD*   (card: salah:44)
+========================================
+CHECK: forehead, nose and palms on the mat, elbows up.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. Side view of a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap in sajdah on a prayer mat: forehead and nose on the mat, both palms flat on the mat beside his head, both knees and the toes of both feet on the mat, hips raised. His ELBOWS are clearly lifted off the ground with an empty space under the forearms. Correct, calm position. Aspect ratio 16:9.
+
+========================================
+Q16 — Two people praying: stand on the right   *HARD*   (card: salah_more:3)
+========================================
+CHECK: seen from behind, the boy is on the right side of the picture.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. Seen from BEHIND: a man on the LEFT SIDE OF THE PICTURE and a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap on the RIGHT SIDE OF THE PICTURE stand side by side on two prayer mats in a quiet room, both facing away from us towards a plain wall. Only two people. Calm mood. Aspect ratio 16:9.
+
+========================================
+Q17 — Do not look here and there in prayer   *HARD*   (card: salah_more:5)
+========================================
+CHECK: eyes look down, hands folded with the right hand on top.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap stands on a prayer mat, seen from the side, with hands folded in front and head slightly lowered. His eyes look down at the mat. A colourful bird sits at the window and a toy lies far behind him, but he pays no attention to them. Focused mood. Aspect ratio 16:9.
+
+========================================
+Q18 — The reward of praying together   (card: salah_more:16)
+========================================
+CHECK: everyone stands in straight rows, seen from behind.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. Seen from BEHIND: a masjid with two straight full rows of men and boys standing together, a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap at the end of the last row. Warm golden light shines down on everyone. Beautiful, united mood. Aspect ratio 16:9.
+
+========================================
+Q19 — Walking to the prayer   (card: salah_more:18)
+========================================
+CHECK: walking, masjid ahead.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap walks happily along a small street towards a masjid. Behind him, every footprint he leaves on the path glows softly golden. Early evening light. Joyful, peaceful mood. Aspect ratio 16:9.
+
+========================================
+Q20 — Staying seated after Fajr until sunrise   (card: salah_more:19)
+========================================
+CHECK: an ordinary boy, sunrise in the window.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sits cross-legged on his prayer mat in a quiet masjid after Fajr, hands resting on his knees, softly doing dhikr. The rising sun shines golden through the window. Very peaceful mood. Aspect ratio 16:9.
+
+========================================
+Q21 — Rewards for coming early on Friday   *HARD*   (card: jumma:4)
+========================================
+CHECK: camel, cow, ram, hen and egg, in this order, no slaughter.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A wide friendly picture of a path that leads to a masjid. Along the path from left to right stand five things in this exact order, each on its own small round grassy spot: a camel, a cow, a ram with horns, a hen, and one egg in a nest. All animals are happy. a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap walks on the path. Bright morning mood. Aspect ratio 16:9.
+
+========================================
+Q22 — The special hour on Friday   (card: jumma:8)
+========================================
+CHECK: dua with open palms, late afternoon light.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. Late Friday afternoon, golden light through the windows of a masjid. a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sits on the carpet near a pillar with both open palms raised in front of his chest in dua, eyes closed, hopeful smile. Soft sparkles of light around him. Peaceful mood. Aspect ratio 16:9.
+
+========================================
+Q23 — Listen to the khutbah in silence   (card: jumma:14)
+========================================
+CHECK: boys sit quietly, nobody talks.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. Inside a masjid, a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap and two other boys sit in a row on the carpet and listen in complete silence, mouths closed, hands on their laps, all looking to the front. The imam, a bearded man in a white turban, stands far away in the background on simple wooden steps. Calm, attentive mood. Aspect ratio 16:9.
+
+========================================
+Q24 — Feeling sleepy? Change your place   (card: jumma:16)
+========================================
+CHECK: he is getting up, not sleeping.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. Inside a masjid during a talk, a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap with sleepy eyes quietly gets up from his place on the carpet to move to an empty spot near the wall. A few seated men look to the front. A small curved glowing arrow goes from his old place to the new one. Gentle, a little funny mood. Aspect ratio 16:9.
+
+========================================
+Q25 — Hungry and food is served? Eat first, then pray calmly   (card: eat:21)
+========================================
+CHECK: food in front, prayer mat waiting.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. Evening at home. a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sits at a dastarkhwan and eats calmly with the arm on the LEFT SIDE OF THE PICTURE (his own right arm). In the background a prayer mat lies ready on the floor, and a masjid can be seen through the window. Calm mood. Aspect ratio 16:9.
+
+========================================
+Q26 — Eating meat off the bone   (card: eat:23 and eat:24)
+========================================
+CHECK: meat held in the hand on the left side of the picture.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sits on the floor facing the camera at a dastarkhwan and happily bites a piece of cooked meat off a bone, holding it with the arm on the LEFT SIDE OF THE PICTURE (his own right arm). His other hand rests on his knee. A plate with roti in front of him. Tasty, cheerful mood. Aspect ratio 16:9.
+
+========================================
+Q27 — Share the food with the one who brings it   (card: eat:29)
+========================================
+CHECK: the helper is an adult, happy, given a full plate.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. At a family dastarkhwan, a smiling adult male house helper in clean clothes has just brought the food. a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap and his father kindly invite him to sit with them, and the father offers him a full plate of food. Everyone smiles. Kind, respectful mood. Aspect ratio 16:9.
+
+========================================
+Q28 — Two invitations: go to the nearer neighbour   (card: eat:34)
+========================================
+CHECK: one house very near, one far away.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A small street. a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap and his father walk to the open door of the house right next door, where a smiling neighbour man welcomes them. Another house stands far away at the end of the street, small in the distance, with a man waving. Friendly mood. Aspect ratio 16:9.
+
+========================================
+Q29 — Avoid burping in front of others   (card: eat:36)
+========================================
+CHECK: hand over a closed mouth, polite.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A family sits at a dastarkhwan after the meal. a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap politely covers his closed mouth with one hand and turns his face a little away from the others, slightly shy. The others smile kindly. Gentle, a little funny mood. Aspect ratio 16:9.
+
+========================================
+Q30 — Ask the one on your right first   *HARD*   (card: water:11)
+========================================
+CHECK: the girl is on the left side of the picture, the grandfather on the right side.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sits in the CENTRE facing the camera and holds one glass of water with the arm on the LEFT SIDE OF THE PICTURE (his own right arm). On the LEFT SIDE OF THE PICTURE sits his little sister. On the RIGHT SIDE OF THE PICTURE sits his grandfather with a white beard. The boy looks at his little sister and politely asks her permission, and she nods and points to grandfather. Polite, sweet mood. Aspect ratio 16:9.
+
+========================================
+Q31 — Many sneezes may be a cold   (card: sneeze:5)
+========================================
+CHECK: tissue at the nose, blanket.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sits on a sofa wrapped in a blanket with a slightly red nose and holds a tissue to his nose. His mother in a modest dupatta covering her hair brings him a warm drink. Caring, cosy mood. Aspect ratio 16:9.
+
+========================================
+Q32 — Spending on your own family first   (card: homelife:2)
+========================================
+CHECK: shopping bags, happy family.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A bearded Pakistani father comes home with bags of fruit, vegetables and milk. a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap, his little sister and his mother in a modest dupatta covering her hair welcome him happily at the door. Loving mood. Aspect ratio 16:9.
+
+========================================
+Q33 — Taking care of the money at home   (card: homelife:4)
+========================================
+CHECK: hair covered, coins put away neatly.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A mother in a modest dupatta covering her hair sits at a table and carefully puts coins into a small wooden money box, a shopping basket next to her. a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap watches and learns. The coins are plain with no writing. Careful, calm mood. Aspect ratio 16:9.
+
+========================================
+Q34 — Istikharah before an important decision   (card: kindness:0)
+========================================
+CHECK: one adult man, dua with open palms.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. At night, a young bearded Pakistani man sits on a prayer mat in a quiet room lit by a small lamp and makes dua with both open palms raised in front of his chest. Above him a soft cloud shows two different paths, and one of them glows gently. Hopeful, peaceful mood. Aspect ratio 16:9.
+
+========================================
+Q35 — A simple, easy nikah   (card: kindness:6)
+========================================
+CHECK: only men, simple, no bride shown.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. A simple nikah gathering in a small masjid courtyard. A smiling groom in plain white clothes sits on a carpet with an elderly bearded man and four male relatives. In the middle is only a plate of dates and a few glasses of water. No stage, no expensive decorations. a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap smiles nearby. Simple, happy mood. Aspect ratio 16:9.
+
+========================================
+Q36 — Make things easy for people   (card: akhlaq:3)
+========================================
+CHECK: kind imam with an old man and a child, nobody praying.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. In a masjid, a kind bearded imam in a white turban smiles and gives a chair to an old man with a walking stick, while a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap and a small child stand beside them happily. Nobody is praying. Gentle, welcoming mood. Aspect ratio 16:9.
+
+========================================
+Q37 — Good character   (card: akhlaq:15)
+========================================
+CHECK: helping, both smile.
+
+PROMPT (copy from here):
+3D Pixar-style children's illustration, soft warm lighting, rounded friendly characters, clean simple background, no text, no letters, no numbers, no Arabic writing, no logos. On a sunny street, a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap carries a heavy shopping bag for an old man with a white beard and walks beside him with a smile. A soft golden heart glows above them. Kind, warm mood. Aspect ratio 16:9.
