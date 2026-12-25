@@ -1,0 +1,233 @@
+SUNNAH HERO: 49 NEW PICTURES (D01-D49)
+
+HOW TO USE
+1. Open a NEW Gemini chat for every picture.
+2. Paste the whole prompt. For D10, D15 and D17, first attach the guide picture with the same number.
+3. Compare the result with the CHECK line. If it is wrong, try again 2 or 3 times.
+4. D10 also has an easy version (D10-EASY). Use it if the first one keeps failing.
+5. Save with the same names (D01, D02 ...) and send me one zip. Missing numbers are fine.
+Do not ask Gemini to write any words or numbers. I will add the numbers for D10, D14 and D49 myself.
+
+
+########## WASHROOM (objects only, no toilet, no people) ##########
+
+=== D01: Do not talk or answer salam in the washroom
+Conceptual 3D Pixar-style children's illustration, soft clean light, aspect ratio 16:9. A tidy hallway with ONE plain wooden door, fully closed. In front of the door, in the air, floats ONE large, empty, white speech bubble with a red diagonal line across it, showing "no talking here". A small green plant stands beside the door and a small mat lies on the floor. STRICT RULES: exactly one door, fully closed. Exactly one speech bubble, completely EMPTY inside, with one red line across it. NEVER show a toilet, the inside of the washroom, people, hands, faces, text, letters, numbers, signs on the door or logos.
+CHECK: door closed, bubble empty, one red line.
+
+=== D02: Stay covered until close to the ground
+Conceptual 3D Pixar-style children's illustration, soft clean light, aspect ratio 16:9. A clean, empty, light-tiled corner. ONE long, thick, plain blue curtain hangs from a rail and is fully closed. Its lower edge touches the floor, with no gap. Beside the curtain, ONE large soft-green arrow points straight DOWN to the floor. The picture shows privacy and staying covered all the way down. STRICT RULES: the curtain is fully closed, not see-through, and reaches the floor. No shadow or shape of a person behind it. Exactly one arrow, pointing DOWN. NEVER show a toilet, people, hands, feet, faces, clothes, text, letters, numbers or logos.
+CHECK: curtain touches the floor, nothing behind it, arrow points down.
+
+=== D03: Using water for cleaning is best
+Conceptual 3D Pixar-style children's illustration, bright clean light, aspect ratio 16:9. A clean white stone shelf. In the CENTRE, large and shining, stands ONE water jug (lota) with a spout, full of clear water, with a soft golden glow and one small green tick sign above it. To the right, clearly smaller and with no glow, are ONE dry, smooth lump of light brown clay and ONE plain white tissue roll. STRICT RULES: exactly one jug, one clay lump and one tissue roll. The jug is the biggest thing. Only the jug has the glow and the tick. Everything is clean. NEVER show a toilet, people, hands, faces, text, letters, numbers or logos.
+CHECK: only the water jug glows and has the tick.
+
+=== D04: Use the left hand
+3D Pixar-style children's illustration, bright clean light, plain light-blue background, aspect ratio 16:9. ONE adult LEFT hand is in the centre, held upright with the fingers pointing up. We see the BACK of the hand (the knuckles and nails), so the THUMB is on the RIGHT side of the picture. The white sleeve ends at the wrist. One small green tick sign floats above the hand. On a low stool beside it stands ONE clean water jug (lota) with a spout. STRICT RULES: exactly ONE hand with exactly five fingers. The back of the hand faces us and the thumb is on the RIGHT side of the picture. The hand touches nothing. NEVER show a second hand, a toilet, a face, a body, rings, text, letters, numbers or logos.
+CHECK: nails visible, thumb on the right side of the picture, five fingers.
+
+=== D05: Sit on both feet
+Conceptual 3D Pixar-style children's illustration, soft clean light, aspect ratio 16:9. A close view from a little above of a clean, light-tiled floor. TWO flat, slightly raised foot-rest tiles are side by side, with a small space of plain floor between them. On each foot-rest stands ONE clean blue rubber slipper, flat and pointing forward, so there is one pair: a left and a right. Beside them is ONE low wooden footstool. The picture shows that both feet are placed flat. STRICT RULES: exactly two foot-rests, exactly two slippers of one matching pair, and one low stool. The floor between the foot-rests is plain and closed, with NO hole. NEVER show a toilet, a hole, a drain, people, legs, feet, text, letters, numbers or logos.
+CHECK: one pair of slippers, no hole or toilet.
+
+=== D06: Dua when coming out (thanks to Allah for relief)
+Conceptual 3D Pixar-style children's illustration, fresh morning light, aspect ratio 16:9. We look from a clean, plain hallway through ONE open wooden door into a bright green garden. Warm sunlight comes in through the door. White flowers, a light breeze with a few floating petals and a few tiny golden sparkles give a feeling of relief, health and thankfulness. A clean mat lies at the door. STRICT RULES: exactly one door, wide OPEN, with the bright garden outside. NEVER show a toilet, a bathroom, people, hands, faces, animals, text, letters, calligraphy, numbers or logos.
+CHECK: open door, bright garden, no toilet.
+
+=== D07: Keep the bathing place clean (it is only for bathing)
+Conceptual 3D Pixar-style children's illustration, bright clean light, aspect ratio 16:9. ONE solid wall in the middle divides the picture into two separate places. On the LEFT is a shining clean bathing corner with a bucket of clear water, a mug, a bar of soap and a folded white towel, with a few small sparkles and one small green tick sign above. On the RIGHT is a separate small room, and we see only its plain wooden door, fully closed. The picture shows that the bathing place and the washroom are two different places. STRICT RULES: the wall is clearly between the two places. The bathing corner is spotless with only clear water. The door is fully closed. NEVER show a toilet, dirty or yellow water, people, hands, faces, text, letters, numbers or logos.
+CHECK: a wall in the middle, clean bath on the left, closed door on the right.
+
+
+########## WUDU ##########
+
+=== D08: The intention (niyyah) for wudu
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. A clean wudu place. ONE clay water jug (lota) stands beside ONE stone basin. Above the jug floats ONE simple heart shape made of soft golden light. Inside the glowing heart we see a tiny green prayer mat. The picture shows that before wudu, the heart plans to pray. STRICT RULES: exactly one jug, one basin and one heart, with only one tiny prayer mat inside the heart. The heart is a simple shape of light, not a real heart. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: one glowing heart with only a prayer mat inside.
+
+=== D09: Wiping over a wound (masah)
+3D Pixar-style children's illustration, soft clean light, plain light background, aspect ratio 16:9. A close view of an adult man's arm resting on a clean folded towel, with the white sleeve rolled up above the elbow. ONE clean, dry, white bandage is wrapped around the middle of the forearm. His other hand has slightly wet fingertips and lies gently and flat ON TOP of the bandage, wiping over it. Behind the arm is a small bowl of clear water. STRICT RULES: exactly two hands, each with five fingers, both belonging to the same person. NO water is poured on the bandage. The bandage is closed and clean. NEVER show blood, a wound, a cut, pain, a tap, a face, text, letters, numbers or logos.
+CHECK: fingers flat on the bandage, no pouring water, no blood.
+
+=== D10: Khilal of the toes (ATTACH D10-guide.png)
+Use the attached drawing as the exact guide for the pose. Redraw it as a 3D Pixar-style children's illustration with soft clean light and a plain light-blue background, aspect ratio 16:9. TWO clean, bare adult feet are side by side with the toes pointing TOWARDS us, seen from the front. The person's RIGHT foot is on the LEFT side of the picture and the person's LEFT foot is on the RIGHT side of the picture. The two big toes are next to each other in the middle, and the two little toes are on the outer sides. The person's LEFT hand comes down from above to the foot on the left side of the picture. ONLY its LITTLE FINGER is between the little toe and the toe next to it. A few clear water drops are on the toes. STRICT RULES: exactly two feet with five toes each, and exactly one hand with five fingers. Big toes in the middle, little toes outside. Only the little finger goes between the toes, at the outer edge of the foot on the left side of the picture. The trousers stay above the ankles. NEVER show a face, a second hand, extra toes, arrows, text, letters, numbers or logos.
+CHECK: big toes in the middle, five toes on each foot, little finger beside the outermost little toe.
+
+=== D10-EASY: use this only if D10 keeps failing (no guide needed)
+Conceptual 3D Pixar-style children's illustration, soft clean light, plain light-blue background, aspect ratio 16:9. TWO clean, bare adult feet side by side with the toes pointing TOWARDS us, seen from the front. The big toes are next to each other in the middle and the little toes are on the outer sides. The toes are slightly spread, and clear water drops shine in the spaces BETWEEN the toes. STRICT RULES: exactly two feet with exactly five toes each. Big toes in the middle, little toes outside. The trousers stay above the ankles. NEVER show hands, a face, extra toes, arrows, text, letters, numbers or logos.
+CHECK: five toes on each foot, big toes in the middle, water between the toes.
+
+=== D11: Dua after wudu (repentance and purity)
+Conceptual 3D Pixar-style children's illustration, soft golden morning light, aspect ratio 16:9. In front, ONE clay water jug stands on a clean stone, with fresh water drops on it. Some of the drops rise from the jug and turn into tiny golden stars. Behind it, a clean white stone path goes through a green garden to ONE open wooden garden gate with bright, warm light. The picture shows being clean and turning back to Allah. STRICT RULES: exactly one jug, one path and one open gate. NEVER show people, hands, faces, angels, wings, a throne, a palace, text, letters, calligraphy, numbers or logos.
+CHECK: one jug, one path, one open gate.
+
+=== D12: Washing once, twice or three times
+Conceptual 3D Pixar-style children's illustration, bright clean light, aspect ratio 16:9. THREE identical small stone basins stand in one straight row with clear spaces between them. Big, clear, separate water drops hang in the air above them: above the LEFT basin exactly ONE drop, above the MIDDLE basin exactly TWO drops side by side, above the RIGHT basin exactly THREE drops side by side. The right basin has a soft golden glow, because three times is Sunnah. STRICT RULES: count the drops: 1, then 2, then 3, from left to right, six in total. No other drops or splashes anywhere. Only the right basin glows. NEVER show a fourth basin, a running tap, people, hands, faces, text, letters, numbers or logos.
+CHECK: 1, 2, 3 drops from left to right. Only the right basin glows.
+
+
+########## GHUSL ##########
+
+=== D13: Three fard acts of ghusl
+Conceptual 3D Pixar-style children's illustration, bright clean light, aspect ratio 16:9. A clean, light-tiled wall with THREE equal round frames in one straight row. LEFT frame: one simple glass of clear water with a small swirl in it, for rinsing the mouth. MIDDLE frame: one adult right hand, palm up and cupped, holding a little clear water, for putting water into the nose. RIGHT frame: one large jug pouring a wide, full stream of clear water, for pouring water over the whole body. STRICT RULES: exactly three frames in this order from left to right: glass, cupped hand, pouring jug. The hand has five fingers. NEVER show a body, a face, a bathroom, a toilet, text, letters, numbers or logos.
+CHECK: glass, cupped hand, pouring jug, in this order.
+
+=== D14: Water for ghusl: about 3.8 litres
+3D Pixar-style children's illustration, bright clean light, plain white and light-blue background, aspect ratio 16:9. FOUR identical, clear, one-litre water bottles with green caps stand in one straight row, seen exactly from the front, with wide equal spaces between them. The first THREE bottles from the left are full, with the water at the same level just below the neck. The FOURTH bottle, on the right, is a little less full: the water reaches four-fifths of the bottle. Leave empty space above the bottles. STRICT RULES: exactly FOUR bottles of the same shape and size. The first three have the same water level, and only the last one is lower. The labels are completely blank or there are no labels. NEVER show plus signs, people, hands, text, letters, numbers or logos.
+CHECK: four bottles, three full, and the last one a little lower.
+
+=== D15: Pour water on the head from the right side (ATTACH D15-guide.png)
+Use the attached drawing only as a guide for the view and the side of the water. Make a 3D Pixar-style children's illustration, soft clean light, plain light-tiled background, aspect ratio 16:9. A close view of an adult man's head from directly BEHIND. We see only his short black hair, ears and neck, and the picture ends just below the neck. A clay jug at the top RIGHT of the picture pours clear water onto the RIGHT side of his head. The left side of the hair is still dry. STRICT RULES: we see the BACK of the head only, with no face at all. The water falls on the side of the head that is on the RIGHT side of the picture. The picture ends at the neck. NEVER show the face, chest, back, bare body, a second person, text, letters, numbers or logos.
+CHECK: back of the head, water on the right side, no bare body.
+
+=== D16: Three times on the head, the right shoulder, then the left shoulder
+Conceptual 3D Pixar-style children's illustration, bright clean light, aspect ratio 16:9. A clean, light-tiled bathing corner with THREE identical clay water jugs in one straight row on a low stone shelf, with wide spaces between them. In the air above EACH jug hang exactly THREE big, clear water drops side by side. A folded white towel lies at the end of the shelf. The picture shows pouring water three times, in three steps. STRICT RULES: exactly three jugs. Exactly three drops above each jug, nine drops in total. No other drops or splashes. NEVER show a person, a body, a mannequin, a statue, hands, a face, text, letters, numbers or logos.
+CHECK: three jugs, three drops above each.
+
+=== D17: Move away and wash the feet (ATTACH D17-guide.png)
+Use the attached drawing as the exact guide for the view. Redraw it as a 3D Pixar-style children's illustration with soft clean light, aspect ratio 16:9, seen from above. At the TOP of the picture is a white bathing tray with a small puddle of used water and a drain. BELOW it, on clean, light floor tiles OUTSIDE the tray, stand TWO bare adult feet side by side, with the toes pointing up towards the tray. Clear water pours over both feet from a jug at the right side. The trousers stay above the ankles. STRICT RULES: both feet are completely OUTSIDE the tray, with a clear space between the feet and the tray. Exactly two feet with five toes each. The big toes are next to each other in the middle. NEVER show a face, a body, a toilet, feet inside the tray, text, letters, numbers or logos.
+CHECK: both feet outside the tray, five toes each, clean water on the feet.
+
+=== D18: Wiping the water off with the hand after ghusl
+3D Pixar-style children's illustration, soft clean light, plain light-tiled background, aspect ratio 16:9. A close view of an adult man's two arms only. One forearm is stretched out in front with small water drops on it. The other hand, open and flat, slides along this forearm from the elbow towards the wrist and wipes the water off. The part already wiped is smooth, and a few drops fall from the wrist. A folded white towel lies unused in the background. STRICT RULES: exactly two arms and two hands, each with five fingers, both belonging to the same person. The wiping is done with the bare HAND, not with a towel. NEVER show a face, a chest, a bare body, text, letters, numbers or logos.
+CHECK: bare hand wiping the forearm, five fingers on each hand, no body.
+
+
+########## EATING, WATER, SNEEZING ##########
+
+=== D19: Food for the elder on the left, with permission
+3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. Three people sit on the floor around a dastarkhwan (a cloth with food), facing us. In the MIDDLE is a boy of about 9 in a white kurta and white cap. On the LEFT side of the picture (the boy's right) sits a young man who smiles and nods, with his open palm showing 'please give it to him first'. On the RIGHT side of the picture (the boy's left) sits an old man with a white beard. The boy gives ONE plate of food to the OLD MAN, holding it with his right hand and supporting it with his left. STRICT RULES: exactly three people. The old man is on the RIGHT side of the picture and receives the plate. The young man on the left is happy and holds no plate. Only one plate is being given. NEVER show text, letters, numbers or logos.
+CHECK: old man on the right gets the plate, young man on the left smiles.
+
+=== D20: Know the food before you eat it
+3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. A boy of about 9 in a white kurta and white cap sits on the floor at a dastarkhwan. In front of him is ONE covered clay dish. His father, sitting beside him, lifts the lid with one hand and points to the food with the other, telling him what it is. The boy looks into the dish with interest and listens. Both of the boy's hands rest on his knees. STRICT RULES: exactly two people. The boy has NOT started eating: his hands are empty and on his knees, and his mouth is closed. Exactly one dish with the lid lifted. NEVER show text, letters, numbers or logos.
+CHECK: lid lifted, father pointing, boy's hands on his knees.
+
+=== D21: Drinking the leftover wudu water standing
+3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. A clean wudu place. A boy of about 9 in a white kurta and white cap, with sleeves rolled up and wet forearms, STANDS straight, facing us. He drinks from ONE small clay cup held in his RIGHT hand, which is on the LEFT side of the picture. Beside him stands his smiling father, holding ONE clay water jug (lota). A stone basin is in front. STRICT RULES: exactly two people, both STANDING. The boy holds the cup in the hand on the LEFT side of the picture. His other hand is down and empty. Exactly one cup and one jug. NEVER show text, letters, numbers or logos.
+CHECK: boy standing, cup in the hand on the left side of the picture.
+
+=== D22: Answering the sneeze of a non-Muslim (a prayer for guidance)
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. A clean wooden table with ONE tissue box on the left. On the right, ONE lit lantern shines warm golden light along a clean path that starts behind the table and goes to a green hill with a sunrise. ONE empty white speech bubble floats above the tissue box, and inside it is only a small golden glow. The picture shows a kind answer that asks for guidance. STRICT RULES: exactly one tissue box, one lantern, one path and one speech bubble with no writing. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: tissue box, lantern, bright path, no writing in the bubble.
+
+=== D23: No answer if the sneezer does not say Alhamdulillah
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. A plain light-blue background with ONE tissue box in the middle on a table. TWO speech bubbles float above it. The LEFT bubble is grey, with a dotted outline, and is completely empty, showing that nothing was said. The RIGHT bubble is white and empty, with ONE red diagonal line across it, showing that no answer is given. STRICT RULES: exactly two bubbles, both without writing. The left one has a dotted outline and no red line. Only the right one has a red line. Exactly one tissue box. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: left bubble dotted and empty, right bubble with a red line.
+
+
+########## FRIDAY ##########
+
+=== D24: Friday ghusl
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. A shining clean bathing corner with ONE bucket of clear water, ONE mug, ONE bar of soap and ONE folded white towel on a stool. A clean white kurta and a white cap hang on the wall, ready to wear. Through a small high window we see a masjid dome and minaret in bright morning light. STRICT RULES: exactly one bucket, one mug, one soap, one towel, one kurta and one cap. Everything is spotless. NEVER show people, a body, hands, faces, a toilet, text, letters, numbers or logos.
+CHECK: bucket, towel, clean kurta, masjid in the window.
+
+=== D25: Two surahs in the Fajr prayer on Friday
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. The inside of a quiet masjid at dawn. The sky in the arched window is dark blue with a thin orange line. ONE green prayer mat lies in front of the mihrab. Beside it, on ONE raised wooden book stand (rehal), rests ONE CLOSED Quran with a plain green cover and exactly TWO golden ribbon bookmarks hanging from it, for the two surahs. STRICT RULES: the Quran is CLOSED, its cover is completely plain, and it is on the stand, never on the floor. Exactly two ribbons. The sky shows dawn, not day. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: closed plain Quran on a stand, two ribbons, dawn sky.
+
+=== D26: Two khutbahs, with sitting between them
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. The inside of a masjid with ONE wooden minbar (steps with a seat at the top) in the centre. The seat has ONE soft green cushion. On a low shelf in front, in one straight row, are: ONE rolled paper scroll on the left, ONE small green cushion in the middle and ONE rolled paper scroll on the right. The scrolls stand for the two khutbahs and the cushion for the sitting between them. STRICT RULES: exactly one minbar. On the shelf there are exactly two CLOSED scrolls with the cushion between them. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: scroll, cushion, scroll. One empty minbar.
+
+=== D27: The imam sits on the minbar until the adhan ends
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. The inside of a bright masjid. ONE wooden minbar with ONE soft green cushion on its top seat, and the cushion glows softly. Through a large arched window beside it we see ONE minaret with soft, round golden sound waves coming from its top, showing the adhan. STRICT RULES: exactly one minbar, one glowing cushion on its seat, and one minaret with sound waves outside the window. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: cushion on the minbar seat, sound waves from the minaret.
+
+=== D28: Dua for rain during the khutbah
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. The inside of a masjid with ONE empty wooden minbar on the left. On the right, a very large arched window shows grey clouds and gentle rain falling on dry, cracked ground, where fresh green plants are starting to grow. Soft light comes through the clouds. STRICT RULES: exactly one minbar, inside and dry. The rain falls only OUTSIDE the window. The rain is gentle: no lightning and no flood. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: dry minbar inside, gentle rain and green plants outside.
+
+=== D29: Reading Surah al-Kahf on Friday
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. ONE CLOSED Quran with a plain green cover rests on ONE raised wooden book stand (rehal) on a clean carpet, with a soft golden glow. Behind it, a large arched window shows a quiet green mountain with ONE cave entrance, and warm sunlight touches the cave. The cave stands for the name of the surah. STRICT RULES: the Quran is CLOSED, its cover is completely plain, and it is on the stand. Exactly one cave. The cave is empty. NEVER show people, sleeping men, a dog, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: closed plain Quran on a stand, one empty cave behind.
+
+
+########## PRAYER ON A CHAIR ##########
+
+=== D30: Prayer when a person is ill
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. A quiet, clean room in morning light. ONE simple wooden chair stands on ONE green prayer mat. ONE walking stick leans against the chair. On a small side table are ONE plain medicine bottle and ONE glass of water. The picture shows that a sick person may pray sitting. STRICT RULES: exactly one chair, one mat, one stick, one bottle with no label and one glass. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: chair on the mat, walking stick, medicine.
+
+=== D31: Standing, then sitting, then lying down
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. THREE equal frames in one straight row, each with a plain light wall. LEFT frame: ONE empty prayer mat on the floor. MIDDLE frame: ONE prayer mat with ONE wooden chair on it. RIGHT frame: ONE low, neat bed with a white pillow and a blanket, and a small prayer mat folded beside it. One soft golden arrow points from the left frame to the middle frame, and one from the middle frame to the right frame. STRICT RULES: exactly three frames in this order from left to right: mat, chair, bed. Exactly two arrows, both pointing RIGHT. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: mat, chair, bed, in this order.
+
+
+########## PRAYER OF GIRLS AND WOMEN ##########
+
+=== D32: Feet together in qiyam
+3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. A very close view of ONLY the floor and the lower edge of a woman's long, loose light-blue prayer dress, seen from the front. The dress covers the legs and ankles completely. Only the front parts of TWO feet in thick white socks can be seen under the dress, straight forward and side by side, almost touching, on ONE patterned prayer mat. STRICT RULES: exactly two feet, parallel and close together, with almost no gap. The ankles are COVERED by the dress. NEVER show bare skin, legs, ankles, a face, a body above the knees, text, letters, numbers or logos.
+CHECK: feet close together, ankles covered.
+
+=== D33: Ankles must be covered
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. ONE long, loose light-blue prayer dress hangs on a simple wooden dress stand. Its lower edge reaches all the way down and touches ONE prayer mat. Beside it is ONE folded pair of thick white socks, and ONE green tick sign floats above the socks. STRICT RULES: the dress touches the mat, with NO gap between the dress and the floor. Exactly one dress, one pair of socks and one tick. NEVER show people, a mannequin, legs, feet, hands, faces, text, letters, numbers or logos.
+CHECK: dress touches the floor, socks, green tick.
+
+=== D34: A head covering for prayer
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. A bright, clean room. ONE large, thick, plain light-blue prayer scarf (dupatta) hangs neatly on a wooden stand, with soft golden light on it. In front of it lies ONE prayer mat, and ONE green tick sign floats beside the scarf. STRICT RULES: exactly one scarf, one mat and one tick. The scarf is large and not see-through. NEVER show people, a mannequin, a head, hair, hands, faces, text, letters, numbers or logos.
+CHECK: one large scarf, one mat, one tick.
+
+
+########## MORE PRAYER MANNERS ##########
+
+=== D35: Men: fingers together in sajdah (I will put it beside our ruku picture)
+3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. A close view from above of ONLY a man's TWO hands lying flat on ONE prayer mat, as in sajdah. White sleeves end at the wrists. The palms are down and all fingers point straight to the TOP of the picture. The fingers of each hand are closed TOGETHER, with no gaps between them. STRICT RULES: exactly two hands with five fingers each. No gaps between the fingers. Both hands point straight up in the picture. The arms are not resting on the mat. NEVER show a face, a head, a third hand, rings, text, letters, numbers or logos.
+CHECK: five closed fingers on each hand, both pointing up.
+
+=== D36: Nafl on the mount, fard on the ground facing the qiblah
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. A calm desert in morning light. On the LEFT stands ONE camel with an EMPTY saddle. On the RIGHT, ONE prayer mat lies on clean sand, and in the sky far beyond the top end of the mat a small Kaaba appears inside a soft white cloud. The mat points straight to it. STRICT RULES: exactly one camel with nobody on it, one mat on the ground and one small Kaaba in a cloud. The Kaaba has no readable writing. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: empty saddle, mat pointing to the Kaaba.
+
+=== D37: The imam keeps the qiyam light, because weak people are praying
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. The inside of a masjid. ONE prayer mat is alone at the front, before the mihrab. Behind it is ONE straight row of THREE mats: beside the first a walking stick lies on the carpet, on the second stands a simple wooden chair, and on the third lies a small child's white cap. Soft, caring golden light falls on the row. STRICT RULES: exactly four mats: one in front and three behind. Exactly one walking stick, one chair and one small cap, all in the back row. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: one mat in front; stick, chair and small cap behind.
+
+=== D38: Four-rakah prayer: two with a surah, two with only al-Fatihah
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. FOUR identical green prayer mats lie side by side in one straight row, with clear spaces between them. Small round golden lights float above them. Above the first and second mats from the LEFT there are TWO lights each. Above the third and fourth mats there is ONE light each. STRICT RULES: exactly four mats. The lights from left to right are 2, 2, 1, 1, six in total. No other lights, lamps or stars. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: count the lights: 2, 2, 1, 1.
+
+=== D39: Follow the imam
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. The inside of a masjid, seen from high behind. ONE prayer mat with a soft golden glow is alone at the front. Behind it is ONE straight row of FIVE identical mats without a glow. ONE wide, soft golden arrow of light goes from the front mat BACK to the row, showing that the front leads first and the row follows. STRICT RULES: exactly six mats: one in front and five behind. Only the front mat glows. Exactly one arrow, pointing from the front mat to the row. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: one glowing mat in front, five behind, one arrow.
+
+=== D40: After the prayer: Allahu Akbar once, Astaghfirullah three times
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. ONE prayer mat in a quiet masjid. In the air above it, in one straight row, are ONE LARGE golden ball of light on the left and then THREE SMALL green balls of light on the right, all the same size as each other. STRICT RULES: exactly four balls of light: one large golden, then three small green ones. No other lights or lamps. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: one large golden light, three small green lights.
+
+=== D41: Dua for protection after prayer
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. ONE prayer mat lies on green grass under ONE clear, shining dome of golden light. Inside the dome it is calm, with small white flowers. Outside the dome there are dark storm clouds, wind and a few flying dry leaves, but nothing gets in. The picture shows asking Allah for protection. STRICT RULES: exactly one dome of light and one mat inside it. The storm stays completely outside. NEVER show people, hands, faces, monsters, fire, graves, bones, an eye, text, letters, numbers or logos.
+CHECK: calm inside the dome, storm only outside.
+
+=== D42: Dua of peace after prayer
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. A very calm lake at sunrise with soft pink and gold colours and water like a mirror. On the grass in front lies ONE prayer mat. TWO white doves fly peacefully above the lake. STRICT RULES: exactly one mat and exactly two white doves. No waves and no storm. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: calm lake, one mat, two doves.
+
+=== D43: Dua: everything belongs to Allah alone
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. A very wide view from a high hill. ONE prayer mat lies on the grass in front. Beyond it are great mountains, a river, green valleys and a huge sky, where the last stars fade as the sun rises. The mat looks very small in the great creation. STRICT RULES: exactly one mat, one sun and one river. The mat is small. NEVER show people, hands, faces, a throne, a crown, a figure in the sky, buildings, text, letters, calligraphy, numbers or logos.
+CHECK: small mat, great mountains and sky.
+
+=== D44: Do not stand alone behind the row
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. TWO equal pictures side by side with a thin white line between them, both seen from above in a masjid. In BOTH, ONE full straight row of FOUR mats lies at the top. LEFT picture: ONE single mat is alone behind the row, with a red cross sign beside it. RIGHT picture: TWO mats lie side by side, touching, behind the row, with a green tick sign beside them. STRICT RULES: left picture: 4 mats and 1 behind, red cross. Right picture: 4 mats and 2 behind, green tick. All mats point to the top. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: left 4+1 with a cross, right 4+2 with a tick.
+
+=== D45: Praying at home for a valid reason
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. A warm room at home. ONE prayer mat lies on the floor beside a neat bed. On a small table are ONE plain medicine bottle and ONE glass of water. Outside the window there is very heavy rain and wind, and ONE masjid can be seen far away. STRICT RULES: exactly one mat, one bed, one bottle with no label and one glass. The storm is only outside. The masjid is far away. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: mat at home, medicine, storm, masjid far away.
+
+=== D46: Make up missed prayers soon
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. ONE prayer mat lies ready on a wooden floor, with warm light on it. Beside it, on a low table, stands ONE large hourglass, with a little sand left at the top and most of it at the bottom. The picture shows: do not delay. STRICT RULES: exactly one mat and one hourglass. Most of the sand is at the BOTTOM. No clocks or calendars. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: one hourglass with little sand at the top, one mat.
+
+=== D47: Two rakahs on entering the masjid, before sitting
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. We look into a beautiful masjid through ONE large open wooden door. Just inside, TWO identical green prayer mats lie one behind the other on the carpet, with a soft golden glow, for the two rakahs. Further back, against the wall, are a few empty floor cushions without a glow. One pair of shoes is neat on a rack outside the door. STRICT RULES: exactly one open door and exactly two glowing mats. The cushions are further away than the mats. The shoes are OUTSIDE. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: two glowing mats first, cushions behind, shoes outside.
+
+=== D48: Short surahs in the sunnah of Fajr
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. A quiet room at home at dawn, with a dark blue and orange sky in the window. ONE prayer mat lies on the floor. Beside it, on a low table, burns ONE SHORT candle in a simple holder, showing that this prayer is short. STRICT RULES: exactly one mat and one short candle. The sky shows dawn, not day and not deep night. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: one mat, one short candle, dawn sky.
+
+=== D49: Counting tasbih on the hand
+3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. A plain light-blue background. ONE large adult RIGHT hand, seen from the PALM side, stands upright in the centre with all the fingers straight and spread wide apart. The THUMB is on the RIGHT side of the picture and the LITTLE FINGER is on the LEFT side. The lines at the finger joints are clear. The white sleeve ends at the wrist. Leave empty space around the hand. STRICT RULES: exactly ONE hand with exactly five fingers. The PALM faces us, so no nails can be seen. The thumb is on the RIGHT side of the picture. No finger is cut off or touches another. NEVER show dots, arrows, beads, rings, a second hand, a face, text, letters, numbers or logos.
+CHECK: palm side, thumb on the right, five spread fingers with clear joint lines.
