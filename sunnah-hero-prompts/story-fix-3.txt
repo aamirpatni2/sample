@@ -1,0 +1,17 @@
+SUNNAH HERO: 3 STORY PICTURES TO MAKE AGAIN (S04, S24, S35)
+
+Open a NEW Gemini chat for every picture and paste only that one paragraph (not the title and not the CHECK line).
+Save with the same names: S04.png, S24.png, S35.png.
+
+
+=== S04: A light for all mankind
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. A wide view from high above at sunrise. ONE bright golden sun rises behind far mountains, and its warm light spreads over the whole land: mountains, green valleys, a winding river, a desert and several small villages of mud-brick houses. The part near the sun is bright, and the last blue of the night is leaving at the edges of the sky. STRICT RULES: exactly one sun, without a face. The light comes ONLY from the sun. NEVER show any lamp, lantern, candle or fire. No modern things, no domes or minarets. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: one sunrise over the whole land, no lamp.
+
+=== S24: Gratitude for every blessing
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. The FLOOR of a simple mud-brick room. ONE clean, simple cloth is spread flat on the FLOOR. On the cloth are ONE wooden plate with ONE thin, round, flat barley bread, ONE small clay bowl of olive oil and ONE clay cup of water. Morning light falls from a small window. STRICT RULES: the cloth and the food are on the FLOOR. NEVER show a table, bench, chair, shelf or any furniture. The bread is thin and FLAT, not a high loaf. Exactly one plate, one bowl and one cup. No modern things, no domes or minarets. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: food on a cloth on the floor, flat bread, no table.
+
+=== S35: Sharing one cup
+Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. The FLOOR of a simple mud-brick room in warm lamplight. ONE small, clean cloth is spread flat on the FLOOR. On it stands ONE simple clay cup of clear water, with exactly TWO dates beside it. ONE small golden glow is on one place of the cup's rim. ONE small clay oil lamp burns on the floor behind the cloth. STRICT RULES: the cloth, cup, dates and lamp are all on the FLOOR. NEVER show a table, bench, chair, shelf or any furniture. Exactly ONE cup, two dates and one lamp. No modern things, no domes or minarets. NEVER show people, hands, faces, text, letters, calligraphy, numbers or logos.
+CHECK: one cup with a glow on the rim, on the floor, no table.
