@@ -1,0 +1,7 @@
+B27: Ruku, straight back
+Attach the old guide picture B27.png. Use a new chat.
+WRONG LAST TIME: his head was higher than his back, and his body was only half bent.
+CHECK: the top of the cap is NOT higher than the back.
+
+PROMPT:
+Copy the body position of the attached drawing exactly, but as a 3D Pixar-style children's illustration. Exact side view, aspect ratio 16:9, clean simple room, soft light, no text, no numbers, no logos. A 10-year-old Pakistani Muslim boy with a normal, small, realistic head size (not a big cartoon head), white kurta shalwar and white prayer cap, in ruku on a prayer mat, facing right. His chest and stomach face straight DOWN to the floor. His back is flat and horizontal like a table top. His neck continues in the same straight line as his back, and his face looks straight DOWN at the floor, not forward. The top edge of his head is at the same height as his back or a little lower, never higher. His legs are straight and vertical. His arms are straight and his hands hold his knees with the fingers spread. A thin dotted blue line goes from his eyes to his toes. Never lift the head above the back. Never show a half bend.
