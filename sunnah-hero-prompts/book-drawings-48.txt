@@ -1,0 +1,445 @@
+SUNNAH HERO — NEW 3D VERSIONS OF THE BOOK DRAWINGS (48 PICTURES)
+
+RULE: a correct picture replaces the old one. If it is wrong after 2 or 3 tries, skip it. The book picture stays in the app.
+
+HOW TO USE WITH GEMINI
+1. Start a NEW chat for every picture.
+2. Attach the guide picture with the same number from the folder  guide-pictures  (for example B01.png).
+3. Paste the prompt and send.
+4. Compare the result with the guide picture AND the CHECK line: hands, fingers, sides, feet.
+5. If something is wrong, reply:  The pose is wrong. Copy the exact hand and body position from the attached drawing. Do not mirror it.
+6. Save it as B01, B02 ... and send one zip. Missing numbers are fine.
+
+Start with B22 to B40 (prayer). They are the hardest, so you will see quickly how well Gemini follows the guide.
+
+========================================
+B01 — Holding the miswak   (replaces: miswak_hold)
+========================================
+ATTACH: B01.png
+CHECK: little finger and thumb under the miswak, three fingers on top.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Close view of a child's hand with a white kurta sleeve holding a natural wooden miswak: the little finger is under the stick, the thumb is under the top end near the bristles, and the other three fingers rest on top. Aspect ratio 16:9.
+
+========================================
+B02 — Masah of the head   (replaces: wudu_masah)
+========================================
+ATTACH: B02.png
+CHECK: both wet hands on the head, arrow goes from front to back.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap without his cap, sleeves rolled up, passes both wet hands over his hair from the forehead to the back of the head. One red curved arrow goes from front to back. Aspect ratio 16:9.
+
+========================================
+B03 — Masah of the ears   (replaces: wudu_ears)
+========================================
+ATTACH: B03.png
+CHECK: index fingers inside the ears, thumbs behind them.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap without his cap wipes both ears with wet hands: index fingers inside the ears, thumbs behind the ears. Aspect ratio 16:9.
+
+========================================
+B04 — Masah of the neck   (replaces: wudu_neck)
+========================================
+ATTACH: B04.png
+CHECK: the BACK of the hands touches the neck.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap without his cap, head bent forward, wipes the back of his neck with the backs of his wet hands. One small red arrow points down along the neck. Aspect ratio 16:9.
+
+========================================
+B05 — Khilal of the fingers   (replaces: wudu_fingers)
+========================================
+ATTACH: B05.png
+CHECK: fingers of one hand pass between the fingers of the other, 5 fingers each.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Close view of two wet child's hands, one on top of the other, with the fingers of the top hand passing between the fingers of the lower hand. Exactly five fingers on each hand. Aspect ratio 16:9.
+
+========================================
+B06 — Washing the hands before ghusl or food   (replaces: hands_wash)
+========================================
+ATTACH: B06.png
+CHECK: the upper hand pours, the lower hand receives.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Close view of two child's hands with rolled-up white sleeves: the upper hand pours water onto the lower open hand, over a basin. Aspect ratio 16:9.
+
+========================================
+B07 — Washing both hands up to the wrists   (replaces: wudu_hands)
+========================================
+ATTACH: B07.png
+CHECK: both hands under the water, wrists wet.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Close view of two child's hands washing each other under a running tap, water reaching the wrists, sleeves rolled up. Aspect ratio 16:9.
+
+========================================
+B08 — Tayammum 1: strike the earth   (replaces: tay_1)
+========================================
+ATTACH: B08.png
+CHECK: both palms flat on clean earth.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap kneels facing the camera, sleeves rolled up, and places both palms flat on a patch of clean dry earth. Aspect ratio 16:9.
+
+========================================
+B09 — Tayammum 2: shake off the hands   (replaces: tay_2)
+========================================
+ATTACH: B09.png
+CHECK: hands above the earth, a little dust falls.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap kneels facing the camera and shakes off his two hands just above the patch of clean earth. A little dust falls. Small red arrows show the movement. Aspect ratio 16:9.
+
+========================================
+B10 — Tayammum 3: wipe the face   (replaces: tay_3)
+========================================
+ATTACH: B10.png
+CHECK: both palms on the face.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap faces the camera with both palms over his whole face, wiping it once. Aspect ratio 16:9.
+
+========================================
+B11 — Tayammum 4: back of the right arm   (replaces: tay_4)
+========================================
+ATTACH: B11.png
+CHECK: the wiped arm is on the left side of the picture.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap kneels facing the camera. The arm on the LEFT SIDE OF THE PICTURE (his right arm) is stretched forward with the sleeve rolled above the elbow. His other hand wipes the back of it from the fingers up to the elbow. One red arrow points from the hand to the elbow. Aspect ratio 16:9.
+
+========================================
+B12 — Tayammum 5: inside of the right arm   (replaces: tay_5)
+========================================
+ATTACH: B12.png
+CHECK: the wiped arm is on the left side of the picture, arrow points to the hand.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap kneels facing the camera. The arm on the LEFT SIDE OF THE PICTURE (his right arm) is stretched forward with the inner side up and the sleeve rolled above the elbow. His other hand wipes the inside of it from the elbow down to the hand. One red arrow points from the elbow to the hand. Aspect ratio 16:9.
+
+========================================
+B13 — Tayammum 6: the left arm   (replaces: tay_6)
+========================================
+ATTACH: B13.png
+CHECK: the wiped arm is on the right side of the picture.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap kneels facing the camera. The arm on the RIGHT SIDE OF THE PICTURE (his left arm) is stretched forward with the sleeve rolled above the elbow. His other hand wipes it. One red arrow points from the hand to the elbow. Aspect ratio 16:9.
+
+========================================
+B14 — Kurta: right sleeve first   (replaces: clothes_kurta)
+========================================
+ATTACH: B14.png
+CHECK: arm inside the sleeve on the left side of the picture.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap faces the camera and puts on a light green kurta over a white vest. The arm on the LEFT SIDE OF THE PICTURE (his right arm) is already inside the sleeve, the other sleeve still hangs empty. One red arrow points to the filled sleeve. Aspect ratio 16:9.
+
+========================================
+B15 — Shalwar: right side first   (replaces: clothes_pajama)
+========================================
+ATTACH: B15.png
+CHECK: arrow on the left side of the picture, only the shalwar, no person.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Only a clean white child's shalwar hanging on a wooden stand, seen from the front, no person. One red arrow points up along the leg that is on the LEFT SIDE OF THE PICTURE. Aspect ratio 16:9.
+
+========================================
+B16 — Oil in the palm   (replaces: oil_palm)
+========================================
+ATTACH: B16.png
+CHECK: a little oil in one open palm, same direction as the drawing.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Close view of a child's hand with a white kurta sleeve, palm open upwards, with a little golden oil in the middle of the palm. A small glass oil bottle stands behind it. Aspect ratio 16:9.
+
+========================================
+B17 — Oil: eyebrows first   (replaces: oil_brows)
+========================================
+ATTACH: B17.png
+CHECK: index finger on the eyebrow, hand on the left side of the picture.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap without his cap faces the camera and puts a little oil on his eyebrow with the index finger of the arm on the LEFT SIDE OF THE PICTURE (his right arm). The other hand holds a little oil in the open palm. Aspect ratio 16:9.
+
+========================================
+B18 — Oil on the head   (replaces: oil_head)
+========================================
+ATTACH: B18.png
+CHECK: both hands at the front of the head.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap without his cap faces the camera and rubs oil into his hair with both hands, starting at the front of the head above the forehead. Aspect ratio 16:9.
+
+========================================
+B19 — Do not step over people   (replaces: rows_wrong)
+========================================
+ATTACH: B19.png
+CHECK: red cross, the man steps over seated people.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Seen from behind in a masjid: three men sit close together in a row on the carpet, and one man wrongly steps over their shoulders to go forward. A small red cross sign in the top corner shows that this is the WRONG way. Nobody is hurt. Aspect ratio 16:9.
+
+========================================
+B20 — Holding the shoes in the left hand   (replaces: masjid_shoes)
+========================================
+ATTACH: B20.png
+CHECK: same hand as in the drawing, two shoes together.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Close view of a child's hand with a white kurta sleeve holding a pair of clean sandals together, soles facing each other. Aspect ratio 16:9.
+
+========================================
+B21 — The sutrah   (replaces: sutrah)
+========================================
+ATTACH: B21.png
+CHECK: sajdah on the mat, sutrah stands a small gap ahead.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Side view of a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap in sajdah on a prayer mat with his elbows raised off the ground. A short wooden stand (sutrah) stands upright a small distance in front of his head. A thin double arrow on the floor shows the gap. Aspect ratio 16:9.
+
+========================================
+B22 — Takbir: hands at the earlobes   (replaces: pr_takbir)
+========================================
+ATTACH: B22.png
+CHECK: palms face forward, thumbs level with the earlobes.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap faces the camera, both hands raised beside his ears, palms facing forward, thumbs level with his earlobes, fingers natural. Aspect ratio 16:9.
+
+========================================
+B23 — Takbir: the wrong way   (replaces: pr_takbir_wrong)
+========================================
+ATTACH: B23.png
+CHECK: palms face the head, red cross.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap faces the camera, both hands raised beside his head but with the palms wrongly turned towards his own head. A small red cross sign in the top corner shows that this is the WRONG way. Aspect ratio 16:9.
+
+========================================
+B24 — Folding the hands   (replaces: pr_hands_close)
+========================================
+ATTACH: B24.png
+CHECK: right hand on top, thumb and little finger around the wrist.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Close view of the middle of a child's white kurta with folded hands: the right hand lies on top of the left hand, its thumb and little finger make a ring around the left wrist and the other three fingers lie straight along the left forearm. No face. Aspect ratio 16:9.
+
+========================================
+B25 — Eyes on the place of sajdah   (replaces: pr_gaze_qiyam)
+========================================
+ATTACH: B25.png
+CHECK: dotted line goes from the eyes to the front of the mat.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Side view of a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap standing straight on a prayer mat, hands folded in front, eyes looking down. A thin dotted blue line goes from his eyes to the front end of the mat. Aspect ratio 16:9.
+
+========================================
+B26 — Ruku: hands on the knees   (replaces: pr_ruku_knees)
+========================================
+ATTACH: B26.png
+CHECK: fingers spread and holding the knees.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Close view of a child's two hands holding his own knees in ruku, fingers spread wide apart, white kurta and shalwar. No face. Aspect ratio 16:9.
+
+========================================
+B27 — Ruku: straight back, eyes on the feet   (replaces: pr_ruku)
+========================================
+ATTACH: B27.png
+CHECK: back flat, arms straight, dotted line to the feet.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Side view of a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap in ruku on a prayer mat: back flat and level, head in line with the back, arms straight, hands holding the knees, legs straight. A thin dotted blue line goes from his eyes to his feet. Aspect ratio 16:9.
+
+========================================
+B28 — The correct sajdah   (replaces: pr_sajda)
+========================================
+ATTACH: B28.png
+CHECK: forehead and nose down, hands near the ears, elbows UP, toes bent.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Side view of a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap in sajdah on a prayer mat: forehead and nose on the mat, palms flat near his ears, elbows clearly raised off the ground, stomach away from the thighs, both knees on the mat, toes bent forward on the mat. Aspect ratio 16:9.
+
+========================================
+B29 — Feet in sajdah   (replaces: pr_sajda_toes)
+========================================
+ATTACH: B29.png
+CHECK: foot upright, toes bent forward.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Close view of a child's bare foot in sajdah: the foot stands upright, the heel is up, and the toes are bent forward and pressed on the prayer mat. The end of a white shalwar above the ankle. Aspect ratio 16:9.
+
+========================================
+B30 — Sitting between the sajdahs, from behind   (replaces: pr_sit_back)
+========================================
+ATTACH: B30.png
+CHECK: one foot upright, sitting on the other, same sides as the drawing.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Seen from BEHIND: a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sits on a prayer mat on his left foot, which lies flat. His right foot stands upright with the toes bent forward, on the RIGHT SIDE OF THE PICTURE. Aspect ratio 16:9.
+
+========================================
+B31 — Sitting: the wrong hand position   (replaces: pr_sit_wrong)
+========================================
+ATTACH: B31.png
+CHECK: fingers hang over the knee, red cross.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Side view of a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sitting on a prayer mat between the sajdahs. His fingers wrongly hang down over his knees. A small red cross sign in the top corner shows that this is the WRONG way. A thin red circle marks the fingers. Aspect ratio 16:9.
+
+========================================
+B32 — Sitting: the correct hand position   (replaces: pr_sit_gaze)
+========================================
+ATTACH: B32.png
+CHECK: hands on the thighs, fingertips end where the knees start.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Side view of a cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sitting on a prayer mat between the sajdahs, back straight, hands flat on his thighs with the fingertips ending where the knees start, eyes looking down at his lap. Aspect ratio 16:9.
+
+========================================
+B33 — Pointing in tashahhud   (replaces: pr_finger)
+========================================
+ATTACH: B33.png
+CHECK: only the index finger points, middle finger and thumb make a ring.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Close view of a child's hand with a white kurta sleeve resting on the thigh: the index finger points forward, the middle finger and thumb join in a ring, and the last two fingers are closed. Aspect ratio 16:9.
+
+========================================
+B34 — Women: takbir   (replaces: w_takbir)
+========================================
+ATTACH: B34.png
+CHECK: hands level with the chest or shoulders, all hair covered.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A Pakistani Muslim woman in a full light blue prayer dress and head covering, only her face and hands visible, faces the camera. Both hands are raised only to the level of her chest, palms forward, fingers together. Aspect ratio 16:9.
+
+========================================
+B35 — Women: sajdah   (replaces: w_sajda)
+========================================
+ATTACH: B35.png
+CHECK: body drawn together and low, arms on the ground, fully covered.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Side view of a Pakistani Muslim woman in a loose light blue prayer dress that covers her completely, in sajdah on a prayer mat: her body is low and drawn together, stomach against the thighs, arms close to the sides, forearms on the mat. Aspect ratio 16:9.
+
+========================================
+B36 — Women: sitting   (replaces: w_sajda_feet)
+========================================
+ATTACH: B36.png
+CHECK: seen from behind, both feet come out to the right side.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Seen from BEHIND: a Pakistani Muslim woman in a loose light blue prayer dress and full head covering sits on a prayer mat on her left hip. Both feet come out on the RIGHT SIDE OF THE PICTURE. Aspect ratio 16:9.
+
+========================================
+B37 — Chair prayer, ruku: the wrong way   (replaces: chair_wrong)
+========================================
+ATTACH: B37.png
+CHECK: hand held in the air, red cross.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Side view of an old bearded Pakistani man in a white kurta and cap praying on a simple chair, bent slightly forward, with his hands wrongly held in the air above his knees. A small red cross sign in the top corner shows that this is the WRONG way. Aspect ratio 16:9.
+
+========================================
+B38 — Chair prayer: ruku   (replaces: chair_ruku)
+========================================
+ATTACH: B38.png
+CHECK: hands on the knees, small bend, green tick.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Side view of an old bearded Pakistani man in a white kurta and cap praying on a simple chair, bent a LITTLE forward, both hands resting on his thighs and holding the knees, feet flat on the floor. A small green tick sign in the corner. Aspect ratio 16:9.
+
+========================================
+B39 — Chair prayer: sajdah   (replaces: chair_sajda)
+========================================
+ATTACH: B39.png
+CHECK: bends MORE than in ruku, hands on the thighs, green tick.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Side view of an old bearded Pakistani man in a white kurta and cap praying on a simple chair, bent FAR forward, both hands resting on his thighs, fingers together, feet flat on the floor. A small green tick sign in the corner. Aspect ratio 16:9.
+
+========================================
+B40 — Chair prayer, sajdah: the wrong way   (replaces: chair_sajda_wrong)
+========================================
+ATTACH: B40.png
+CHECK: hands stretched out in the air, red cross.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Side view of an old bearded Pakistani man in a white kurta and cap praying on a simple chair, bent far forward, with his hands wrongly stretched out in the air in front of him. A small red cross sign in the top corner shows that this is the WRONG way. Aspect ratio 16:9.
+
+========================================
+B41 — Sitting to eat 1: on both knees   (replaces: eat_sit_dozanu)
+========================================
+ATTACH: B41.png
+CHECK: both knees on the ground.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap faces the camera and sits on both folded legs, knees on the ground, with a plate of food in front of him. Aspect ratio 16:9.
+
+========================================
+B42 — Sitting to eat 2: both knees raised   (replaces: eat_sit_knees)
+========================================
+ATTACH: B42.png
+CHECK: both knees up, hips on the ground.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap faces the camera and sits with his hips on the ground, both knees raised in front of his chest and both feet flat on the floor, with a plate of food in front of him. Aspect ratio 16:9.
+
+========================================
+B43 — Sitting to eat 3: right knee raised   (replaces: eat_sit_oneknee)
+========================================
+ATTACH: B43.png
+CHECK: raised knee on the left side of the picture.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap faces the camera with a plate of food in front of him. The knee on the LEFT SIDE OF THE PICTURE (his right knee) is raised with the foot flat on the floor. The other leg is folded flat on the ground. Aspect ratio 16:9.
+
+========================================
+B44 — Eating with three fingers   (replaces: eat_fingers)
+========================================
+ATTACH: B44.png
+CHECK: thumb, index and middle finger open, the other two closed.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Close view of a child's hand with a white kurta sleeve: the thumb, index finger and middle finger are open, the ring finger and little finger are folded down into the palm. Above a small plate of rice. Aspect ratio 16:9.
+
+========================================
+B45 — Taking out the date stone   (replaces: eat_datepit)
+========================================
+ATTACH: B45.png
+CHECK: stone lies on the back of the index and middle fingers.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. Close view of a child's hand with a white kurta sleeve, palm facing down, with one date stone lying on top of the index and middle fingers. A plate of dates behind it. Aspect ratio 16:9.
+
+========================================
+B46 — Asking permission at the door   (replaces: home_knock)
+========================================
+ATTACH: B46.png
+CHECK: knocking on a CLOSED door, standing to the side.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap stands politely a little to the side of a closed wooden house door and knocks softly with one hand, waiting for permission. Aspect ratio 16:9.
+
+========================================
+B47 — Covering the face when sneezing   (replaces: sneeze_cover)
+========================================
+ATTACH: B47.png
+CHECK: cloth covers the nose and mouth.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sneezes with his eyes closed and covers his nose and mouth with a clean white cloth. Aspect ratio 16:9.
+
+========================================
+B48 — Do not sit half in sun, half in shade   (replaces: bench)
+========================================
+ATTACH: B48.png
+CHECK: half sun and half shade is clear, red cross.
+
+PROMPT (copy from here):
+Use the attached drawing ONLY as a guide for the pose. Make a new 3D Pixar-style children's illustration, soft warm lighting, rounded friendly look, clean simple background. Keep exactly the same pose, the same hands, the same finger positions and the same facing direction as the drawing. Do not mirror it. Do not copy any writing or numbers from the drawing: no text, no letters, no numbers, no logos. A cute 8-year-old Pakistani Muslim boy in a white kurta shalwar and white prayer cap sits in the middle of a wooden park bench. A tree shadow covers exactly half of the bench and half of the boy, the other half is in bright sun. A small red cross sign in the top corner shows that this is the WRONG way. Aspect ratio 16:9.
