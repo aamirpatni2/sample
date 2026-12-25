@@ -1,7 +1,26 @@
-B27: Ruku, straight back
-Attach the old guide picture B27.png. Use a new chat.
-WRONG LAST TIME: his head was higher than his back, and his body was only half bent.
-CHECK: the top of the cap is NOT higher than the back.
+B27: Ruku, straight back. ONLY THIS ONE IS LEFT.
+1. Open a NEW Gemini chat.  2. Attach B27-guide.png.  3. Paste the prompt.
 
 PROMPT:
-Copy the body position of the attached drawing exactly, but as a 3D Pixar-style children's illustration. Exact side view, aspect ratio 16:9, clean simple room, soft light, no text, no numbers, no logos. A 10-year-old Pakistani Muslim boy with a normal, small, realistic head size (not a big cartoon head), white kurta shalwar and white prayer cap, in ruku on a prayer mat, facing right. His chest and stomach face straight DOWN to the floor. His back is flat and horizontal like a table top. His neck continues in the same straight line as his back, and his face looks straight DOWN at the floor, not forward. The top edge of his head is at the same height as his back or a little lower, never higher. His legs are straight and vertical. His arms are straight and his hands hold his knees with the fingers spread. A thin dotted blue line goes from his eyes to his toes. Never lift the head above the back. Never show a half bend.
+Copy the body position of the attached drawing EXACTLY. Change only the style and the person.
+
+STYLE: 3D Pixar-style children's illustration, aspect ratio 16:9, exact side view, whole body visible, clean simple room, soft light. No text, no numbers, no logos.
+
+PERSON: a 10-year-old Pakistani Muslim boy, white kurta shalwar, white prayer cap, bare feet, on a prayer mat, facing the RIGHT side. Realistic body proportions with a SMALL head. Not a big cartoon head.
+
+STRICT RULES, all must be true:
+1. His back is flat and HORIZONTAL like a table top. A glass of water could stand on it.
+2. His chest and stomach face straight DOWN to the floor.
+3. His neck continues in the same straight line as his back.
+4. The top of his cap is at the SAME height as his back or a little lower. NEVER higher.
+5. His face looks straight DOWN at his feet, not forward.
+6. His legs are straight and vertical, and the knees are not bent.
+7. His arms are straight, and his hands hold his knees with the fingers spread.
+8. One thin dotted blue line goes from his eyes to his toes.
+
+NEVER show: a half bend, a sloping back, a round back, a lifted head, or a head higher than the back.
+
+Before you finish, check rule 1 and rule 4 again. If the head is higher than the back, draw it again.
+
+IF GEMINI GETS IT WRONG, SEND THIS IN THE SAME CHAT:
+Wrong. His head is higher than his back. Keep everything else the same. Bend his body lower from the hips until the back is completely horizontal, and lower his head until the top of the cap is level with his back. Make his head smaller.
