@@ -178,7 +178,7 @@ Conceptual 3D Pixar-style children's illustration, soft warm light, aspect ratio
 CHECK: hourglass at the front mat, five lights behind.
 
 === D88: Raf' al-yadayn: both ways are proven (for two cards)
-3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. TWO equal frames side by side, showing the same boy, who is f about 9 in a long white kurta, white trousers above the ankles and a white cap, standing on a prayer mat and facing us. LEFT frame: both hands are raised beside his ears, palms facing us. RIGHT frame: both arms hang straight down at his sides. STRICT RULES: exactly one boy in each frame, with the same face and clothes. No tick or cross signs, because both ways are right. NEVER show text, letters, numbers or logos.
+3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. TWO equal frames side by side, showing the same boy, who is about 9 in a long white kurta, white trousers above the ankles and a white cap, standing on a prayer mat and facing us. LEFT frame: both hands are raised beside his ears, palms facing us. RIGHT frame: both arms hang straight down at his sides. STRICT RULES: exactly one boy in each frame, with the same face and clothes. No tick or cross signs, because both ways are right. NEVER show text, letters, numbers or logos.
 CHECK: left frame hands up, right frame arms down, no signs.
 
 
@@ -197,7 +197,7 @@ CHECK: golden bubble in front, green bubble behind, both empty.
 CHECK: completely straight, arms down.
 
 === D92: Do not go into sajdah without standing straight first
-3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. TWO equal frames side by side, showing the same boy, who is f about 9 in a long white kurta, white trousers above the ankles and a white cap, on a prayer mat, seen from the SIDE. LEFT frame: his back is still half bent, with a red cross sign above. RIGHT frame: he stands completely straight with his arms down at his sides, with a green tick sign above. STRICT RULES: one boy in each frame. The cross is above the BENT boy and the tick is above the STRAIGHT boy. NEVER show text, letters, numbers or logos.
+3D Pixar-style children's illustration, soft warm light, aspect ratio 16:9. TWO equal frames side by side, showing the same boy, who is about 9 in a long white kurta, white trousers above the ankles and a white cap, on a prayer mat, seen from the SIDE. LEFT frame: his back is still half bent, with a red cross sign above. RIGHT frame: he stands completely straight with his arms down at his sides, with a green tick sign above. STRICT RULES: one boy in each frame. The cross is above the BENT boy and the tick is above the STRAIGHT boy. NEVER show text, letters, numbers or logos.
 CHECK: bent with a cross, straight with a tick.
 
 === D93: Clothes must cover the body in prayer
